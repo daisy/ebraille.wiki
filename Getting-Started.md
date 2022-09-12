@@ -1,0 +1,1 @@
+Page for writing useful information for new members of the group.
