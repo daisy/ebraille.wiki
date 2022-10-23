@@ -2,8 +2,9 @@
 In May 2022 board meeting, the board assigned an action item: "The working group on digital braille will do initial research and produce a paper explaining technical differences and non-technical pros and cons of the identified approaches in order to inform decision making concerning DAISY ongoing involvement."
 
 To achieve this, we formed an ebraille working group consisting of braille experts from DAISY members and community. The experts collectively developed a problem statement to make sure that all of us have a common understanding for the problems that we want to solve with the new braille format. Then the experts gathered the use cases which the new braille format needs to address. The use cases led to a set of technical requirements. Then the working group evaluated which of the existing standards can meet these technical requirements and which standards provide a shortest and most efficient path for meeting these requirements. The next section explains the conclusion and recommendations in detail.
+
 The [technical analysis](https://github.com/daisy/ebraille/wiki/Technical-Analysis) document is a living document and will be updated along with the further refinement of the use cases. But it is sufficiently mature at this time for providing the recommendations for the direction of the project.
-##Conclusion and recommendations
+## Conclusion and recommendations
 Important remarks:
 
 When we say that a standard is not able to meet a requirement, it means the inability of the standard in its current state, it does not mean that the standard cannot be extended to meet the requirement. 
