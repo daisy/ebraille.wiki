@@ -102,3 +102,6 @@ which we established for this project, we prioritized supporting reflowable brai
 * Synchronized switching between braille display and TTS audio: https://github.com/daisy/ebraille/issues/7
 * Control over Contracted - Uncontracted braille: https://github.com/daisy/ebraille/issues/18
 * Use the same file set for embossing and dynamic content: https://github.com/daisy/ebraille/issues/31
+
+## Conclusion and recommendations
+Please visit [Conclusion and Recommendation page](https://github.com/daisy/ebraille/wiki/Conclusion-and-Recommendations)
