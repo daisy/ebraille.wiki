@@ -28,7 +28,7 @@ DAISY XML (DTBook.xml) is well known in the DAISY community, it is owned by DAIS
 Therefore, we recommend leveraging HTML/XHTML and CSS for this work and keep DAISY XML (DTBook.xml) as a back-up. In case we hit a blockage in extending HTML/XHTML and CSS specifications according to our needs, then we can fall back on extending DAISY XML.
 
 ### Set of content documents weaved into a publication
-For weaving HTML/HTML content documents together into a publications, we can leverage any of the existing mechanism’s like [EPUB 3](https://www.w3.org/TR/epub-33/), [Web publications](https://www.w3.org/TR/wpub/), HTML index file etc.
+For weaving HTML/XHTML content documents together into a publications, we can leverage any of the existing mechanism’s like [EPUB 3](https://www.w3.org/TR/epub-33/), [Web publications](https://www.w3.org/TR/wpub/), HTML index file etc.
 
 Remark: It is important to clarify that EPUB 3 has a different purpose than XHTML. XHTML contains the content of a publication whereas EPUB 3 is a container which packages XHTML documents, provides reading order, metadata etc.
 ### Metadata
