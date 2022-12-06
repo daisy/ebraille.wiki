@@ -409,6 +409,7 @@ At the October 18 meeting, a future meeting schedule will be discussed.
 
 ### Comments:
 If you have further comments about any of this, post them on GitHub or send them to the mailing list.
+
 # 2022-9-20 DAISY eBraille Meeting
 
 In Attendance: Richard Orme, George Kerscher, William Freeman, Avneesh Singh, Matthew Horspool, Jennifer Sutton, Andrew Flatres, Anja Lehmann, Basile Mignonneau, Bert, Charles LaPierre, James Bowden, Jen Goulden, Jennifer Dunnam, Michael Ryan Hunsaker, Peter Tucic, Sarah Bradley, Svetlana Vasilyeva, Tkacik Michal, Venkatesh Chari, Lydia Smith
@@ -528,6 +529,121 @@ William proposed authoring and content spec and high priority. He also added a r
 Question: Would there be any objection to having Anja, William, and DAISY personnel assigning priority to the remaining issues with the provision that their decisions will be discussed through github and at the next meeting? 
 
 All agreed. These priorities will just be a suggestion, all can comment.
+
+# 2022-08-23 eBraille Problem Statement Use Cases
+
+Present: Thomas Kahlisch, Avneesh Singh, Nicole Gaines, William Freeman, George Kerscher, Scott LaBarre, Tamara Rorie, Anya Lehmann, Matt Garrish, Jennifer Dunham, James Bowden, Charles LaPierre, Alice O’Reilly, Francisco J. Martinez Calvo, Manfred Muchenberger, Richard Orme
+
+## Project page, mailing list
+Richard published an updated version of the problem statement. Charles recommended some changes, and he also made some punctuation changes. Next level is to create a Project page with info about the project, a mailing list, and the problem statement (including an HTML of the problem statement and a link to the GitHub). The problem statement is on GitHub. We can continue to tweak it in the coming weeks via the issue tracker. Suggestions from Manfred will be addressed in the next few weeks or so.
+
+Meetings: who should join and how can we moderate the attendees list?
+
+Avneesh has created two directories for the problem statement in the GitHub; one is final and one is a draft directory where further iterations of the problem statement can go on. He created a directory for use cases, where the use cases can be posted.
+
+Avneesh said he included a Drafts folder for managing use cases for now, rather than using GitHub’s branching method, because not everyone on the committee has experience using GitHub.
+
+Richard needs to add instructions for signing up for the mailing list and a link to the meetings. Question: Should people just need to complete a form to attend these meetings, or will there be moderation in determining who can attend? James prefers we have more information about people (their organization, whether they are a hardware/software producer, whether they are a braille reader, where they are located [country], etc.)
+
+Richard will draft an email message that will auto-reply to the person who completed the form, informing that person they’ve requested to join the initiative. Once the person confirms they do, in fact, want to join the group, the committee will be notified. We will let them know that this is a development group and that we expect them to have expertise in the area and to contribute. Once Richard drafts the message, James will review it and provide feedback before the message is finalized.
+
+## Use Cases
+Avneesh sent everyone via email the link to the Use Cases markdown file in the same thread as the GitHub repository link.
+
+George talks about how you can clone the repo from GitHub on your computer and then have everything stored locally in an updatable way.
+
+There is a use-case template Avneesh got from the publisher. Is this template okay, or do we need to modify it?
+
+The group reviews the template and an example for the use case template. 
+
+Use cases template: Once examples are added using the template, we can determine if it’s sufficient. Under the Scope statement, Richard recommends adding an explanatory statement.
+
+For each use case, there will be an introduction (a statement that follows the template), the details of the use case, and a proposal for addressing the issue (if a proposal exists). Each use case will be housed in the Issue Tracker. Once a use case is discussed and finalized, it will be moved to the Use Cases file and the issue will be closed. 
+
+To be able to post a new use case, you first need to register for GitHub. Make sure you send Avneesh your GitHub ID and/or your GitHub email so he can add you to the repository. You can set up notifications in GitHub so you can keep apprised of issues without having to log into GitHub. Avneesh has received GitHub IDs from the following:
+Jennifer (sent hers just prior to the meeting), Richard, Matt, and Charles
+
+If you are not comfortable using GitHub, you may put your use cases in a Word document or TXT file and email it to Avneesh, who will convert it to a GitHub issue. Once you create a GitHub account, any issues you submit will be associated with your account.
+
+### Organizing Use Cases
+Possible use case: “As a braille reader/braille display user, I want to move through my documents by heading so that I can navigate much more quickly through the document.”
+
+Rather than being specific with the word “heading” in that use case (since you can replace that word with “paragraph,” or “table,” etc.) and ending up with numerous use cases involving quick navigation, you can instead create one use case for quick navigation and replace the word “heading” with “structural elements (e.g., heading, paragraph, table).” 
+
+Currently, based on the problem statement, there are four types of use cases:
+* internationalization
+* quick navigation
+* graphics
+* line wrap/line length
+
+Tamara asks if we should have a separate use case for following internal links and footnotes. Richard suggested we start a use case for this and then in the discussion determine if a second or third use case is needed.
+
+James will write the navigation use case in the next day or two.
+
+### Formatting use cases
+William pointed out that when you open an issue in GitHub, there is already a template in place with markdown. You can replace the template text with your own wording. You’ll type the title in the Title field and the contents of the use case in Body field. You don’t have to use markup, but you can if you want.
+
+* Title: A three–four-word description (basically, a hint for what’s in the body of the use case)
+* Body: The details of the use case
+
+Reminder: You may email your use cases to Avneesh if you are not comfortable using GitHub.
+
+No need to provide labels or assign the issues to anyone. We’ll look into those details at a later date.
+
+### Coordinating the work related to developing use cases
+Volunteers? We need at least two people. These would be co-chairs/co-coordinators/co-leads.
+
+#### What characteristics do we need in a co-chair?
+* Since APH initiated this venture, it would make sense for an APH colleague to serve as one of the coordinators.
+* We should include someone who produces/reads braille in a language other than English
+* Here are other needs to consider when selecting co-leaders:
+** They understand user needs.
+** They understand processes.
+** They have technical skills.
+*** How technical do the co-leads mean to be? 
+** We want to make sure this doesn’t appear to be a US/North America-focused initiative.
+
+William volunteered to serve as co-lead. (Nicole thinks he’s the best bet for APH representation since he has more technical skills than she does.)
+
+We will send a call for volunteers to serve in this role via the mailing list. Other people who are suitable for this role may surface as time passes. Anyone who volunteers now could, perhaps, plan to continue through the end of the calendar year. This doesn’t have to be a permanent commitment.
+
+Aim to have volunteers in place within one week. That will give the volunteers time to get started and report back at the next meeting (two weeks from now).
+
+End of agenda items.
+
+## Additional discussion
+Should we reach out to other stakeholders now? Yes, we should invite device manufacturers, braille production organizations, etc. Suggestions:
+* HumanWare (William already invited)
+* Dolphin (William already invited)
+* Duxbury (William already invited)
+* braille display manufacturers
+* software developers
+* braille producers
+* braille standards organizations
+** BANA (already involved)
+** ICEB (already involved)
+** Spanish Braille Commission (someone from the call already involved)
+** World Braille Union
+** World Braille Council (Avneesh planning to brief chair of the WBC about this project)
+* What about tactile graphics (TG) producers to cover the TG piece of this standard?
+** Lighthouse for the Blind (San Francisco)
+** ViewPlus (John Gardiner’s company)
+
+William will share the list of entities APH has already contacted. He will send an email to himself, blind-copying everyone, so he can maintain everyone’s confidentiality.
+
+RE the TG side: We should keep TGs groups apprised of our efforts so they can get involved if they want to.
+
+Charles LaPierre said they’d get in touch with Jim Allen and John Gardiner. 
+
+Avneesh pointed out we need to be careful we don’t get so many people that we get bogged down in discussions of use cases. Everyone who is aligned with our objectives should be included and should be contributing. For example, if there are people who focus on paper TGs exclusively, they may not be suited for this group. We need to make the group’s objectives clear.
+
+William: RE reaching out to a list of people anonymously: No one knows who’s on the list. Can we publicly say what entities have been invited so that it’s clear we’ve reached out to them and we don't potentially contact the same people multiple times? William has already contacted 60+ people from various organizations. Richard suggests that those on the call let William know who they’ve reached out to, and William can make sure they’re among those he’s contacted. Richard has already contacted some people; he will send William the info he wants William to share with them.
+
+We could include progress reports in various newsletters, with a reference to [eBraille page](https://daisy.org/activities/projects/ebraille/). If people are into braille, they’ll hear about this initiative for sure.
+
+What about sharing at TPAC W3C meetings coming up in a couple of weeks- to the Publishing Working Group? Avneesh thinks the Accessibility Task Force would be a good way for letting folks know about this. This is because we know that publishers will always prefer HTML format instead of pre-formatted braille. We need to educate publishers about why we need preformatted braille, why we need to put the braille in the markup. Educating them through the Accessibility Task Force is the better choice, rather than writing everyone individually. We need to be able to make progress...having too large a group at this early stage of defining use cases could interfere with progress. We can always add more people at a later stage.
+
+When we’re ready to add more people, we need to brief them about what’s expected. If they are okay with those expectations, then they should be allowed to join.
 
 # 2022-08-12 eBraille Problem Statement Use Cases
 
