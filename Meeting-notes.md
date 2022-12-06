@@ -1,6 +1,286 @@
 Meeting notes will be added to this wiki page. Plan is to add them after each meeting but there's some catch up that needs to be done. New meetings will always be an h1.
 
-# DAISY eBraille Meeting September 20, 2022
+# 2022-11-29 eBraille Working Group Meeting Notes
+
+Present: Richard Orme, Michael Hunsaker, Tkáčik Michal, Tina Herzberg, William Freeman, Samuel Proulx, samuel desmecht, Susan Osterhaus, John Ylioja, Matthew Horspool, Jen Goulden, Mike Paciello, Danielle Montour, Anja Lehmann, Avneesh Singh, Jennifer Sutton, Jennifer Dunnam, bert, Steve Noble (Pearson), Matt Garrish (Matt), George Kerscher He / Him# Missoula# Montana, Nicole Gaines (Nicole), Ka, dan.gardner, Francisco J. Martínez Calvo, Svetlana Vasilyeva, Andrew Flatres, Kim Charlson, Caryn Navy (person behind the video in today’s meeting is named David), Leona Holloway, Manfred Muchenberger, Venkatesh Chari, Sara Larkin, Ron Miller, Basile Mignonneau (Association Valentin Haüy), Amanda Lannan (ala300), Basile Mignonneau (Association Valentin Haüy), Charles LaPierre - Benetech - San Jose CA, Basile Mignonneau (Association Valentin Haüy), Jenna Gorlewicz
+
+Lara Kirwan, who was not present, will watch the recording and take notes from there.
+
+## Tactile Graphics Task force
+The eBraille group decided to form a tactile graphics (TG) task force that will meet separately, in addition to attending the eBraille meetings. They will select their own chair, manage their own schedule, and meet until they come up with a standard for working with TGs. William will be on that task force, and he asked who else would want to join the group. Volunteers: Venkatesh Chari, George Kerscher, Michael Hunsaker, Tina Herzberg, Ka from NNELS, Susan Osterhaus, Dan Gardner and Christian (either) from ViewPlus, Leona Holloway, Mike Paciello (or someone else from Pearson), Avneesh Singh, Michal Tkacik from Slovakia, Sara Larkin, Elita Group (Svetlana Vasilyeva), Andrew Flatres (HW). If anyone else wants to join the task force, they should send a message to main email group. If someone else from your company wants to join in your place, notify the group via email.
+
+William doesn’t expect to find a perfect solution for eBraille to handle dynamic TGs, but the goal is to find a way for the file format to handle the TGs “gracefully” today and into the future.
+
+## Braille Encoding
+What kind of coding do we want to use for braille encoding? Unicode vs ASCII vs something else you currently use, or do we want to enable multiple coding?
+
+### Input:
+Francisco: Unicode because the group wants to be international. He wants to avoid the issues they’ve historically had with tables and different languages.
+
+Michal: Unicode. Thinks one standard would be best rather than using multiple types of encoding.
+
+John Ylioja: A con for Unicode is the size issue. 
+
+William: Unicode is three times larger than ASCII, but the TGs will be our main issue when it comes to size, so the encoding shouldn't matter very much. How will Unicode handle on lower end devices?
+
+David from Duxbury supports unambiguous ASCII with Unicode as a backup. Mentioned the situation where multiple print characters represent one braille character.
+
+Manfred: strongly supports Unicode for sharing across multiple languages. Did tests four years ago, distributed in both ASCII and Unicode and there are some older braille displays that can't handle Unicode at all.
+
+Jen Goulden would not argue against Unicode. How much more work is it to have ASCII as an option? William mentions that this isn't difficult.
+
+Matt Garish, has three separate encodings—UTF-8 vs UTF-16 vs UTF-32. This has come up in ePUB discussions, where they really should have only used UTF-8. ASCII is a part of UTF-8 encoding.
+
+Jennifer Sutton: Asked if historically we currently focus on ASCII. William: Yes, though there are other similar encodings that are used. Aside from size, what other pros of ASCII would there be?
+
+David from Duxbury wants us to make sure the ASCII is unambiguous. An example, in Japan, there are 47 different Japanese characters that are closely fixed to a particular braille cell. There's 16 or so other cells in braille that aren’t not used, besides space. So when you read a manual for Japanese transcribers those show those 47 characters as the representative Japanese characters. Duxbury has a mode for display that uses these Japanese standards. If we are international, we would learn about many different ways of representing braille characters on computers around the world.
+
+Jennifer Dunnam: Thinking about two things—1) find a simple way to convert existing BRF documents to Unicode so they can be used in this new file format, and 2) ensure the interface would allow users to easily search this file format (like they currently do with six-key interfaces) and that it would support Unicode. William talks about how this issue isn't difficult to address.
+
+Converting from ASCII to Unicode is not difficult (it isn’t on BrailleBlaster [BB]). It also is not complicated when you view an ebraille editor on your braille display.
+
+William mentions how Unicode could change how we share braille within our community for the better. Right now if you send braillle to someone and they don’t have your braille font installed, then they will see the ASCII not the braille. With Unicode, we wouldn’t have to worry about all the braille fonts.
+
+Tina: Asked if BB, Duxbury, and Braille 2000 (B2000) support Unicode.
+* William: BB does in Preview mode, and APH is currently adding the capability to the braille view.
+* William: LibLouis displays Unicode. Plan to make ASCII optional.
+* David: In Duxbury, you specify the coding yourself, and Unicode is one of the options. Duxbury will make sure they can read and write these files. And internally made a commitment to take fixed braille files and turn them into reflowable files and make the correct file in this new format.
+* Dan: ViewPlus also supports Unicode in Tiger Software Suite.
+
+George: ASCII is teeny, and 3X teeny is still very small. Doesn't think size will be an issue here.
+
+William, Jen Goulden, and Jennifer Sutton: Do we lose anything if we go with Unicode only?
+
+Matthew Horspool: does not support have multiple encodings. Now we're tied to those forever more. Transitioning to Unicode should be easy enough and we should mandate that Unicode is the encoding we will support. He suggested we write tools that will help people transition their old files over to Unicode.
+
+Charles LaPierre: agrees 100% with Matthew. Thinks it would be a mistake to go backwards. UTF-8 is already a standard and ASCII is a subset of that. We're not losing anything by going with Unicode.
+
+Dan G: Older devices can't read Unicode. Matthew: Older devices that can’t display Unicode wouldn't be able to open eBraille files anyway. Dan: He wants to capture this information as a “known known” so the group doesn’t have to revisit the subject later. We could have a converter for all devices, so they can “drop it back down” if they needed to.
+
+William talks about how backwards compatibility and conversion tools would help us with older devices. APH is working on a converter. Indicates it sounds like the group wants to go with Unicode, and asked that if anyone objects to say so now.
+
+Venkatesh: Supports using Unicode and thinks it is the right way to go. He wants to make sure the group doesn’t lose sight of the fact that size is a factor. While there are gobs of memory on modern computers, Orbit still has some low-end systems with limited memory. For those systems the file size is a factor. This is not just a matter of available storage space on SD cards. Remember that when you're searching files, for example, if something is three times as large, it will take three times longer to do that search.
+
+Avneesh: If talking about eBraille, if it's an HTML XML based format. In memory model of ASCII vs Unicode is not so huge, because the objects are there, so parsing makes things a little different. Avneesh recommends settling with Unicode and then evaluate any hardware issues come up with Unicode.
+
+William: Key is addressing backwards compatibility and offering file-converstion tools that can address the size issues. Doesn’t want hardware issues to be problematic when this file format comes out and garners wide support, e.g., doesn’t want people to have to buy something new to be able to use this file format.
+
+The group decided to go forward with Unicode.
+
+## Goals for the next month
+The next phase is identifying the technical requirement and the content document. This requires diving deeper into the use cases and building the requirements that will be used for the spec, potentially making more granular use cases.
+
+Avneesh: Agrees with William about putting together the content document. He recommends forming a meta data task force. Before we do those things, though, he believes we should define and go deeper into the use cases.
+
+Richard: Important to set up a graphics task force. Decouple that work so it isn’t a dependency for getting through the ebraille discusion.
+
+William: The tactile graphics task force will meet separately and go over what file type/s to support and recommend, how we’ll deal with them. Then they’ll bring their recommendations to the main group. In addition, plan is this meeting will occur once a month, and we’ll primarily do our work via the mailing list and GitHub.
+
+George: Tactile graphics task force can meet whenever they decide? The main content group whenever they decide. Asked if the whole group would meet monthly. If the main group needs to discuss the content document or technical requirements, then they could meet more than that.
+
+Avneesh: Main group will address content, metadata, and other things. Do we want a metadata task force in addition to the TG task force? Is once a month sufficient, given that they will have a lot to work on.
+
+Andrew: Told William he’d like to be on the TG task force.
+
+Go to once a month for eBraille
+
+Matthew fine with once a month, then we can re-evaluate after the holidays.
+
+Manfred; if we have very specific taks, would probably be more efficient to have smaller groups. Maybe a metadata task force.
+
+Richard: likes monthly meetings. Over the next month, he would like the co-chairs to evaluate what the forward plan is, see if the group is proceeding at the correct pace, and then determine if a monthly meeting is a sufficient timeframe.
+
+William, Anja, and DAISY leadership can clarify the plan, including milestones, and then get feedback from the group via email. Once milestones for progress are established, they can determine if monthly is a doable time frame. Anja: You can always email the group and use GitHub to keep things moving. Because everyone is so busy, this may be helpful, rather than trying to align all of the schedules, people can work on things when it’s convenient for them.
+
+Michael and Jen: Agree with this plan.
+
+At William’s request, Avneesh said he would help start the conversation about working on the content document. He referred to Matt and his having the mainstream standards.
+
+William: How can the group contribute until when we meet next?
+
+Matt and Avneesh found we are not at the right place for the use cases to make the content document.
+
+Matt: Start constructing an idea for outlining the spec, which requires an understanding of the technical details of what needs to be included in the content document. This means they will have to go through the use cases again and determine the key requirements. Need to plan out the specifications doc and how it will line up with the use cases. What are the impediments to it being 
+
+Avneesh: We have the technical document, and it would be good to prioritize for a minimal viable product (MVP) and then go back to the use cases and define them more so we can get into the detail of the technical requirements. Matt believes this will take the most work at this stage.
+
+William volunteers to draft the MVP on a wiki and allow everyone to review it by adding comments and making changes. Then with that document in place, the group can go back to the use cases, making them more granular and provide info to flesh out the technical requirements.
+
+Duxbury (David): recommends getting a category of the use case area in time for the next meeting, just to give everybody an idea of what information is needed to fill this out much faster.
+
+Avneesh: Is everyone available after two weeks, it’s a possibility. Making decisions via a teleconference expedites things, but that means we need to make sure everyone is available.
+
+William: Because of the upcoming holidays, he recommends meeting December 13, and then begin meeting in the middle of each month. They could provide a draft of the MVP, and go through a category of the use cases to give everyone an idea of what’s expected. He clarifies that it will not be perfect; it will be a starting point that people can create a better version.
+
+Dan, Jennifer: like the plan because if we can take a category and those who are more experienced can model how we want to present more granular use cases as we're working on them together.
+
+George: December 13 and January 10 meetings? Richard, Dan, William: yes to both. Make them the 2nd Tuesday unless that poses a problem for anyone.
+
+Action Items
+* William will make a draft MVP statement on GitHub
+* William and Anja meet with DAISY before sharing with the group and go over the category of use cases to address.
+* William will email the Tactile Graphics taskforce and start the conversation about its meeting schedule, tasks, etc. Do we need our own mailing list? DAISY has volunteered to make one if needed.
+* Jennifer: Likes the idea of more experienced people can go through a category of use cases and model how to work on them for those with less experience. If they can demonstrate how you define more granular use cases, then she feels like she can work more independently. 
+** Co-chairs and DAISY will meet to discuss which category of use cases to cover at the next meeting.
+
+Next meeting is December 13th and then January 10th.
+
+# 2022-10-18 eBraille Problem Statement Use Cases
+Meeting Notes
+
+Present: Avneesh Singh, Nicole Gaines, William Freeman, George Kerscher, Anya Lehmann, Matt Garrish, Jennifer Dunham, James Bowden, Charles LaPierre, Francisco J. Martinez Matthew Harspool, Dancing Dots, Jen Goulden, Jennifer Sutton, John Ylioja, Peter Sullivan, Ka Michael Hunsaker, Mike Paciello, Orbit Research, Peter Tucic, Rianne LaPaire, Svetlana Vasilyeva, Tkacik Michael, Bert, Lara Kirwan
+
+##Use Cases
+### 6- or 8-dot braille or both?
+
+James will write this use case. What does the group think?
+
+So far none of the use cases for the ebraille file format state which dot configuration we need. This affects how we encode the braille. ASCII is mainly for 6-dot braille, so 8-dot would be clunky. Do we want to focus on 6-dot, 8-dot, or both? 
+
+Peter: If this is an international group, we should account for both since many countries use 8-dot.
+
+Jennifer: both.
+
+Francisco: Why not have both? What about Unicode, since there are codes for both 6 and 8?
+
+James: Clarified that we aren’t discussing the encoding, rather we’re discussing whether it should be 6- or 8-dot or both. We need a meta thing saying it’s 6 or 8, because if it’s 6, you don’t want to have blank lines between rows of braille. 
+
+William: Asked if anyone disagrees about using both 6- and 8-dot.
+
+Dancing Dots (DD): Supports both because we need to... He doesn’t like 8-dot braille, and this technology could be a way to focus on 6-dot braille that would be smarter. Mentioned Louis braille experimented with a lot of dot configurations and concluded that 6-dot was the least ambiguous. Said 8-dot braille is “a fact of life” that we need to accommodate. Dislikes 8-dot and does not think it serves blind people well. Suggests this effort could be a way to focus on 6-dot braille that’s smarter.
+
+James: Most literary codes are 6-dot. DD: Music code is too. 
+
+### Tactile graphics
+William: Concerned there isn’t a use case for tactile graphics.
+
+George: Added one for having a hotspot label you could press to see what the graphic is. He also mentioned one related to the “tour” (aka, an audio description) that can be used in a diagram picture. There are at least two for tactile graphics; he submitted them right after the APH conference.
+
+Peter S: Wants to see those use cases. He has two people he’d like to invite to these conversations. William welcomed that.
+
+James: There are other issues involving graphics, but they aren’t marked as use cases. An example is the text description for graphics.
+
+William: It’s marked as issue #24, content spec, high priority and use case. The deadline for adding use cases was last week, but should we keep the window open a little longer?
+
+Jennifer: High level idea that may be covered by existing use cases, but she would like to add something about geometry and maps. They aren’t exactly what we’re looking for, but are these areas we should cover to see if people can think of use cases when considering geometry and maps.
+
+Nicole: How will we indicate whether images are information-bearing versus “eye candy”? whether the image is “reworked” from being aimed at a visual learner to being displayed in a tactile format. Concerned that there will be an expectation that one could automatically generate this format from another source file format, and it would be immediately renderable without further info or the efforts of a skilled transcriber. Concerned about what it will look like if the groundwork is not laid to provide quality graphics. What workflows do we need to lay out? How will the graphics be generated?
+
+Avneesh: Those are very good points. He’s concerned that graphics are a wide subject that needs a task force that focuses just on graphics, with the participation of the hardware manufacturers. With their help we can figure out device limitations, how the algorithms interpret the JPEG and PNG images, and whether they can be automated or not.
+
+William: Per Nicole’s comment: He assumed we were talking about a prepared file. We need to point out now that there is the possibility that someone will create a “dirty” ebraille file that was machine-prepared where the graphics were just the images that were in the starting file (NIMAS XML, EPUB, etc.), and now the file isn’t that usable—and graphics in particular will have very little (if any) use. It may be worthwhile to have a use case about the quality of the TG and whether or not they’ve been prepared in a specific way.
+
+Peter T: From HumanWare’s perspective, the TGs need to be prepared, and we would need something like a disclaimer to indicate that.
+
+Charles L: We need a use case for maps. Maybe Mike May from Good Maps could provide one.
+
+George: We will need metadata on TG, since some will be for 3D models for external printing or for displaying on of the newer dynamic tactile displays. For example, images in JPEG format will be terrible, so “you need to know what you’re getting.”
+
+Peter S: It may be useful for the reader, depending on their available hardware, to render the TG and have available more than one version of an image to work with.
+
+George: Asked Charles if it would be useful for the group to see all of the work they did at the diagram center with maps that could be produced? We didn’t have a dynamic tactile display—just 2D, 3D, tours, metadata associated with grade level. Said that work may need to be resurrected.
+
+William: We will give people one more week to submit use cases about TGs and other areas, and William will send an announcement to the mailing list. Even if something is added that ends up being about the reading system and not the spec, it would still be useful for a TG task force to address.
+
+Nicole: Avneesh, what do we need to have ready by the November DAISY board meeting? Are we on track to provide information at that meeting?
+
+Avneesh: 90% of the technical analysis document will go to the board, but they are not technical experts. RE use cases: Said we’ve done a wonderful job with the use cases. At the same time, we need to cover the use cases more granularly. The board needs only a high-level view of what’s going on with this project, but this group needs to go into more technical detail.
+
+Francisco: What’s the best way to send comments about the document itself (not the use cases)?
+
+## Technical analysis document review
+Avneesh: This document is on OneDrive, and we need to give the team editing rights to the document. This document doesn’t go into technical integrities, but rather a high level/strategic level view. Main objective of the document: provide high level direction, provide recommendations, define where we’re going. We have analyzed the use cases, pulled out the technical requirements for them, figured out which of the existing specs support these technical requirements (PEF, PDF, HTML, DAISY XTML, etc.). In conclusion we compared the various specs and which is the good way forward. For example, for packaging we identify the specs that are already there. We are not providing a recommendation at this time because when we get into more granular use cases, we’ll be able to figure out the best packaging format. We’re providing the direction that that are three options to choose from in the future. Similarly, we are not providing specific recommendations about graphics, only that we recommend creating a TG task force that works closely with hardware and software manufacturers.
+
+James: Linear braille formats are one file type that aren’t mentioned in the technical document. He isn’t recommending them, just mentioning them in case we want to “close them off” if we don’t want to use them. BANA and Duxbury both, and a Danish one have linear formatting.
+
+Peter from Duxbury: Theirs was intended to be based on the BANA format but he can pretty definitively say that no one uses it. 
+
+Jennifer S: Asked James and Peter to explain what this is.
+
+James: It is a halfway house based on the US ASCII computer code (a BANA standard), and it has markers in the text indicating this is a heading, a table, etc. It meets some but not all requirements for eBraille.
+
+Peter: The markers are pure text. 
+
+James: We should mention this format of braille and then indicate that we will not include it.
+
+Jennifer: Would it help to go through the BANA specs and make sure we cover what that document covers? This is not necessary. 
+Peter: No, it’s not the worth the effort to investigate. If linear braille is needed, it can be done on the fly.
+
+Jennifer D: The linear braille specs are not maintained any longer, and other things cover the issues better now.
+
+Avneesh: We will mention this and then close it.
+
+William: What are thoughts about leveraging the recommendation related to HTML/XHML and CSS for this work and keep DAISY XML as a backup.
+
+James: Concern with XML is that it’s verbose and memory intensive. A lot of braille displays don’t have a lot of memory and pre-processing power.
+
+Peter (Duxbury): While Peter is correct, then cannot be the primary concern in that, of course, pre-processing of something for generation of a more specific format for a particular device is always possible on a PC.
+
+James: Yes. Would like to compare the size ratio, for example, for a typical book in standard BRF format, as it currently is, in PEF format as it currently is, as an EPUB as it currently is, just as a size comparison.
+
+William: Size and complexity need to be considered, and we have agreed we wouldn’t limit ourselves to only what a low powered device can handle. While NIMAX XML files have a lot of images and can get very, very large, not all the images would need to be reproduced; that throws off the size a bit. Will share some of the work in this area on the mailing list. Asked team to share other info if they have it.
+
+Francisco: Said he tends to defend BRF because “we’ve” been very happy with it. The only problem with that format is that it’s underdeveloped. But it has potential. It’s XML and you can do with it the same thing with a DAISY book. It isn’t that these file types are not capable... they just need to be implemented. EPUC and DAISY are more developed than PEF. How long would it take to develop EPUB or PEF to become the standard we’re looking for? It’s hasty to discount PEF, because it isn’t developed yet. It’s hasty to discount HTML at this point.
+
+James: Correct that PEF handles the internationalization issue, but it does not word-wrapping, document semantics, and it doesn’t handle graphics to his knowledge. That’s three out of four. Do you agree with that?
+
+Francisco agrees, but says it has potential.
+
+James: Reiterated that he isn’t advocating this, but DAISY, EPUB, and HTML already have document semantics, graphics, and word-wrapping. The only thing it doesn’t have is internationalization of braille. That’s why the document leans towards the XML-based systems.
+
+Avneesh: Two options: Keep PEF as the base and put everything that DAISY and xHTML provide into PEF. Or we keep xHTML or DAISY XML as the base and put PEF qualities into DAISY and xHTML. In our analysis, we found that putting PEF qualities into these formats is much easier than putting all the qualities of these formats into PEF.
+
+Francisco: He just doesn’t want to lose whatever we already have with PEF. I don’t mind if it’s PEF we go for or if it’s EPUB, but PEF has something. I’m not sure if that something is in those four options/big groups that were mentioned. If whatever we get has the functionality that PEF has today plus everything else, I’m happy with that.
+
+William: That’s a good point. 
+
+Jen: RE HTML having all these advantages but that it’s challenging to make updates because: Do the benefits of HTML outweigh the challenges?
+
+William: The document lays out those challenges, but it may not go into specifics.
+
+Avneesh: Extending HTML so the browsers get all of these capabilities is a huge challenge. Includes Mozilla, Microsoft, Google, etc. players. The workaround is the same as what we did in the EPUB world: We added extensions to Access HTML and CSS, so if you open those files in the browser, they will render them properly. The browsers know what is “garbage” and won’t use that. But braille displays, know and will use the attributes.
+
+Bert: We cannot enhance PEF to include everything, but do we need to choose between HTML and PEF and CSS, or can we bundle them in the same file in a zip package?
+
+George: Concerned about the architecture. Having all of the capabilities we want may be impossible to implement. While it’s necessary to be able to add TGs to PEF, we are going to have files that are focused on embossers that have different capabilities. 
+
+Peter S: George, we need to be careful to stipulate there are two different kinds of implementations. One is to produce and the other is to render. Asked if George was specifically asking about producing.
+
+George: I’m afraid of a reading system that will need to be built that will use the features, but production/the authoring side of things is a big issue too.
+
+Peter S: If you’re talking about having different versions of the file formats or devices with different capabilities, it’s very important to include metadata that will help users to find the different versions of the files. 
+
+Avneesh: Bert is the principal engineer of the DAISY pipeline project, and he is the person who is starting the transform of PEF and digital XML.
+
+William: Should we post the technical analysis document on GitHub and edit it? If you aren’t comfortable using GitHub, you can ask questions via the mailing list.
+
+Michael H: thinks having it on GitHub is a good idea, especially since it's version controlled. It helps us see the thought processes that happen as we come to a consensus.
+
+Avneesh: Would it be better to put it on a wiki page instead, with markdown? The team decided that the wiki would be the better place to house this document.
+
+James asked if we need to state that we won’t cover markdown. Avneesh said there are many challenges with markdown.
+
+Dancing Dots: Please explain the difference between points 1 and 8: the reflow of information and the dynamic spatial arrangement of things.
+
+James: Explained each of these items. Reflow is about ordinary text/an ordinary paragraph. If you create it for a 40-cell braille display, you want to still be able to read it on a 32-cell braille display. Line breaks will be in different places, but you don’t want “long line short line syndrome,” where one line is long, the next has 3 characters, and then you have to pan again. #8 is about how to display tables specifically. He wrote in a comment that there are many ways to display a table, not just in tabular form or what in the UK they call paragraph form (linear form in the US?).
+
+William: It’s also things like vertically arranged math problems, e.g., nine math problems with three per row, and you need enough markup that you can reproduce in a way that makes sense on a line length that’s not necessarily the same as the line length the material was prepared for.
+
+James: That has direct application to bar-over-bar music, where you have variable sized “chunks,” e.g., rectangles, which you need to rearrange if you don’t have enough line space.
+
+William: That sounds like it’d be specifically interesting to Dancing Dots.
+
+Avneesh: Is there anything else, in principle, that we need to address in the technical document (not just the wording)? Is there anything problematic that would mean we should not move ahead?
+
+Charles: XHTML is the format we used in the EPUB specification that we kind of regretted, wants to make sure we don’t go down the same rabbit hole.
+
+Avneesh: That’s a decision we will make later. HTML/XHMTL—We want to avoid getting into that, because last time that discussion took a year and a half last time. He will indicate that HTML or XHTML is something that will be decided later. He will post it to the wiki page tomorrow.
+
+William: will post an analysis of the different file sizes and how they change from BRF to PEF. There isn’t a lot of room to compare NIMAS XML to EPUB, but we can at least compare NIMAS XML to PEF and BRF, and so on. If others have analyses, they would like to share, please send it to the list.
+
+Two weeks from now is the DAISY board meeting, so we won’t meet for another month and do most of the work through GitHub and the mailing list.
+
+# 2022-9-20 DAISY eBraille Meeting
 
 In Attendance: Richard Orme, George Kerscher, William Freeman, Avneesh Singh, Matthew Horspool, Jennifer Sutton, Andrew Flatres, Anja Lehmann, Basile Mignonneau, Bert, Charles LaPierre, James Bowden, Jen Goulden, Jennifer Dunnam, Michael Ryan Hunsaker, Peter Tucic, Sarah Bradley, Svetlana Vasilyeva, Tkacik Michal, Venkatesh Chari, Lydia Smith
 
@@ -241,7 +521,7 @@ Avneesh acknowledged APH for taking the initiative and starting the problem stat
 
 Meetings: 2nd and 4th Tuesdays of each month. Next meeting: August 23 at 14:00 UTC (7:00 a.m. Pacific). Richard will send a calendar invite for the next four meetings.
 
-# 25 July 2022 eBraille Working Group
+# 2022-7-25 eBraille Working Group
 
 In Attendance: Avneesh Singh, Richard Orme, Anja Lehmnan, James Bowden, Greg Stilson, George Kerscher, Thomas Kahlisch, Tamera Rory, Basile Mignonneau, Charles LaPierre, Davy Kager, Flavia Kippele, Manfred Muchenberger
 
@@ -299,7 +579,7 @@ Richard said we should have the document “good enough” at next meeting and m
 
 The group decided when to meet next.
 
-# DAISY eBraille Meeting July 15th, 2022
+# 2022-7-15 DAISY eBraille Meeting
 
 In Attendance:
 * Richard Orme—DAISY Consortium Chief Exec (UK)
