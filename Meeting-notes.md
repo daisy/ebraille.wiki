@@ -130,7 +130,7 @@ Meeting Notes
 
 Present: Avneesh Singh, Nicole Gaines, William Freeman, George Kerscher, Anya Lehmann, Matt Garrish, Jennifer Dunham, James Bowden, Charles LaPierre, Francisco J. Martinez Matthew Harspool, Dancing Dots, Jen Goulden, Jennifer Sutton, John Ylioja, Peter Sullivan, Ka Michael Hunsaker, Mike Paciello, Orbit Research, Peter Tucic, Rianne LaPaire, Svetlana Vasilyeva, Tkacik Michael, Bert, Lara Kirwan
 
-##Use Cases
+## Use Cases
 ### 6- or 8-dot braille or both?
 
 James will write this use case. What does the group think?
@@ -280,6 +280,135 @@ William: will post an analysis of the different file sizes and how they change f
 
 Two weeks from now is the DAISY board meeting, so we won’t meet for another month and do most of the work through GitHub and the mailing list.
 
+# 2022-10-04 eBraille Problem Statement Use Cases
+
+Present: Thomas Kahlisch, Avneesh Singh, Nicole Gaines, William Freeman, George Kerscher, Scott LaBarre, Tamara Rorie, Anja Lehmann, Matt Garrish, Jennifer Dunham, James Bowden, Charles LaPierre, Alice O’Reilly, Francisco J. Martinez Calvo, Manfred Muchenberger, Richard Orme, Matthew Horspool
+
+## Agenda
+1. Housekeeping
+> Reminder about recording and notetaking policy
+> Reminder to introduce yourself briefly when speaking
+2. Finalize use cases and priorities—Main topic here will be to ask if there are any objections to the priorities currently in the GitHub project. Then we will discuss the following topics:
+> Number of files to be bundled (just the braille volumes, or do we need to include a TTS file and potentially other versions of the same file)
+> Metadata—what do we need to include here? Is everything adequately represented in [ticket #27](https://github.com/daisy/ebraille/issues/27)?
+> Semantic markup—what do we need to include here? Is everything adequately represented in [ticket #28](https://github.com/daisy/ebraille/issues/28)?
+3. Open for discussion of topics from members
+4. Discussion of next steps
+
+##Finalize Use Cases and Priorities on GitHub
+### Priorities
+Avneesh defined priorities
+High required for spec to be successful
+Medium may want to include in future revision and may be able to add them in the first version
+Low out of scope
+
+James emailed William and Matthew about use cases. William will bring them up in the course of this meeting.
+
+### Current tickets to discuss
+Manfred: Would like TTS to be a high-priority use case, rather than medium or low. William: It’s currently medium.
+
+Three use cases to discuss:
+* Will there be a TTS file? Other versions of the file, such as uncontracted?
+* Metadata [ticket #27](https://github.com/daisy/ebraille/issues/27)
+* Semantic markup [ticket #28](https://github.com/daisy/ebraille/issues/28)
+
+### Relevance of TTS to Germany
+It’s not relevant in every language but is def relevant in German contracted and uncontracted. Important for user to be able to switch between listening to it and reading it on the braille display. For example, start the book, listen to it via built-in TTS, and then switch to reading it on the braille display. We want error-free contracted braille. To make that happen, we’ll need the file of the original text and the contracted braille ASCII files. His group plans to package the braille edition of ePUB, text from commercial ebook and an ePUB to switch between the two. We were not planning to put in preprocessed TTS audio—just the TXT file that can be read by a TTS. Manfred indicated that this is important for the user and for the Library for the Blind, so it would be convenient to be able distribute this in one package.
+
+### Discussion
+William: Can this be left up to the reading system? Can the reading system back-translate the braille in German? Manfred: It’s not possible.
+
+Anja: There are notetakers that can back-translate, but the results are not really good. She uses the notetaker and has the notetaker translate into contracted braille.
+
+Richard: current usage of digital text in ePUB or Word file, where users have the TTS, e.g., and an on-the-fly translator to read the braille. Agrees with Manfred’s comment about linking use of TTS with different contractions. In this new standard, we want to include all of this in one file. The subject of the debate is whether or not to include in the first version of this new standard/approach the ability to use multiple versions in one file. Scope question: can we go straight to supporting multiple versions in the first version, or is this a solid use case? Does the format support it (not just a reading-system issue)? Do the authoring systems support it?
+
+Manfred: While this is complicated, but if we don’t describe the mechanism in the standards, it would be harder to do this later. Avneesh agrees.
+
+Francisco: How difficult will this be to do in the future? Will it be easier to do from the start? Consider instances where you have multi-volume works that need several files int he same package. Thinks this is a high priority.
+
+Avneesh: 1) What Francisco is asking for is different from what Manfred is. If you have multiple volumes, the reading of the files will go first to second to third and fourth. This is marked as high priority. 2) Manfred is asking for two parallel tracts of files, essentially packaging two applications into one. For usability it is very important. It is marked medium because we want to consider in the design, but Avneesh is concerned whether it will be possible to do this within one to one and one-half years. The reason is that multiple rendition specification is nearly dead. It is too complex. There are technical issues that need to be resolved before an agreement can be reached. There’s an issue of synchronizing different files. Multiple rendition uses Manfred’s approach, but the publishing industry has not picked up CFI software. We have to verify if this is the right approach or if we need to look mapping IDs. This needs to be part of the design consideration, but it should not be part of version 1.
+
+Manfred: It’s true commercial publishers won’t need this—they distribute braille files, but is that who we’re expecting to use this?
+
+Avneesh: Multiple file specifications are not technically mature. It may work with CFI, but we don’t know if will work with all languages. These are the issues that need to be resolved before we can move forward, and it is not feasible to address them within the year-and-one-half timeline.
+
+Robert: Has a braille display and uses JAWS simultaneously. If we include the braille translator in the device, you could create an ePUB file while the device synchronizes. Would like to control the braille grade and mentions a use case about technical documents that could be hard to read in, for example, contracted UEB.
+
+Matthew: 1) Need to distinguish this from packaging multiple versions of braille in the same package. When talking about multiple braille versions, he wasn’t referring to their being in the same package. 2) Per Robert’s point and to ask Manfred: What are the situations in which forward-translation is not sufficient? What would the use case of needing this in an ebraille file and not an ePUB file?
+
+Manfred: We already distribute ePUB files. You can read them on a braille display, but in the case of contracted German braille, there are a lot of faults with them. The quality is not good. Is our main use case to print braille or just braille displays and if just braille displays, is it worth it to have a new file format just for that?
+
+Ka Li: This being medium priority makes sense. For those who want to learn different languages TTS with contracted braille, have it synchronized, and to include multiple files of text and good quality transcribed braille is important. 
+
+William: There are a lot of good points for why to use the TTS file. Is it okay to keep it as medium priority with the caveat that we will include it in our discussion of the first draft of the specification. As we consider what we want to model this off of, what already exists, we would consider the addition of the TTS file and the synchronization ni the first spec. We don’t want to cut ourselves off from this option in a future revision.
+
+Avneesh: Can we consider doing this in the first version, but if we aren’t successful will it be okay? Concerned about technical details. Strategically, if we design ebraille we should design it the way Manfred wants to package the ebraille files in ePUB or another specification, he should be able to do it.
+
+Manfred: If SPS is the only organization that wants this, we don’t want to stop the group from doing something, but it is fine if we can put this under consideration.
+
+Avneesh: We seem to be agreed that we will make it part of the design. When it becomes part of the specifications depends on the workload and when we can achieve it in the timeline.
+
+Orbit Research: Supports having this capability as part of the design, although he understands it probably cannot be part of the first version.
+
+William: It’s still medium priority, but we will def make sure it’s part of the design from the start even if it isn’t implemented in the first version.
+
+### Metadata
+William: James Bowden submitted this idea. He isn’t trying to make an exhaustive list. The reason for this ticket and the markup ticket is that there were several tickets were covering different aspects of metadata. This is meant as one ticket that covers why metadata is important and how to include it and what to include.
+
+His is one ticket that covers title, author, publisher, publish date, ISBN. It references several tickets: page layout information (characters per line, lines per page), braille grades, braille code, and producer name. Does anyone have anything else that want to add to this ticket? William will add it to the ticket as something that was discussed in today’s meeting.
+
+Robert: There needs to be a ticket for tactile diagram that says what system it runs on. A tactile diagram that can print on a View Plus Technologies printer or an index printer is a different file format, as opposed to a 3D diagram you can print on capsule paper. There should be a tag in there that indicates those images. William added knowing the medium and hardware requirements to the ticket.
+
+Francisco: Made a comment with a link to NLS. The metadata they use is divided into two: core metadata (8 elements) and the extended metadata elements (many are important but including them may be too much for one ticket). He recommends including the 8 core elements (or at least a few of them). While he thinks the extended metadata is important, there might not be time to include it at this phase.
+
+Avneesh: He summarized the group’s desire to make metadata a high priority and that we should move metadata forward. Suggests that the details be addressed in a smaller group.
+
+Charles: Agrees to set up a task force to discuss metadata. Two additional points: 1) include accessibility metadata (how to handle tactiles in this package). 2) Bookshare specifically also requires copyright date, copyright holder, and a synopsis.
+
+Group agrees that metadata is a high priority and we will need a group in the next phase to what the actual metadata requirements will be.
+
+Matthew: Include metadata about the file or about the book? He wants to discuss this at some point, not necessarily now. William added this question to the note. He also added that a taskforce will formed to discuss this subject at the next phase.
+
+### Semantic markup
+This is marked as high priority. It is referenced somewhat in the problem statement. This ticket is meant to cover several use cases. The use case was more about the reading system, but it’s definitely considerations we want to make sure are included in the file standard. If we include semantic markup, there are navigation possibilities to consider. There was a lot of discussion in the ticket about how to show and hide elements and if you want the ability to back-translate at all. Also included were how braille code changes should be handled. If you don’t mark those up, how can you back-translate? We need to identify when a change would take place. We won’t discuss everything that needs to be included in the list, but are there are questions about anything in the ticket?
+
+Jennifer made two points: 1) It doesn’t seem like a semantic-markup issue, but rather an issue of showing/hiding and the potential suppression of extra blank lines. It seems like a reading-system issue. Potentially notetakers or braille displays with screen readers can manage this? Is additional lines out of scope? 
+
+William: Braille displays using current braille file types do suppress blank lines. With ebraille, where do those blank lines come from? If we’re using markup and separating from its presentation, suppression of blank lines should be easier since reading systems will be supplying the blank lines.
+
+Jennifer: The semantic idea of marking up every single line so it can have a tag to “hang its hat on” to figure out what to suppress doesn’t make sense. Not sure if this is a semantic issue at all.
+
+Avneesh suggested Jennifer add this as a separate issue on GitHub.
+
+Matthew: The more markup we add to the file, the less like a traditional BRF file it looks and the harder it will be to reflect what the transcriber actually wants. Transcribers may add blank lines as part of typical braille formatting. 
+
+William: BrailleBlaster uses markup in the creation of files (Duxbury may too). Even though transcribers have the possibility of using markup, a lot of them simply hard-code things using generic styles. Do you we leave the option to hard-code things? Do we have them rely on generic styles, even though it limits navigation possibilities. If we don’t include it, that limits the possibility that transcribers will use this file type.
+
+Charles: With semantic markup where you can have preformatted text and add in the spaces and have tags around it so when a braille transcriber wants those spaces, they can put it in there and it will be tagged as such. Also, the tagging of code could solve the issue of regular text versus code. You could put on a different braille translation or not translate in the semantic markup as well. Having it in there could solve both types of issues.
+
+William is adding all of this info to the ticket, preceded by “at the meeting.”
+
+Avneesh: There may be special semantic-markup issues for braille. If we can identify what specific markup that is required for the braille but is not part of the DTBook XML or the HTML specification, it can be highlighted. It will things clearer, whether we can reuse xHTML or DTBook.
+
+Manfred: We produce braille from an XML source and use some specific braille markup... that we don’t use in large print. There are several texts that are only used for braille, e.g., capital letters. Not sure if this is production-related or something we can figure out in the file form.
+
+Avneesh asked him to send him information about that. In a conversation with William a year ago, he said there are two types of paragraphs: block and simple. In the DAISY XML and HTML, we have only one kind of paragraph. If there are other differences—something we need in braille—we should have a list of these things.
+
+Matthew: He doesn’t disagree. He doesn’t know if DT Book has it. HTML has the notion of classes and CSS. Would it be possible to use HTML with a special type of CSS that allows us to add those extras in? It’s a special type of paragraph but it’s still a paragraph.
+
+Avneesh: If we have a list, we can see if CSS can achieve it or not.
+
+William added this to the ticket and will review previous drafts to see if something else can be added to this ticket. He asked others to add their comments as well.
+
+## Next Phase
+Deadline to finalize use cases is October 11. Make sure you create any issues or add your comments to issues already in there by October 11.
+
+Richard: Suggested that when we meet October 18, we can review use cases and see what is emerging in terms of technical requirements.
+
+At the October 18 meeting, a future meeting schedule will be discussed.
+
+### Comments:
+If you have further comments about any of this, post them on GitHub or send them to the mailing list.
 # 2022-9-20 DAISY eBraille Meeting
 
 In Attendance: Richard Orme, George Kerscher, William Freeman, Avneesh Singh, Matthew Horspool, Jennifer Sutton, Andrew Flatres, Anja Lehmann, Basile Mignonneau, Bert, Charles LaPierre, James Bowden, Jen Goulden, Jennifer Dunnam, Michael Ryan Hunsaker, Peter Tucic, Sarah Bradley, Svetlana Vasilyeva, Tkacik Michal, Venkatesh Chari, Lydia Smith
