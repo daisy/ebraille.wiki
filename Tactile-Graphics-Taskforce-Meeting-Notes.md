@@ -6,11 +6,11 @@
 * Danielle Montour, APH Customer Service
 * Leona Holloway, PHD Student in Graphics and Accessibility and Braille Transcriber
 * Svetlana Vasilyeva, Lead Assistive Technology Specialist, Elita Group
-* Tina Herzberg, professor and coordinator Uni California Upstate
+* Tina Herzberg, professor and coordinator University of South Carolina Upstate
 * Mike Paciello, Director, Accessibility Implementation Pearson
 * Avneesh Singh, COO DAISY
 * Tkáčik Michal, coordinator for Braille Authority of Slovakia
-* Susan Osterhaus, Iowa statewide mathematics consultant, also on BANA tactile graphics committee
+* Susan Osterhaus, statewide mathematics consultant for TSBVI, also on BANA tactile graphics committee
 * George Kerscher, Chief Innovations Officer, DAISY
 * Dan Gardener, CEO, ViewPlus
 * William Freeman, APH Tactile Technology Product Manager
