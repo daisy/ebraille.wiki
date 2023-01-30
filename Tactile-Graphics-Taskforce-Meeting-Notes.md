@@ -4,8 +4,8 @@ Attendees: George Kerscher, Steve Landau, Ashley Nashleanas, Avneesh Singh, Dan 
  
 ## Agenda
 * Housekeeping:
-** Remember to say name before speaking
-** Co-chairs, Mike Paciello and Danielle Montour
+  * Remember to say name before speaking
+  * Co-chairs, Mike Paciello and Danielle Montour
 * Review Problem Statement
 * Use Cases
 * Next meeting
