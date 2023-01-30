@@ -8,8 +8,8 @@ Matt Garrish, Svetlana Vasilyeva, George Kerscher He / Him# Missoula# Montana, C
 
 ## Agenda
 1. Housekeeping
-  a. Please remember to say your name before speaking.
-  b. Notes for all meetings and for the tactile graphics taskforce are available on GitHub.
+  * Please remember to say your name before speaking.
+  * Notes for all meetings and for the tactile graphics taskforce are available on GitHub.
 2. Minimum Viable Product document
 3. Granularity of Use Cases
 
