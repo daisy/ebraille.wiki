@@ -1,4 +1,184 @@
-Meeting notes will be added to this wiki page. Plan is to add them after each meeting but there's some catch up that needs to be done. New meetings will always be an h1.
+Meeting notes will be added to this wiki page. New meetings will always be an h1.
+
+# 2022-12-13 eBraille Working Group Meeting Notes
+13 December 2022
+
+Present: Richard Orme, Avneesh Singh, Francisco J. Martínez Calvo, Ashley Nashleanas, Jennifer Dunnam, Susan Osterhaus, dan.gardner, William Freeman, Manfred Muchenberger, John Ylioja, Danielle Montour, Marty McKenzie, James Bowden, Steve Noble (Pearson) (Steve Noble), mischa and marlies at SBS, Orbit Research, Sara Larkin, Basile Mignonneau (Association Valentin Haüy), Ka, Jen Goulden, Robert
+Matt Garrish, Svetlana Vasilyeva, George Kerscher He / Him# Missoula# Montana, Charles LaPierre - Benetech - San Jose CA, Michael Hingson, Matthew Horspool (UK Association of Accessible Formats), Mike Paciello, Bert, Jenna Gorlewicz, Tkáčik Michal, Jennifer Sutton
+
+## Agenda
+1. Housekeeping
+  a. Please remember to say your name before speaking.
+  b. Notes for all meetings and for the tactile graphics taskforce are available on GitHub.
+2. Minimum Viable Product document
+3. Granularity of Use Cases
+
+Discussion of organizational representation
+Richard: We have been approached by some of the braille standards groups, which want to discuss how this initiative might relate to their work. Five-part way of working together:
+* Understand how this initiative will interact with braille-standards bodies/authorities. Examples are World Braille Council, BANA, International Council of English Braille, etc.
+* Approach is to develop future braille and graphics file formats through consensus approach
+* Recognize the contributions from braille standards bodies are warmly welcomed to participate. Those who wish to participate will need to complete the application form on the Daisy website. If we're officially informed that someone is from a braille standards body, we will recognize in the meeting notes that they are participating in an official representative capacity.
+* On request, we will provide a written status report for the meetings and newsletters of these entities.
+* On request, we will field someone to the meetings of braille standards bodies to discuss the initiative and answer questions.
+
+Francisco is representing the Spanish Braille Commission.
+
+James Bowden mentioned that many participants are wearing multiple hats and that the contributions of hardware and software developers are equally relevant to those from braille authorities. Will we indicate their representation?
+
+Richard suggests we do that and put that info at the top of the meeting notes. 
+
+William said he would like to keep a running list so Lara Kirwan and William can keep track of the info in the notes.
+
+Matthew mentions we could include the organizational representations in a separate document on the website. He also mentions that we should ensure we reach out to braille organizations. Richard would like guidance on how to know who to invite; multiple people recommend asking Judy Dixon.
+
+Jen talks about having more than one role. She indicates she is participating thanks to the support of the company she works for but that she is officially representing BANA, not her employer.
+
+Richard asks why approach Judy. She is president of ICEB and has good relationships with English braille authorities, was involved with the World Braille Council (WBC), and has a "fantastic phonebook." (Kim, who has attended these meetings, is chairman of the WBC.
+
+It is agreed to put the attendees and their organizations in a separate document.
+
+## Minimum Viable Product (MVP) Document
+### Making Change Suggestions
+William: This document is on the GitHub. Its purpose is to determine the bare minimum for us to consider this document is complete—even if we add to it later. These helps us declare what our purpose/priorities are. He wrote a draft and then worked with people from DAISY and with Anja to refine it. Thanks to those who have already entered comments in the document. Does anyone want to add to or questions to ask about it?
+
+### Language Changes
+George mentions the need to include to include something about the mechanism for changing the language via, e.g., ePUBs or HTML documents. 
+
+William: Says it makes sense and would be easy to include this something about language changes to the MVP. Right now, it includes only braille code changes and braille grade changes. There has been discussion about this topic on GitHub. William says he thinks how the creation software handles language changes would be the same mechanism as code and grade changes.
+
+Matthew asks if we really need a language change. If we already have code changes, is language change necessary? The code change would already address the language change. William indicates he doesn't know enough about international braille NS; he asks if changing the code automatically changes the language or if there are instances where a language change would be needed. If not, it should still be possible to back-translate.
+
+James from the UK is concerned about the emphasis on backtranslation, since this is a braille-first file format, and some codes cannot be backtranslated with 100% accuracy. George says that people complain about the automatic translations to braille being accurate, and he echoes James concerns.
+
+James Bowden says it makes sense to have this kind of markup as "advisory."
+
+Michael says they are having to deal with similar issues. Using their Slovak braille codes with another language, such as for names and streets, they either use their Slovak letters or if there is some longer text, they will switch to a different code.
+
+Svetlana thinks that language changes are still important, as multi-language documents are used a lot. It's not complicated for them because it is legend-based languages. Sometimes it can get quite complex.
+
+James Bowden says the braille file contains braille characters, no matter the print script, what advantage is there to mark the language change in the braille apart from backtranslation?
+
+Manfred, who says he is not a braille expert, said that since we will be using Unicode the letters are less complicated. Still thinks that language is important, especially if the book has more than one language in it.
+
+Matthew Horspool, still not convinced and thinks the code switches would handle that. From a user's perspective, it would facilitate automatic cataloging. E.g., if a person wants the book in SEB, they would know right away if the braille is in UEB.
+
+William mentions that this info can come in metadata. James concurs and reminds the group that this is advisory.
+
+George says that we have the lang attribute in every markup language, so it "comes for free" as an attribute for that word, sentence, or paragraph. Then its up to the reading system to do what is appropriate. He has settings on his machine to switch to a different language as needed. Other reading systems will be similar.
+
+William asks about—for the MVP—the possibility of identifying language, code, and grade changes in markup but not require them. Have users/customers demand them if they need to, but not require this.
+
+Manfried: RE the MVP in general and perhaps in this case specifically: Should we have a mechanism in place that does not prevent use cases from going further? So while we don't have to have the language in there, but we should not prevent our new standard from including it.
+
+William clarifies that the group has not settled on whether we should allow these things but not require them, and he asks if it this could be something that a group could require locally. Does that over-complicate things?
+
+Dan Gardner: This could be optional, not required; this is how he does project-planning.
+
+Richard: The MVP as a document could include something about language markup but having it would not a requirement in produced documents.
+
+Avneesh: Clarifies the purpose of the MVP is to pinpoint what this group should be working on. Later, we can discuss what will be mandatory features versus what will be optional feature. Do we want to invest time in creating the content for the 1) switching the braille codes or 2) switching the braille grade, and 3) switching the language? Language will be free, but we'll need to work on braille code and grade changes.
+
+William: Thinks it would be useful to include braille code and grade changes. These will be useful in many parts of the world, even if not everyone uses them. Otherwise, backtranslation will be much harder for everyone. 
+
+Dan asks if the MVP includes anything about providing the actual equivalent text so you don't have to rely on backtranslation.
+
+William: Yes, there has been discussion about and there is a use case for things like text-to-speech (TTS) and interlined embossing.
+
+Robert: Asks about whether somewhere in the spec this information is included in the file somewhere.
+
+George points out that this is in the metadata. He then says that the more markup we allow (though not necessarily require), the better off we'll be in twenty years.
+
+George says that whenever there is a transition in the braille, like going to Nemeth or Music or something, is there a standardized way to identify those transitions? William says that's true for UEB but not necessarily for other braille codes.
+
+James concurs and says sometimes there are just layout differences that indicate braille code changes.
+
+Richard reminds that we're discussing the MVP of the specification—not the file format that will be produced later, already in the MVP are braille code and grade change, and the group seems to be saying we should include language changes in the specification; further on we can decide whether these are required or optional in the files that are produced.
+
+William names the categories currently in the MVP:
+* navigation,
+* semantic markup (SM), with list of different types of SM
+* formatting,
+* tactile graphics,
+* metadata—long section on this and what kinds of metadata we're including, and
+* encoding (indicates we are going to use Unicode UTF 8)
+
+If you have questions, notice omissions, etc., you can put comments in the MVP or discuss them now, especially if it's something controversial.
+
+### Type forms/Emphasis
+James asks William to say more type forms and emphasis—Are they for showing/hiding text? Wouldn't we have to specify that as well as use indicators for these things? Why are we including them?
+
+William says the purpose is primarily for backtranslation, doesn't think it will be necessary to include indictors for showing/hiding text. He gives examples from UEB where there's markup for type forms and emphasis, such as bold and script, and says it would be useful to have mark up for these even though there are indicators in the braille to represent them.
+
+James mentions that there are different ways italics can be shown in different languages and that's a lot to expect from readers.
+
+Matthew: Is in favor of hiding the indicators. Asks if James if he wants to hide the text between the indicators.
+
+James: Not the text, just the markup. This is in one of the use cases.
+
+Matthew: The indicators will be shown as braille dots, so do we need to say what the indicator is or can we just say this is bold or this is italic or this is general, etc.? He was curious because he was wondering about the possibility of hiding these indicators. What are the things that one might want to hide or note hide? Matthew says you'd have just a generic indicator type and then separately localize them for each braille code.
+
+Robert doesn't think you'd need the indicators in braille when backtranslating the text, doesn't think you'd want the indicators in print.
+
+James says that is not entirely true but the print is different typeface and it is deliberately ignored in braille. Example: In print, most headings are bold, but in braille the bold is ignored since centering the heading is sufficient.
+
+William was thinking that the markup would only indicate when emphasis was used in braille and not worry about times when it was suppressed.
+
+Robert talks about how odd it would be to include markup for something that is not included in braille.
+
+Jennifer wonders if we want the styles to do some of that. If we can allow the styles to handle the backtranslation.
+
+Matthew says he agrees. He says when he was a transcriber he would remove emphasis early in the transcription process. If he had to put this information into one of these new eBooks, he'd have to change his workflow substantially. He would not be in favor of including emphasis info that isn't currently in the braille already.
+
+William says as a transcriber he wouldn't want this either. There aren't enough transcribers right now, and they already have a difficult job following all the rules. 
+
+### Handling Further Discussion of the MVP
+Manfred asks about what the preferred method is for discussing the MVP further.
+
+William says you can edit directly, comment on the ticket, or email the mailing list. 
+
+Avneesh prefers commenting on GitHub so that this one issue will be in the same thread. If it's difficult, then send an email.
+
+George says that on GitHub if you sign up for notifications, you'll get an email when someone makes a comment; if you reply to that email it will be inserted as another comment in the issue.
+
+William suggests that when you want to reply to the email you select the entire email message, delete that message, and then draft your reply. Otherwise, the original email will be included in the comment on GitHub—there will be a lot of unnecessary text, which may prove problematic visually and with a screen reader.
+
+### How Software Reads Files/Formatting
+Basile asks about use cases, mentions how on the DAISY reader, files read differently depending on which tables is used. Duxbury and LibLouis do not interpret the code the same way. Should we work on another table, or should we unify the existing tables RE these new codes (not the text—just the code)?
+
+William asks how applicable this will be since this is a braille-first document and it will happen at document creation. Is this accurate? LibLouis doesn't do markup at all, right?
+
+James asks if this is where the CSS comes in. The HTML markup behaves differently in, e.g., Duxbury and LibLouis. 
+
+William doesn't think LibLouis addresses style or markup.
+
+James: LibLouis uses Unified Tactile Document Markup Language (UTDML) for markup.
+
+William says that this is happening at document creation, so we shouldn't run into this issue. James is wondering if this is a CSS issue. Basile clarifies that a non-breaking space will get interpreted differently by LibLouis and Duxbury.
+
+William said we will address this issue with a validator and exemplars, which can be opened by reading software. Assuming you can open these files, work with them, and meet these requirements, then you can say your reading software supports this file type.
+
+## Next Meetings
+We will stick with our plan to meet the second Tuesday of every month, only discussing meeting dates when we there's an exception. We will keep two meetings on your calendar at all times. The next two meetings are:
+* January 10, 2023, 10:00 a.m. ET
+* February 14, 2023, 10:00 a.m. ET
+
+## Use Case Granularity
+See Avneesh's ticket about the MVP
+### [Issue 42: Breaking Navigation Further](https://github.com/daisy/ebraille/issues/42)
+Avneesh created an issue (#42) that makes one of the issues about the MVP more granular. Check that out on GitHub, and we can discuss that if there are questions.
+
+### [Issue #11: Open Files Quickly](https://github.com/daisy/ebraille/issues/11)
+William added an issue (#11) about opening files quickly. The overall purpose of the ticket is to discuss volume divisions, but "open files quickly" is a more granular use case of that subject. We can create separate tickets that go into more detail about different aspects/use cases that fall under the umbrella of volume divisions. More granular tickets could address having a spine; allowing reading systems to sort through the files, know how they're related, and know which to open; the need of the reading system to remember your last position. The group may think of others related to open files more quickly.
+
+Jennifer Sutton asked if there's an example of the standard way to indicate dependencies.
+
+William: Avneesh's ticket entitled Breaking Navigation Further talks about how navigation should be broken down in a more granular way. In this ticket, he refers to the ticket number that his ticket relates to with the keystrokes #41, and GitHub automatically made that keystroke combination a link to issue 41.
+
+George said you can add a label too.
+
+Avneesh: Asked William to add an issue about backtranslation.
+
+If you have more granular topics of use cases already on GitHub, please add them. The point is to get into the implication of the topic. Try not to worry about doing this incorrectly. If something is done incorrectly, it can be corrected. Once some more granular tickets get posted, William will send the mailing list links to those issues.
 
 # 2022-11-29 eBraille Working Group Meeting Notes
 
