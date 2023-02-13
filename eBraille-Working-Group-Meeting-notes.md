@@ -1,5 +1,89 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# 2023-1-10 eBraille Working Group Meeting Notes
+10 January 2023
+
+Present: Richard Orme, Ryan Hunsaker, Tkáčik Michal, Manfred Muchenberger, Marty McKenzie, Judy Dixon, William Freeman, Avneesh Singh, Kim Charlson, Anja Lehmann, Jennifer Sutton, Mike Paciello, John Ylioja, Danielle Montour, Jen Goulden, Lara Kirwan, Jennifer Dunnam, Reiner Delgado, Charles LaPierre, Susan Osterhaus, Joshua Miele, Basile Mignonneau, Francisco J. Martínez Calvo, Svetlana Vasilyeva, George Kerscher, Tina Herzberg, Matthew Horspool, Nicole Gaines, James Bowden, Caryn Navy, Sile O'Modhrain, David Holiday, Bert, Jen Tennison, Jenna Gorlewicz, Robert
+
+## Agenda
+* Housekeeping
+* Further Discussion of MVP
+* Breaking Down and Elaborating Use Cases
+* Questions
+
+## Housekeeping
+Meeting is being recorded.
+William needs to approve notes for one more meeting.
+Remember to say your name before you speak.
+
+## MVP
+[Issue #41](https://github.com/daisy/ebraille/issues/41) 
+Top-level item
+Navigation
+Semantic markup
+formatting 
+tactile graphics
+metadata
+encoding
+implemented at launch
+Authoring tools (Duxbury and BrailleBlaster)
+Reading solutions – want at least two.
+
+Today’s meeting will be to discuss the use cases from last time and to review the minimum viable product (MVP). William has added examples to expand the use cases. William asked for feedback on expanding the use cases so that the consortium can better work on them independently between meetings. Last week’s notes will be posted shortly.
+
+MVP is in GitHub as issue 41. One more week of review, and then we’ll move the finalized version to the wiki. Any other thoughts? Has everyone seen it? William explained that it is a nested list and reviewed the sections: navigation, semantic mark-up, formatting, tactile graphics, metadata, encoding, and implemented at launch. This includes two authoring tools, i.e., software that can be used to make valid eBraille files (like Duxbury and BrailleBlaster), one validator to ensure eBraille file meets standards of specifications, and two reading solutions used to read eBraille files. More reading solutions would be great, but two at minimum. George suggested one authoring tool should be conversion from ePUB. Richard asked that we leave the authoring tools open for the time being. James noted that these tools can already take ePUB as an input format or the ePUB can be converted to an intermediate format. George asked that we consider a tool that bypasses the need for human intervention. Manfred said it would be a good idea to have two tools, perhaps including the DAISY pipeline. William mentioned that Duxbury and APH have committed to supporting this file type. APH is also working on a conversion tool to convert brf to eBraille file. We will have several options.
+
+David Holiday has made a commitment to work on a similar conversion tool for his company. 
+
+Tina Herzberg asked if eBraille will work with NIMAS files. William replied that it should work. Automatic conversion is efficient, but you miss some edge cases. Each file will be different, and some will be easier than others. There may be challenges with converting technical material automatically. At this point, we may need human intervention to get a high-quality technical braille file. Tina asked that we use NIMAS files in our testing.
+Avneesh reminded the group that we are at the principal stage. We should discuss details about NIMAS to eBraille conversion at a later stage. These should be under a different heading like “success criteria.” When we have met the success criteria, we are successful in creating the MVP.
+
+William asked if there is anything else about the MVP before the group transitions to use cases. We are close to finalizing the MVP (us agreeing on our goal for the minimum viable product), but we are also expanding and working on our use cases.
+
+## Breaking Down Use Cases
+William has tried to put in some issues to illustrate ideas. Use case #44 is an expansion on the implications of use case #11 (opening files quickly). Once you’re breaking the file into multiple volumes, you need some way of bundling the information together. By making a specific use case, we are making it clear that this will be something we need to include. A feature like a spine may seem self-evident, but it is still worthwhile for all of us to be on the same page.
+
+Avneesh clarified that we are trying to provide a reading order rather than a spine, which is specific to ePUB. It is better to stay at the conceptual level. William will update the verbiage.
+
+James brought up that, regarding mixed text and graphics, some hardware is limited in that it can only display lines of text OR lines of graphics. Presumably APH’s Monarch can display both at once. Not all hardware will be capable of that. Does this need to be captured in the metadata? If so, it needs to be a use case. Normally the diagram would have to be separate.
+ 
+Josh Meely expounded that we need to consider what happens on a device with no capability to display graphics. We still need these files to be able to function  in some capacity (“graceful failure mode”). Most graphics contain labels. We are still figuring out what format of graphics we will use (he hopes it will be SVG-like). The relevant question is, how will we associate a graphic with text? We may want to consider a structure that associates a graphic with accompanying text—like a control label. If using a legacy braille device, then the user still needs to know what graphic is being referenced, perhaps for a separate tactile graphics resource. James asked if we need any additional metadata to capture this. Jennifer Sutton and Daniella say yes.
+
+Jennifer asked if we have talked about the mechanism for graphics and textual association. James said we have not addressed a mixed page. Jennifer asked if there is a mechanism already in ePUB for this. 
+
+George described DAISY’s new publication on extended descriptions. There is an HTML details element associated with each graphic, which can be expanded or collapsed. This also supports mark-up, including table mark-up. Then there is a caption (figure>image>extended description>inside details>alt text>caption). Does this encapsulate what we’re trying to do? Is this sufficient metadata?
+
+Reiner referenced the Opticom, which allows the user to explore the graphic area by area for single-line braille displays. Would this be an option that could be provided by our file format? For mixed pages (text and graphics), these could be divided into columns, which could be selected by the user or the display. William encouraged the discussion to remain focused on the file type rather than on reading systems. We want to ensure there is enough data that the reading systems will have options. Please review the use cases and add examples for reading systems.
+
+Avneesh asked James to submit a use case pertaining to the association between text and image. He reiterated George’s point that we settled on HTML, which already provides many of these kinds of features that we will want to incorporate. We can have a parent figure element that combines text with images. Once we have granular use cases, we can determine which use cases can be resolved with existing HTML specifications. 
+
+Manfred proposed that placing images inside text would be part of the reading order, which would be handled by the reading system. 
+
+James asked if links may be able to reach content outside of its package in a separate eBraille file. For example, there may be an index with a list of books, each of which is a separate file. Do we need to support a link to a separate file? William agreed this would come up but expressed uncertainty about priorities. William asked James to add this as a use case, and we can address this on GitHub.
+
+Jennifer Sutton asked if we should add both James’ and Manfred’s suggestions about metadata and reading order so that we can choose which approach to take further down the line. Avneesh said we should document the functionality we want to achieve; the mechanism can be chosen when we nail down the technical specification. William encouraged the group to not stress about whether their use case examples were focused on function and to submit them anyway. 
+
+Josh asked about encoding and embedding braille tables in the files. For example, is it possible to specify a braille representation or braille character set for an individual file? James said that they plan to encode text as UNICODE, but the advantage of Josh’s idea is that you could map ASCII characters to other characters and then encode the entire file. This would result in a much smaller file size, but would require more work in rendering the file. 
+
+William said they have discussed the advantages of ASCII vs UNICODE, and at that time, it was decided to not dilute UNICODE support by also trying to support ASCII. Josh clarified that his question was whether specific dot mappings can be encapsulated in a file. Would it be possible to incorporate metadata into the file that specified when you see a Unicode or ASCII character, we actually want to represent it as certain dots? James replied that is what Unicode is, so there is no need for mapping. The mapping is required only for ASCII.
+
+Danielle expressed curiosity about dot arrays, particularly for folks reading micro-braille or jumbo-braille internationally. Have we put thought into the differences in spacing between braille codes? William asked Danielle to submit this as a reading-system use case. If we organize the blocks of text using mark-up, the spacing should not be an issue, but it would be good to have a use case representing micro- and jumbo-braille.
+
+William asked if anyone needed clarification on cooperating on use cases. He invited everyone to submit questions by email if they don’t want to ask publicly. Also, Avneesh can add you to the GitHub group (link: https://github.com/daisy/ebraille/issues), so you may submit your own use cases. Please submit any ideas without too much concern whether they make good use cases.
+
+APH would like to organize an eBraille summit at CSUN in California in March 2023. William needs to finalize this with budget decision-makers. Once that is finalized, William will share information with the mailing list. There are general sessions Tuesday through Friday. Out of concern for the hotel block, do we know when this session will be? William does not, but he will have an answer shortly. Richard mentioned that members of DAISY Consortium (some not on the call) will be in attendance at CSUN and asked if they could organize either a social gathering of this group or a brainstorm meeting. William suggested they do both. The March 14 meeting will overlap with this. They will finalize this at the next meeting.
+
+Mark, who is on the board for CSUN, offered to help get rooms for the group to meet. Richard asked if the plan would be to meet at 7:00 a.m. in California at our regular meeting time and hold a hybrid meeting, and to additionally organize a social event. William said yes. Robert will be attending CTEBVI in April in San Francisco and suggested this would be another good opportunity to meet. William is presenting there, so he will look into this. 
+
+## Next working group meetings
+14 February 2023
+
+14 March is during CSUN. If you're at CSUN, the meeting will be at 7 am PST with the eBraille working group, others, plus a social event later. Social event will allow for discussion of ideas.
+
+Robert: CTEBVI (transcriber/teacher conference with focus on teachers) is in April in San Francisco. William is presenting there on eBraille. Wants their input on this initiative.
+
+Richard: May 10 in Washington DC.
+
 # 2022-12-13 eBraille Working Group Meeting Notes
 13 December 2022
 
