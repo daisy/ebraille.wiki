@@ -1,3 +1,41 @@
+# 2023-2-7 Tactile Graphics Task Force Meeting
+
+## Problem Statement Discussion
+* There is a need to have labels on graphics
+* Metadata would be helpful, either as part of a graphic file or the EBRF (information about a specific country on a map, etc.). This would also be useful with tactile graphics being paired with audio
+* If the device doesn’t support metadata activity, it would be on the device to process that correctly
+* We are likely to have students with little or no access to digital braille; metadata and interactive elements need to be able to be disabled to emboss to hard copy. This responsibility falls on the braille transcription software to ignore the nonapplicable features. We could, for example, have this show as embossing alt text or not.
+* The file type will need to be created with enough care for developers to use features correctly. Alt text will need to be consistently and accurately labeled, as an example.
+* References to other resources and the ability to embed tags and specific element descriptions would be best modeled in SVG file types, but we haven’t yet discussed file types.
+* Specifying interactive graphics representation is important. It also needs to expand to the entirety of EBRF
+
+## Objectives
+* Tactile graphics task force could meet, make initial suggestions, then disband before reconvening as problems arise
+* Recommend two graphics file types to be included in an EBRF: one being used now and an ideal for the future
+* Create and collect samples that could be used for testing
+* Establish methodology around creating tactile graphics: framework for how they are made, etc.
+* Interactivity is featuring strongly here, both for graphics and EBRF files. We will need to figure out how interactivity works in graphics specifically and as graphics work as part of the EBRF discussion.
+* Prioritize working prototype. Specifically, build onto simpler concepts as first steps
+* Figure out which file types allow for levels of interactivity being discussed
+
+## Use cases
+Deadline for use cases is February 14
+
+### Use case ideas:
+* Interactive graphics
+* Multiple dot heights
+* Labels on graphics
+* Alt text and extended descriptions
+* Keys for graphics
+* Distance marks
+* Non-embossed media: PIAF/microcapsule paper, Cricut machines, etc.
+
+## Action items
+Discuss the following on the email list:
+* Determine timeline and goals with a deadline of before the March meeting
+* Continue interactivity discussion 
+* What metadata should be included in the file?
+
 # 2023-1-3 Tactile Graphics Task Force Meeting
 
 Attendees: George Kerscher, Steve Landau, Ashley Nashleanas, Avneesh Singh, Dan Gardener, Danielle Montour, Ka, Mike Paciello, Nicole Gaines, and Susan Osterhaus
