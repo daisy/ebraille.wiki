@@ -1,5 +1,133 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# February 14, 2023
+## Agenda
+* Housekeeping
+* Discussion of challenges related to interactivity
+* Discussion of using CSS for formatting
+* Overview of timeline
+* eBraille Summit at CSUN
+
+## Challenges Related to Interactivity
+Interactivity has been tried before. It may delay us to try to get everything into version 1 of the new file format. Questions - What level of interactivity should we aim for? What may be too much for the first version? 
+
+Avneesh said EPUB has been struggling with interactivity for 15+ years. We need to settle on basic standard, and additional hopes can be identified later. Matt Garrish affirmed Avneesh’s point about the complexity of interactivity, including privacy and security concerns. This is a large problem that may be better for later iterations.
+
+Question - Is there a level of interactivity that is simpler? Or is it all prohibitively complex?
+
+Matt Garrish said it may not be able to be simplified. We could disable external APIs to prevent reading systems from going outside of the document. There could be problems with modifying the document, and all of this is complicated by any script being available. Even with limiting the most basic scripting to within the document itself, there will still be challenges. Avneesh clarified that it’s not that we should avoid interactivity, but we should get the basic standard going first.
+
+James asked if we can we define interactivity. What does it mean to interact? Static HTML? Script engines? Ability to send post-data? Do we just mean links in a document?
+
+Avneesh replied no, it is about changing the document. We will need a scripting engine on the reading device. James pointed out that we want this to be used by the maximum number of hardware devices, including those with limited resources. Scripting engines raise the bar for reading devices.
+
+Manfred talked about the challenges of using EPUB books with JavaScript added; there was almost no app that could handle it. What if we made the file format look interactive but not actually be “interactive”? Like a link within the document. There could be several levels.
+
+Matt explained that scripting and forms are what we mean by interactivity. These will not develop organically. The two main sections are HTML specs and scripting. These cause the most issues with EPUBs. 
+
+William prefaced that these features may not need to be in version 1, but he pointed out that in North America, you can present the same table in several ways on a display. The reading system would interpret markup and present in one of four ways. Would that be too complicated to be included in version 1? Also, there are consumable materials, like a form with fillable fields, where the student could type their own braille into the document. Would either of these things be too complicated?
+
+Matt replied that scripting is an authoring issue, not a reading system one. The problem is the reading system may not understand things like when to refresh the content or repagination. Content can disappear if the page grows too big because the reading system isn’t repaginating everything. If we can spec it out, and it’s something the reading system is intended to handle, that’s ok. If we’re relying on a scripting engine, the interaction between the two is where problems happen. Not sure about injecting braille into the document, but if the reading system is responsible (not Javascript), it’s reasonable to investigate this for version 1.
+
+James pointed out that there is a specific use-case for tables, so that needs to be in version 1. In spec: Use-cases for navigation links, graphics (zoom in, zoom out, rotate, transform), all kinds of interactivity. Changing the document and filling out forms are not in the use-cases. William asked if there are use-cases we could think of that we’d want to be aware of, even if not for version 1, that we should be aware of for this level of interactivity. 
+
+James talked about use-cases for navigation including links. Graphics are a topic which comes up a lot, e.g., zoom in, zoom out, rotate, apply some kind of transform to see the edges more clearly. Where this problem is clear is changing the document and forms. James mentioned pressing a button or link, and the answer appears (show/hide). William recalled we already have show/hide. Wouldn’t this be on the reading system? It must be marked somehow. Something to think about. We don’t have anything for consumable materials – need a use-case for this. William can add this as medium priority.
+
+James asked William to define consumable. William explained it is braille designed for students to add their braille to it, interactive forms.
+
+Robert Jaquiss expressed that for tactile graphics, this might be really hard to reflow. Not sure if that’s even possible. Scroll left and right maybe, but how could it change to fit a different braille display?
+
+William replied that this is a good question about a complicated problem. Those problems will be on the reading system, so in the eBraille file, we would point to the image (SVG). There is a way in HTML to display images, and we could use that method, and then it’s on the reading system. We could have a system in place for how the graphic can be shown to the user, potentially edited, maybe edited for embossers. Editing for a refreshable display is easier. User can zoom or transform on a refreshable display. William was thinking these problems would be on the reading system. 
+
+Robert identified a potential problem with mathematics; if you’re showing how to multiply, and the product is down the page somewhere, rearranging the relationship of all that might not make sense. Inclined to believe there needs to be something that cues the user not to reformat.
+ 
+James discussed preformatted tags in HTML, used for all sorts of specifically laid out braille. These are a cue to not reformat specifically laid out information like math or music.
+
+William added this would also include non-breaking spaces. James has entered a use-case for this. Non-breaking spaces would be good for keeping items together on the same line.
+
+Manfred pointed out that when we start including scripting, this is where it will get complicated. That should not be the focus of our standard right now.
+
+Richard clarified interactivity in terms of following links is included. Features of the reading system representing something like a table is also included. Interactivity in terms of scripting is out of scope for version 1. But what about consumables?
+
+Avneesh answered if the reading system has the mechanism for understanding the form, that’s in scope. If we need a scripting engine, that’d be out of scope.
+
+William suggested we could try to create a file type that is robust enough that different reading systems can have different levels of support. More sophisticated features for more sophisticated systems. Then the market will decide which reading systems are preferable. Avneesh asked if the term “interactivity” is causing confusion. We should say “scripting” is out of scope for version 1.
+
+Ashley Nashleanas worried that there could be a disconnect for students that have varying levels of hardware.
+
+James asked what would you do if you wanted to emboss a scripted document? What about show/hide when you emboss it? There has to be acceptances that in embossing, no script has to be the norm.
+
+Ashley replied that it is more inclusive in that way. If you emboss, you don’t fill it out anyway. If it’s eBraille, we’re trying to get it to the point where you can fill it out. Allows more to be done with eBraille, making that file-format-dependent scheme. It would allow us or developers to do more to get eBraille where it needs to be if we focus on having variable file formats.
+
+Richard agreed, analog through to digital. It’s good to test whether we’re creating something that isn’t equitable, but we’re not building for the lowest common denominator.
+
+Bill from Dancing Dots said it would be helpful to him if William could give examples of what you’re calling “reading systems” William gave single line braille display as an example or software like Duxbury. Our role would be marking up the material so that the document creation process is supported. It gives options based on what reading system is available.
+ 
+Bill thanked William and said it was helpful to make it concrete. He was thinking of software applications, not hardware as limitation. To zoom out, we’re trying to figure out how to package the content and label in a way that software application or specific hardware could make decisions about what they can show you and what they can’t. William agrees.
+
+Sara Larkin asked if there is there any consideration around teacher-made materials. We see a lot of teachers who create materials last minute, and while we don’t want to encourage that, it is realistic. Is there any consideration of what teachers are using to create these materials?
+
+James said yes. There is a use-case that says new format should be effectively a “Save As” or “Export” option from braille translation software. Word or pdf won’t touch eBRF at all.
+
+William explained as long as the user has something that can identify objects in the text, the workflow for transcriber won’t change much. There will be new considerations like adding links, but the main changes are happening in the background (meta data, markup, etc). 
+
+## Formatting and CSS (Cascading Style Sheet)
+
+As we transition to a new topic, anything you didn’t get a chance to say, please put it on the mailing list.
+
+William pointed out through email that there is confusion whether we’ve settled on HTML or xHTML which would allow us to use CSS. William thought this was a settled issue (from when we were working on technical analysis document), but others were less clear on whether this was decided for version 1. Our plan is to fall back on DAISY pipeline (DTBooks) if necessary.
+
+If we do use HTML or xHTML, we can use CSS. HTML would be the text and mark-up related to the text. CSS would be how that material gets displayed. CSS makes the text pretty. When you open a modern webpage and everything looks nice, CSS manages elements like spacing.
+
+Avneesh identified that exporting the style sheet as a limitation of CSS.
+
+Matt Garrish explained that similar to scripting, there will be issues. We are increasing complexity by adding additional layers. But for CSS, it’s essential. Bert would know how this will impact embossing (but had to leave the call early).
+
+Avneesh said when we use CSS, this is something that comes by default because this is the tech that has been used for decades. Our suggestion is that for formatting requirements, we should start on CSS and achieve what we can. Use this as far as we can.
+
+Charles added in regard to CSS, you use it so you do not have to style directly in the HTML, which is frowned upon. If you need to override a certain stylesheet because your reading system can't handle X, Y, or Z, you can use that stylesheet instead. You can have multiple stylesheets for different needs.
+
+James asked do we have a reference list of HTML terms we’re looking at or CSS attributes we’re looking at? Do they cater to everything we want to do for braille?
+
+Avneesh suggested we list formatting requirements we want to achieve. James agreed. All the attributes and styles we’ll need to create beautiful braille.
+William pointed out that those formatting requirements will differ by braille region. We need to align this as much as we can, but how much will separation matter? 
+
+James explained this is where CSS comes in. For top-level heading in Ghana, several blank lines are required. In UK, not so. Can we do blank lines? Have we got all the capabilities we need?
+
+William said some material may need to be kept to a single page if possible. We need blank lines.
+
+Tina asked if a teacher used Duxbury and formatted with blank lines, etc., would that formatting be retained? What about existing transcribed files? If they export it to eBRF, would that formatting be retained? 
+
+David Holladay replied we would assume that the starting point would be a good DXB file, but if we had to take a braille formatted file, the approach would be to recognize file as element within its own style (BANA, British, etc.). We mark this as “major level heading” and then rendered into eBraille.
+
+William added if you had original file (like DXP or BrailleBlaster file), you already have the markup anyway. Keeping the formatting for eBraille is fairly easy. There is not as much guesswork involved. For a braille file, you’d need to know if your audience was BANA, British, etc. and then you could use that to tag the file appropriately. If they did not mark an element appropriately, like marking heading as “center text” instead of “heading 1,” you would still be able to retain the centered text with blank lines above and below. 
+
+Tkacik suggested maybe in this case it would be helpful to to have a setting for eBraille where the braille display will show what the file will look like embossed. In Duxbury, if you make a heading style, the braille display jumps over it. The reading system should have a feature that will show the text exactly as it would appear on the embosser.
+
+James explained the reason you can’t see the blank lines in Duxbury is because of the screen reader settings. If you use your panning buttons on the braille display, it shows blank lines. There should be a mode in the reading system to show the markup. 
+
+Svetlana asked if James meant like the coded view in Duxbury.
+
+James replied no, more like Humanware braille displays. He doesn’t think we need to get that complicated and could instead use some agreed upon facsimile. All of this is up for grabs, and we need to agree to standardize it. The default would be to lay it out as if it would be embossed, and then there would be a setting to show markup. Svetlana agrees.
+
+William said this could be useful as a reading system use-case. We provide the markup, and they provide the different views. We may not even need to standardize the way markup is displayed. Maybe show it as HTML if the reading system is able. James may have entered a use-case to this effect but if he has not, he will enter a new one. 
+
+Manfred completely supports CSS and added it is the only thing that makes sense. Can we have requirements for reading systems?
+
+William thanked him for bringing us back to CSS and list of necessary formatting options. Any suggestions for how we can best work on this list? Put first attempt in as an issue, then all can comment and discuss. Once we’re all happy with the list, we can move it to the Wiki.
+
+James thought we need two issues – one for CSS, one for document elements we need. There is a use-case for showing the document elements. William agrees there should be two use-cases. Anyone want to volunteer for CSS aspect?
+
+Manfred volunteered Bert in absentia. He may have an existing list that we can use as a starting point. 
+
+Jennifer stated she cannot volunteer to do CSS because she does not know CSS. However, per document elements, what would we want to do? Look at a basic W3C HTML element list? Make a table that lines up that list with use-cases?
+
+William interjected that there is not enough time to get into document elements today, but he has some thoughts that could be a good starting point. William will reach out to Bert.
+
+Final agenda item – if you are going to CSUN, there will be an eBraille Summit. Please fill out the form. William has shared the link in this chat and will send to eBraille list.
+
+This is just to get a headcount for food and things. No strict attendance. William will email the location at a later date. Notes will be posted soon. Conversation will be continued through GitHub.
+
 # 2023-1-10 eBraille Working Group Meeting Notes
 10 January 2023
 
