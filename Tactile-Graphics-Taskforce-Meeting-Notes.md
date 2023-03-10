@@ -1,3 +1,76 @@
+# 2023-3-7 Tactile Graphics Task Force Meeting
+
+William introduces the goals. He mentions that we shouldn't hold our feature list to what is possible. We should shoot for the moon.
+
+Michael agrees that the goals are adequate.
+
+Venkatesh feels that two file types might be too limiting. He mentions that there are about half a dozen possible file types. Andrew agrees that two is very limited but we need to focus ourselves. He mentions PDFs are a common file type in the US. Ashley asks are their places where we want to involve other people and how would we want to involve other people. Are there things that could be maybe things that the main group could do but because they are doing their job, that it might be necessary to have other people step in. Who besides the main group and at what points in time should they be involved.
+
+William suggests we recommend two as a minimum and then any additional file types could be included as optional with reasons for why they are recommended.
+
+Michael talks about how SVG is easy to zoom and its possible to resize while keeping the braille in the correct location.
+
+William mentions how we can't forget paper too. Could a graphic be resized for a different size of paper or represented in a different way. Dan comments on this to say that they don't tend to worry about the file type. The easiest one for Dan to mix it all is Word (DOCX) and he questions who would want to support DOCX as an open format.
+
+William recommends changing from "at least" to "a minimum" and the group generally agrees so the change is made.
+
+Discussion then moves to timelines as no one has anything that they would like to add. We need to establish what we want first and then our recommendations are two parts of the same piece and 
+
+George mentions that image share has a couple thousands and that we could grab some examples from there. Venkatesh mentions the TGIL, and that they have PDF and PRN and those could serve as examples. He then adds web content points the way that a lot of the source of graphics could be, and trying to collect samples is a good idea. William asks Michael about what SVG graphics he has seen. Michael says it is easy enough to take a PRN and turn it into an SVG. But the challenge will be what is actually indicative of what is being used, like a map versus a bar graph or an image of an animal.
+
+Danielle mentions that they have a braille and talking book library and they have a wide range of production methods for graphics and hand coding graphics and that coding hygiene going into something like Illustrator is not great. And she suggests that we might want to bookmark that since the end result will look good but the backend will be ugly. They have some SVGs that they have handmade, and she could share those. Illustrator to SVG conversions are really ugly and are hard to edit manually. George mentions how having clean files is good and you run into the same thing going from Word to EPUB and the files look clean unlike what you can get going. Maybe we could recommend tools that give good clean code.
+
+Dan says setting the standard of objects that you can put labels on or keeping text as text instead of keeping it as a bunch of arcs. More than the file type is the method of what is inside the file. Having access to insertables will be very important and will be necessary.
+
+George asks is there an authoring tool that does a good job of providing good code?
+
+William says this sounds like another goal? What authoring tools exist, how are they being used, what features exist, and what is actually being used? Dan says that any tool could be taught to do what we need, so it's a chicken and egg thing.
+
+Susan says the three transcribers on the BANA Tactile Graphics Committee use Corel Draw but that some don't have access to that. The rest, teachers and such, that tends to not be available and they would use something.
+
+Danielle adds too that financial accessibility and accessibility to folks that are blind.
+
+Dan adds that there is this group using Corel Draw but then there are also Adobe Illustrator, used at San Francisco Lighthouse.
+
+William ask if considering authoring tools as one of our goals.
+
+Avneesh says that we need to recommend file types to the main committee, and that we need to have the basic features and which are being met by main file types and which have the broadest implementation both in reading and authoring, and the second channel is more of a horizon what are the more exciting features that we want to have and advance the format. He suggests start from the first channel and then pursue the second channel.
+
+George asks why not just copy what the EPUB standard currently support, which is SVG, JPG, PNG, and WEBP (?), a new file format that is like PNG but a little smaller? Avneesh asks are the multiline displays and embossers supporting these? Are there ways to make these file types?
+
+Avneesh also adds that mapping all of this to EPUB because the EPUB reading system is based on browsers, so reading devices do not have to do much but this could be complicated for multiline and embosser software. George says that we're going to have to make sure that we can convert those formats into whatever we identify as the target format because the requirement to convert existing content into this file format. So if we can convert JPG into SVG, which is done all the time.
+
+Andrew asks, what are the most known file types that are being used today? Andrew says PDF and worries if we're not including PDF in the MVP then we're maybe going in the wrong direction.
+
+Michael says he sees a lot of PDF because you can use it with different thermoforms or VP embossers very efficiently to get an embossed tactile graphic. After that it is the Tiger Software Suite in Word and some have started using Firebird with the PageBlaster. He thinks to some extent we reinvent the wheel rather than seeking out what already exists.
+
+Michal says they use SVG, with QuickTac, import into Duxbury, and then reproducing with high-capacity embossers. He says swelling paper is not good for adults. If we want to speak only about the dot graphics, he doesn't know how well a graphic for swelling paper can be recoded into a dot graphic.
+
+Danielle says that at the library is that they will print SVG and then run that swell paper through the PIAF.
+
+Svetlana says they use SVG and PRN.
+
+Susan says some of her work she mainly use PDF and they use that on swell touch or PIAF or DOCX that they can use on a Tiger embosser. BANA Guidelines address font size and most of the guidelines are for swell-touch paper or tiger graphics.
+
+Venkatesh's perspective from a consumer, says he sees a lot of JPGs. Svetlana agrees on seeing a lot of JPG. Dan says he struggles with JPG because it is pre-flattened and says you have to import it to cover up or make any changes and that he prefers getting something else.
+
+Venkatesh also mentions formal or professional producers versus more casual creators and picked up pictures from the web and tried to put it into a document and they will take whatever there is and being able to accommodate that kind of use case. Dan also asks about proprietary file types. What do you do with those?
+
+Michal asks about JPG, PDF, SVG, are we talking only about graphics that are made of dots? Or are we talking lines? He wants to make sure we don't forget about dots. Dan thinks any of these file formats are all in standard lines if you want to hand place the dots, the lower level tools are more likely and lower level file formats. Only TactileView lets you go down to the dot level depending on what file type you are using.
+
+William mentions that we generally agree on the goals.
+
+Dan asks do we foresee having the tactile graphics bundled with the eBraille format? William says yes. And so Dan says that we then need to make sure that the graphic file needs to fit into that file type. George says yes but all the other file formats are already supported but he's not sure about PDF. Dan mentions how PDF is typically a full page and the braille file has blank space.
+
+The meeting then concludes with an agreement to continue the discussion on the mailing list.
+
+## Goals
+
+1. Understand what features we would like to see in the eBraille specification when it comes to tactile graphics.
+2. Recommend a minimum of two file types for inclusion in eBraille based on the highest priority features and what is technically feasible. Be informed about what authoring tools are already available and being used and use the information in our recommendation.
+3. Recommend how those file types could be included in eBraille and what metadata and features should be considered for the initial eBraille specification.
+4. Collect and create samples of tactile graphics in the recommended file types and, if we’re technically capable of it, include examples of the features we are recommending.
+
 # 2023-2-7 Tactile Graphics Task Force Meeting
 
 ## Problem Statement Discussion
