@@ -1,10 +1,12 @@
 # 2023-3-7 Tactile Graphics Task Force Meeting
 
-William introduces the goals. He mentions that we shouldn't hold our feature list to what is possible. We should shoot for the moon.
+Attendees: Ashley Nashleanas, George Kerscher, Venkatesh, Dan Gardner, Andrew Flatres, Avneesh Singh, Danielle Montour, Michael Ryan Hunsaker, Sarah Bradley, Susan Osterhaus, Svetlana Vasilyeva, Tkáčik Michal, and William Freeman
+
+William introduces the goals. He mentions that we shouldn't hold our feature list to what is currently possible. We should shoot for the moon. We can figure out later what is possible.
 
 Michael agrees that the goals are adequate.
 
-Venkatesh feels that two file types might be too limiting. He mentions that there are about half a dozen possible file types. Andrew agrees that two is very limited but we need to focus ourselves. He mentions PDFs are a common file type in the US. Ashley asks are their places where we want to involve other people and how would we want to involve other people. Are there things that could be maybe things that the main group could do but because they are doing their job, that it might be necessary to have other people step in. Who besides the main group and at what points in time should they be involved.
+Venkatesh feels that two file types might be too limiting. He mentions that there are about half a dozen possible file types. Andrew agrees that two is very limited but we need to focus ourselves. He mentions PDFs are a common file type in the US. Ashley asks, are their places where we want to involve other people and how would we want to involve other people? Are there things that could be maybe things that the main group could do but because they are doing their job, that it might be necessary to have other people step in. Who besides the main group and at what points in time should they be involved. It is agreed that this is a good point and that we probably should think about how other experts may be able to assist our efforts as we approach each piece.
 
 William suggests we recommend two as a minimum and then any additional file types could be included as optional with reasons for why they are recommended.
 
@@ -70,6 +72,8 @@ The meeting then concludes with an agreement to continue the discussion on the m
 2. Recommend a minimum of two file types for inclusion in eBraille based on the highest priority features and what is technically feasible. Be informed about what authoring tools are already available and being used and use the information in our recommendation.
 3. Recommend how those file types could be included in eBraille and what metadata and features should be considered for the initial eBraille specification.
 4. Collect and create samples of tactile graphics in the recommended file types and, if we’re technically capable of it, include examples of the features we are recommending.
+
+Next meeting will be on April 4th, 2023.
 
 # 2023-2-7 Tactile Graphics Task Force Meeting
 
