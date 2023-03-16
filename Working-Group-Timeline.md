@@ -1,10 +1,12 @@
+## Overview
 Standard development usually takes much more time than usual software projects because we need to listen to the participants and make consensus-based decisions. The need of building consensus also demands flexibility in the timeline.
 
 The first part of our work is development of specifications, and reach to the public draft stage. The year 2023 should be dedicated to development of the standard. After which we need to have a fairly long period in which we will encourage the implementations, which include validator, production tools and reading tools. The implementation period is very important because it provides the real-life test of the standard and helps in refining the standard.
 
-The initial plan is as follows. We will keep on adjusting the plan and refine it further as we discover new facts.
+The initial plan is as follows. We will keep on adjusting the plan and refining it further as we discover new facts.
 
-## 2023 - Quarter 1
+## Timeline
+### 2023 - Quarter 1
 * Finalize Minimum Viable Product (MVP) for the Ebraille specification.
 * Work on use cases to ensure that they cover all MVP requirements.
 * Start evaluating if all the MVP requirements can be covered by existing HTML/XHTML 5 and CSS specifications.
@@ -12,42 +14,38 @@ The initial plan is as follows. We will keep on adjusting the plan and refine it
 * Figure out the approach for providing text information for tactile graphics. (we should decide whether all the information should be embedded in tactile graphic file or should the text information should be the part of content document and only graphics part should go in tactile graphics file)
 
 
-
-## 2023 - Quarter 2
+### 2023 - Quarter 2
 * Figure out what is missing from HTML/XHTML 5 and CSS specifications with respect to MVP.
 * Formulate the approach for addressing the gap.
 * Evaluate which of the metadata requirements can be met by existing metadata standards.
 * Figure out the approach for extending the metadata for meeting the requirements.
 * Identify at least two existing tactile graphic formats to be used with this content specifications.
 
-
-2023 - Quarter 3
+### 2023 - Quarter 3
 * Continue work on metadata.
 * Continue work on content document specifications for meeting the requirements of MVP.
 * Figure out the approach for managing multiple content documents.
 * Commence work on packaging specifications.
 * Commence debate of using HTML vs XHTML.
 
-## 2023 - Quarter 4
+### 2023 - Quarter 4
 * Content document specifications based on XHTML/HTML and CSS should meet the requirements of MVP.
 * Make decision for using either HTML or XHTML.
 * Packaging specifications are ready for MVP.
 * Metadata for MVP is ready.
 
-## 2024 - Quarter 1
+### 2024 - Quarter 1
 * Release the first public working draft.
 * Commence review of specifications
 * Commence implementation of validator.
 * Commence implementation of at least two authoring/production tools.
 * Commence implementation of at least two reading solutions.
 
-
-## 2024 - Quarter 2
+### 2024 - Quarter 2
 * Continue work on implementations and improving the public working draft.
 
-## 2024 - Quarter 3
+### 2024 - Quarter 3
 * Continue work on implementations and improving the public working draft.
 
-
-## 2024 - Quarter 4
+### 2024 - Quarter 4
 Release the finalized specifications version 1.0.
