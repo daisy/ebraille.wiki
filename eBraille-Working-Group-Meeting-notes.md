@@ -2,7 +2,7 @@ Meeting notes will be added to this wiki page. New meetings will always be an h1
 
 # April 11, 2023
 
-##Housekeeping
+## Housekeeping
 The meeting was short this week because of technical difficulties.
 
 James Bowden asked for “spaces” to be added to the agenda. William added this and said HTML tags will take up the majority of the meeting.
@@ -25,7 +25,7 @@ James asked if it would be worth having meetings specifically for those interest
 
 William agreed this would be a good idea. He suggested we hold regular meetings in addition to supplemental topical meetings, which will be scheduled through the mailing list. Anyone can propose we need an extra meeting. We will try to do get as much done as possible in the main meetings, then we’ll meet separately for specific issues. William shared that the Tactile Graphic task force has a regular meeting the first Tuesday of each month. We will meet every other week, but we will need to skip certain weeks for TG task force meetings. Our next meeting will be April 25, then May 9, then May 23. After that, we will skip a week for the June 6 TG task force meeting. William will schedule these through APH. That way, there will always be someone available to handle technical difficulties.
 
-##Spaces
+## Spaces
 
 James said he was not sure if we have agreed what character we want to use for an ordinary space in ordinary text. We had been talking about Unicode characters for braille. James came across a potential problem – according to Unicode’s website, a braille space is NOT a word breaking character. There was discussion on this in Unicode’s archive many years ago. Spaces may be a problem for us. The advantage of using an ordinary space is that it is “word breaking,” but it is not the correct width; braille spaces, on the other hand, are the correct width but are not word breaking. 
 
