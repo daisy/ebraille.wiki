@@ -1,4 +1,134 @@
-# 2023-3-7 Tactile Graphics Task Force Meeting
+# 2023-4-4
+
+In Attendance:  Avneesh Singh, Danielle Montour, William Freeman, Dan Gardner, George Kerscher, Ka Li, Nicole Gaines, Svetlana Vasilyeva, Ashley Nashleanas, Sarah Bradley, Steve Landow
+
+William thanked all for attending and asked everyone to introduce themselves.
+
+Svetlana shared the following link to a podcast recording in the cat: https://www.eyesonsuccess.net/show%20notes/show%20notes%202313.htm. George said this podcast covers the DAISY pipeline app and focused on developing countries.
+
+Last week we introduced file types. Our goal for today is to talk about them more specifically, reviewing pros and cons for using each with the eBRF. If there are instances of uncertainty about a file type, we will note that and perform additional research.
+
+## PDF
+
+Pros: In a pdf, you can have text (not just images of text); this is relevant for zooming and rescaling. There can be clickable links, like a link that takes you to a specific region. William suggested this could be used to connect a key to the rest of the graphic or other interactive elements. Pdf uses both vector and raster graphics (vector graphics generate images using math so they retain quality while zooming; raster graphics are made with pixels, so as you zoom in, the quality of the graphic is reduced). It is commonly used in North American for tactile graphics.
+
+Cons: Since pdf can have both types of graphics, it becomes harder to control. While we can recommend against it, we cannot stop anyone from include raster graphics. Another issue is that pdf is not traditionally used for images. In HTML, <img> tags support many file types but not pdf. We would have to come up with a workaround. Pdfs have a lot of issues with accessibility, although it is possible to create an accessible pdf. Pdf does not have a great reputation in our field. It used to be a proprietary file type, but it has been an open standard since 2008.
+
+Pdf is a bit problematic, but it is a common file type used for tactile graphics. To bridge wider eBRF support, we should consider including pdf in our recommendation.
+
+Svetlana said they do not use pdfs in her country for tactile graphics. They use PNG and other file types.
+
+William asked Dan to share about his difficulties using pdf. Dan explained that it was an issue with Adobe Acrobat Reader. When printing to pdf, fonts are automatically embedded, so they print as graphics. If you don’t have the font on your computer, it draws the font. Dan had to unembed the font from the pdf file, and they ended up making their own pdf import to properly handle the fonts. Dan pointed out braille fonts post a challenge. Dan and his team were unsuccessful in getting Adobe to support free tools that allow the use of system fonts rather than the embedded font.
+
+William asked about programs used to create professional tactile graphics like CorelDRAW and Inkscape. 
+
+Dan replied that there are lots of ways to create pdfs. You can raster-ize the whole image. There are bad ways to make a pdf, but most tools (like Adobe Illustrator) use the fonts. It is just Adobe Reader having issues. Pdf is only a pseudo “open standard” since you have to pay $500 for the spec.
+Danielle Montour pointed out that not only are there not a lot of free options for TG software, but there are not accessible options to create images. There are no coauthoring options for blind users at this time with pdf.
+
+George stated that pdf is outside the XHTML environment. How would we refer to pdf in the code? And then, what does XML parser do when they hit this thing? The ecosystem is completely different and that is his biggest concern. 
+
+Dan agreed. Pdf is meant to be a final result, not an embedded document. If you have something fixed to a full-page size, it may or may not be resizable or have embedded fonts. He said it would be “kind of a nightmare to ever think of it has being embedded in full eBraille file.”
+
+George pointed out that while pdfs are useful for printed material, in eBraille, he does not know how the user will be able to reference and insert a pdf into a reflowable document.
+
+William said, “Since they are so popular, let’s imagine we don’t support pdfs. How difficult would it be for people to convert pdf libraries to a different file type? Would existing tools help?”
+
+Dan replied that it depends on how the pdf is made. Converting a scanned image to anything will be next to impossible. It will not be resizable, vectorized, or have selectable text. We should manage expectation that it will have the same properties as the new standards. George suggested that users swim upstream. They can use the original tool to create the same graphic in a different file format.
+
+Ka said that even with pdfs, if we were to include them because of fixed layout, the tactile artist would have to adjust things for a different display. By that point, it takes a lot of time. That could be problematic as well.
+
+Avneesh suggested that we check with device manufacturers and ask about how pdf is supported on their braille displays. One way of using pdf is supporting eBraille content, other is using pdf as an image. We cannot have pdf in <img> tags, but you can have a link to a pdf. If the device can support it, we can link to pdfs. This would make it simple to support legacy content and could be implemented for other document types. 
+
+William shared that on APH’s Monarch, there is already support because APH is using the Tactile Graphic Image Library for early graphic testing. The one problem they are running into is being able to recognize the braille as text so the device can support different levels of zooming. The Monarch currently supports an overview view, which allows you to take in entire graphic, and a size view, which is what the image was made for. Braille support is built in. The user does not have to know it is text for the device to render as is. It would be good to know what other multiline braille manufacturers have to say.
+
+## SVG
+
+Pros: There is a text element. It can be hand-coded to include text. It can at least identify text versus an image. They can have clickable links. There is an SVG element in HTML; could use <img> or <SVG> tags. SVG tag could potentially allow for more options. SVG uses lossless compression – this means after a file is compressed, it can be uncompressed without losing any data. It uses vector graphics. Since they can be hand-coded, it is easier to make these accessible. Accessible SVG editors.
+
+Cons: Requires additional processing power
+
+Danielle shared that SVG has description tags which can be used to identify different elements. Tags can be used judiciously to help with nonvisual awareness of elements. SVG is not ideal for every blind content creator, but it is at least better than other file types! Danielle has been experimenting with using conversation AI to create SVG tactile graphics. She provided specific criteria to GPT4.0 which then generated an SVG of a stegosaurus. These can be scaled up and filled differently. SVG has lots of pros for blind content creators!
+
+Ka said that for him, SVG is very helpful. As he experiments with code, he can send the graphic to an embosser then go back into code and fix things. Beyond notepad, there is an accessible SVG editor. His priorities are being able to add text and description elements so that even on a touchscreen, the user can slide their finger around and hear the tags have been added. Ka or William will find out the name of this accessible editor.
+
+Danielle stated SVG can be used with Adobe Illustrator (thought code hygiene is not great); hand coding is not the only option. SVG can be put into devices like Cricut Maker and Silhouette Cameo. Danielle likes how open it is and can be used in different tactile forms. SVG also renders well on braille displays.
+
+George recalled Doug Sheeper advocated for SVG. George could arrange to get him on the call. He also offered to contact Volker Sorge from his web end and publishing community group. Volker has developed accessible chemistry TGs using SVG that allow you to navigate molecules and diagrams. 
+
+Dan shared that he is working on an audio touch device with Doug and Volker. It is based on SVG with multi-layers to sonify and include data metatag. Everything is available, WAV files, text can be displayed, up to 20 layers. SVG is a must have in his opinion. 
+
+George clarified that we could have an SVG file as a standalone item and then with HTML, it could be embedded in text document or with an <img> tag. He thinks the most common way we would want to use this is through <img> tag element, which gives you alt text. This provides all the same benefits as an image.
+
+Avneesh added that we should document processing requirement for SVG. Since it is XML based, it needs processing power. We should do this to manage expectations. 
+
+Danielle recalled that APH’s Graffiti used SVGs. A lot of folks are trying to make sure SVG is included, but we also need to make sure we talk about good alt text! While she does not believe this is a con for SVG, Danielle suggested we need to be conscientious about how we put resources out about those things. William proposed we can require alt text and extended descriptions. While we cannot control quality, we can put out guidelines including links to resources that teach how to write good alt text. 
+
+Svetlana said she would vote for SVG, and William remarked there is a lot of excitement around the file type.
+
+## PNG
+
+Pros: Lossless compression; traditional file type; uses image tags in HTML
+
+Cons: Can only do images of text; only does raster graphics
+
+William explained there are two different types of PNG, PNG 8 and PNG 24. The distinctions are mostly about color (24 has a larger file size). William said that although he is not sure we need the colors from 24, one advantage is different levels of transparency (unlike with PNG 8). That could be used to depict multi-height graphics. Since it is a traditional file type, we wouldn’t have to do anything special for it. 
+
+Steve voiced his endorsement of using opacity for height. That is something he currently does.
+
+Ka suggested it would still be worth supporting PNG or JPEG. They are more limited than SVG but more useful in a publishing context. From a publishing standpoint, we should think about a fixed layout file type and having some support for that.
+
+William proposed supporting SVG primarily and supporting PNG and another file type as a fallback. Dan replied that if you use PNG files, we won’t get real braille. PNG does not allow the user to make a braille layer. We don’t want to move braille dots around to avoid collisions like you do graphic dots. Fixed graphic formats in PNG and JPEG, especially labeled diagrams, are tricky to backwards engineer, even with graphic artist or AI
+William responded that this is something we would want in the metadata. This would make it easier for users to seek out SVGs. This could be a place to let the market decide, but we should also have PNG support available for lower powered devices that won’t have the processing power for complicated file types.
+
+Ka explained that when his team is looking at fixed image layouts, they have found it very difficult to take a complex illustration and remediate it. At his organization, when they talk to graphic artists and introduce them to good design for TGs, they ask them to start from scratch or do an outline of a drawing and fill it in that way.
+
+## JPEG
+
+Pros: IPTC metadata; JPEG can hold a large amount of metadata, including accessibility descriptions 
+
+Cons: This can introduce artifacts; Not much advantage to using JPEG over PNG
+
+Avneesh suggested we should decide whether to support raster graphics or not.
+
+William replied they haven’t had any rendering issues on Monarch EXCEPT with braille, which he says is obvious. The braille is an image, so as the user zooms, the text gets corrupted. But the Monarch has been great for different levels of zooming! One of the cool experiences has been a tactile graphic of the Eiffel tower. The user can zoom in to see the way the beams are arranged. It is a neat way to use a dynamic tactile graphic. William will email Vinkatesh and Schleppenbach to ask opinions about their multiline braille displays.
+
+William asked if anyone in the group knew of any other device manufacturers and asked if they could reach out. Danielle is going to see a new display coming out of Ann Arbor. She will ask them and send to the mailing list.
+
+## PRN
+
+Pros: PRNs in TG library are much less complex than pdfs; No ambiguity in graphic output; No limit to complexity
+
+Cons: It provides instructions for a printer which tend to be specific to printer they were made for. 
+
+While this is not a common file type for tactile graphics, it is used occasionally. File type tends to be used for simpler graphics. 
+
+Dan said that since PRNs are Tiger-based, they were never really meant to be open. They have the exact code for the printer so there would be no ambiguity what you would get. There is no limit to the complexity though. You can capture anything in a PRN file that you can emboss. Just a capture of the instruction set sent to the printer from the printer driver. It isn’t an open standard, and it isn’t portable, so he would not recommend it.
+
+## DOCX
+
+Pros: Can integrate braille and TGs
+
+Cons: Proprietary file type
+
+Dan asked, “Are you trying to integrate braille and tactile graphics? How do bring all those things together to see how they would look like or to put them into one flowing document?” At his organization, they use docx as a starting point for transcription. They fall back on doc instead of docx (XML based). They can be used interchangeably, but their output is more often doc than docx (docx is more proprietary)
+
+William suggested we might want to stay away from proprietary file types.
+
+Dan suggested that this is a good solution if we are trying to find something other than SVG that allows you to combine multiple elements in one file and be treated as a graphic. Docx can do a lot and fits within HTML5, and it works on virtual devices as well. But he still recommends SVG because it is an open file type. 
+
+## GIF
+
+Pros: Simple animations and interactive tactile graphics
+
+Cons: Refresh rates on displays may not support this
+
+These tend to be used for animation, but it can be used for static images as well. The possibility of using it for animation interested William. While users would not want to make truly animated TGs, it could be used to make a more interactive TG. We could potentially have each slide of animation be a different aspect of TG. For example, there might be a map, then next slide has info about one region, then next slide has different information.
+
+Ka agreed the GIF would be very interesting. He pointed out that refresh rate on lots of devices couldn’t support complicated animations, but it would be useful to see how a bouncing ball might be rendered. In New York with Danielle, they had an instructor who showed them the breakdown of a bouncing ball animation. Being able to see it move would make it more interesting. 
+
+William will post his notes as a ticket on the Github project and then share link through both mailing lists (TG and main group). He invited all to chime in through ticket or email in hopes that by next meeting, we can settle on a file type.
+
+# 2023-3-7
 
 Attendees: Ashley Nashleanas, George Kerscher, Venkatesh, Dan Gardner, Andrew Flatres, Avneesh Singh, Danielle Montour, Michael Ryan Hunsaker, Sarah Bradley, Susan Osterhaus, Svetlana Vasilyeva, Tkáčik Michal, and William Freeman
 
