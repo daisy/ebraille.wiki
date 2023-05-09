@@ -4,8 +4,7 @@ Meeting notes will be added to this wiki page. New meetings will always be an h1
 
 Present: See posted meeting attendee list
 
-Agenda
-Bert’s GitHub ticket RE formatting requirements [#65](https://github.com/daisy/ebraille/issues/65)
+Agenda: Bert’s GitHub ticket RE formatting requirements [#65](https://github.com/daisy/ebraille/issues/65)
 
 Bert: Has done this before with DAISY. Wants to make sure it works with CSS. This project has some similarities and differences with that. One difference is that embossing isn’t the main goal, so we may be able to consider dropping related formatting. Approach: configure everything. Some things weren’t covered by CSS, so they looked at extensions to CSS, etc. In the eBraille use case, it’s different... we aren’t having everything be handled by the author, but rather letting users format some of it.
 
