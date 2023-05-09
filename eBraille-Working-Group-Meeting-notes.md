@@ -1,5 +1,102 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# April 25, 2023
+
+Agenda: Tagging
+
+William reminded all to introduce themselves when they speak.
+
+## Tags
+
+There was some discussion last week. James put in some tickets related to tagging. We still need tags for different types of braille page numbers. 
+William was thinking we could run through topics and address them, but he is open to suggestions.
+
+## Headings 
+
+Braille has headings regardless of region. HTML has tags for headings 1 through 6. These are commonly found on the web.
+
+Running heads - These would appear on every braille page. If you are embossing the file, you want this to be embossed at top of page (or wherever expected), but they may be omitted on refreshable devices to preserve space. We should allow the user to call up the running head if they needed it. Should we tag these as H1? There was some discussion of using section headings and a running footer. William asked if anyone had thoughts about running heads.
+
+James reviewed the entire list of HTML-5 controls. There are controls for header and footer, and these may be the best fit. William agreed that he would prefer not to use H1 for running heads while subordinating other headings. James cautioned that we should be careful about using heading tags for anything outside the heading hierarchy. Michael Hunsaker said we do not need to limit ourselves to what is built into HTML-5; we could use CSS to define running heads. James responded that so far, we have tried to use standard HTML tags where possible. Now we must decide if we want to design a new lexicon of tags. Hard copy is when these headers and footers would primarily be used. Different braille line lengths on braille displays may require different braille headers. 
+
+William said running heads are one of the places where we can abbreviate. Titles may not fit on a 40-cell line. William is adding this as a comment on github. There is the potential to have different running heads for different line lengths rather than leaving this to the reading device. James would recommend using a header tag for the running head and then using classes in CSS to specify what braille to display based on line length.
+
+William explained with mark-up, we are separating the presentation from the content. The HTML would be tags H1-H6, but then we can apply whatever attributes or classes we want. A class could tell the reading device to include (or not include) a blank line above and below the text. 
+
+George said we should adopt the principle that the heading hierarchy should follow the hierarchy in the text (e.g., part - <H1>, chapter - <H2>, section - <H3>). This is something Microsoft Word will check for. This also makes for easier and quicker navigation when you collapse different parts of a document. The style would be defined with CSS properties. You could have a heading level 1 for both a chapter title and the bibliography but with a different style associated with each. 
+
+William said transcribers will already be trying to follow heading hierarchy as it exists in the book. It is a larger discussion whether we want to make a formal recommendation – this is venturing into defining the rules of braille.
+
+George asked if the validator we create would flag it as an error to jump from <h1> to <h3>. James replied that the validator cannot flag that because if your document is badly type-set, we are not supposed to fix it. If original print is wrong, braille transcriber is not supposed to fix these. 
+
+William suggested having a larger discussion about that at a different time.
+
+James gave an example of a book with a heading 1 for chapters then skipped down to heading 4 for defined terms. Then it went back up to heading 2 for “section 1.1.” This breaks formatting rules, but it is not our place to change it.
+
+Jennifer said braille is different from creating a digital book from scratch. Circling back to headings and headers, Jennifer suggested we are mixing topics. Headings for hierarchy are a different topic from running heads and footers. Michael pointed out that there are differences between embossing and braille displays. 
+
+David Holladay separated the following concepts: in one book, you may have headings for chapters while other books may use headings for units/parts/etc. Different books will have different heading hierarchies. The same distinctions may be represented a number of ways. Electronically, on the other hand, we keep track of these as H1-H6. A third thing to remember is that traditionally in paper braille transcription, the only major decision transcribers make is whether to use major headings or minor headings. They decide what braille concept to apply to different levels. Whatever structure we decide on, we need to be fluid on all these different ways of looking at the hierarchy.
+
+James said we can define what headings look like in a particular book. Per Mike’s comment, we only want to define headers whenever they change. Question – HTML has six levels of headings, but Microsoft Word has nine. Are we comfortable having just six or will we need 7, 8, and 9?
+William thinks six should be enough. Classes and attributes can be used to create extra headings as necessary. George suggested flattening anything after heading six. These can look different based on CSS, but we don’t want to increase complexity of our spec for something rarely used.
+Ron added in the context of a textbook with a complex structure, below heading 6, we want to be sure whatever we use is not only a visual change but will be able to be easily searched for.
+
+James responded we would still be able to do this even if they are marked as H6. We should have a separate discussion about a list of things we want to be able to navigate to. This will be in part on the reading system, but we will need to identify what end users will want to navigate to.
+
+Charles said while it is helpful to have the running head embossed in print, it is not necessarily helpful to have on a braille display. Will there be two separate experiences from the same eBraille file? William says yes! The running head has its basis in printing/embossing, but it is less necessary for braille displays. Sometimes it could be ignored. William suggested the running head and page number could be displayed by a “where am I?” command. Charles asked if this was reflected in a github issue. William will review the issues and add as a comment on ticket about hiding and showing. We have discussed the necessity to hide elements. 
+
+James said that from a braille display point of view, he would not want to see running heads except as a response to the “where am I?” command. He shared the example of a chapter in a book where the chapter name is displayed at the top of each page. He will notice the heading of a new chapter before he gets to the running head, so there is no need to display it on every page. He suggested we never show the running head on a braille displays but to always show it when embossed. 
+
+James brought up the “nasty cases” of things like indexes and lists of terms where running heads and footers show the first and last entry on the page. There was some discussion of this on github when it comes to footers. This might be outside this topic for headings, but we will want to address.
+Avneesh encouraged the conversation to move forward. We can continue the conversation on the issue trackers in github.
+
+Robert said in an embossed book, running headings are only on odd numbered pages for interpoint braille. James added this can be done in CSS.
+Caryn said she has seen heading 1 used for the title, but she assumes we would use a <title> tag in HTML for the title of a book. William replied he thought the title would be included in metadata. James asked how we would tag the title page. William said these would be tagged as a list or as centered. It does not necessarily need a tag since it is all metadata anyway.
+
+The group reached a consensus – we will use the header for running heads, headings h1-h6 for various headings, and then apply classes to differentiate among the limited set of headers. Footers are sufficiently different that they will need to be discussed separately from headers. CSS could be used to distinguish headers and footers, for example running heads in the footer. Avneesh asked that footers be a different conversation.
+
+First closed issue! 
+
+## Paragraph
+
+The paragraph tag can be applied to any block of text that is “sort of generic.” It can be used for blocked, indented, or displayed paragraphs. <p> is a good baseline for paragraphs. Are there places where the paragraph tag would not be appropriate? 
+
+James said the question becomes navigation! We probably want a “navigate to paragraph” (any kind of paragraph). Do we need to be more specific? To navigate to a blocked paragraph, an indented paragraph, etc. etc. This would put requirements on CSS vocabulary. William said we will have to define these things in the class in order for CSS to properly display them. Braille regions have their own sorts of paragraphs which also need to be defined using classes. If reading system wants to allow that sort of granular navigation by paragraph type, this would be available as a CSS class. Are we fine using <p> tag for generic blocks of text, AKA paragraphs? Michael suggested we use the p tag for anything we would call body. 
+
+James asked US transcribers if the many styles they use for lists were considered paragraphs in the metadata. William clarified these are generic styles. Jen said if she is transcribing something and uses a list style, it will automatically insert blank lines above and below the text. If she did not want the blank lines, she would the generic formatting. William lumped generic styles in with lists. The interesting thing is that just because we are using them with lists, that doesn’t mean we have to apply to rules of lists. Generic styles can have no rules except margins. James pointed out if you’re going to use a generic style, you need to define the semantic meaning of the block of text (ex: list class = 3 5). We need to settle this point before we release the spec, but we can move forward on the decision whether or not to use the p tag for generic blocks of text.
+
+David said he was confused by this. To him, when he looks at braille formatting, there are all sorts of unusual situations. The most common things are the first level of heading, body paragraphs, and lists. These are most commonly used elements making up braille. HTML has the LI tag. The reading system needs to know that lists typically leave a blank line before and after the list. We can make anything a class. Why does this mean we have to render everything as a <p>? William clarified that not everything will be tagged as a paragraph. William says he sees braille as headings, paragraphs, lists, page numbers, and tables. If you have those things, you have covered the majority of it.
+
+James added that there are other paragraph tags beyond <p>, like pre. While a block of text tagged with p will automatically word rap, a block tagged as pre will not. We need both. William agrees we need the pre tag, but we will use p for general blocks of text. Pre may need be used for matrices and music. George pointed out that the reading systems will have an easier time using the mark up for navigation rather than the CSS.
+
+Closed the second ticket! We will plan to use <p> for generic blocks of text, and we will figure out classes separately.
+
+James asked if we need a separate ticket for div and span. These are mentioned throughout the tag issues. We will need to use div and span, but we don’t need separate tickets for these.
+
+## Lists
+
+At least in the BANA region, many things are variations on lists. For example, an exercise (when you’re taking a test with a question at the top and answer choices beneath) is just a nested list with extra rules. For all the list-like things, we could use the normal list tags found in HTML and then differentiate them in the CSS. HTML has tags for ordered lists, unordered lists, and definition lists – is there a benefit to this kind of granularity? Or should we rely on CSS for the differentiation we may need?
+
+George said in DAISY, they made the mistake of relying on generic list element. Having the three types of list is hugely helpful. We will also be transcribing existing content that has used these tags.
+
+William replied that all braille will be represented by braille characters (including bullets). We are not going to leave it up to the reading system to decide where the bullets go. This will all be defined by the transcription process, whether by hand or by software. Conversion process would have to take a style that suggests a list is bulleted and then add those bullets to the braille version. This was his idea to simplify things and to not require too much of the reading system. 
+
+James pointed out that the reading system will have to determine things like page numbers which cannot be determined at the point of transcription. The reading system must have the ability to produce braille numbers, and therefore it could technically do this for ordered lists. Numbers for ordered lists can be either in the margin or as part of the main block of text. He does not know how many braille transcription rules have numbers in the margin (numbered lists). The margin might have to change when you get to 10, for example. It is a little more complex than just giving the reading system all the text. You could say “ordered list” and then specify the text is in the document. You could say “Number style = none,” and then the text would be in the book. We will have to have numbering code in the HTML because of page numbers. 
+
+William replied that the transcription software doesn’t necessarily know what the transcriber has done. The transcriber could be using the correct style (list, exercise, etc.), but they have gone ahead and numbered it themselves in the braille. In this case, James suggested we specify “Numbering = none” in CSS. William asked how transcription software would know. James explained this could be defined in the styles in CSS. William is not confused about the CSS but about the user experience. James clarified that if the numbering is in the text, then the reading system needs to be told not to add numbering. If the transcriber numbers the lists in the text, they could mark the numbering as none through the entire document.
+
+William replied the way he would address it would be that the transcription software should add bullets or numbers you can see in your braille so that you know you’re not adding them (or that you’ve duplicated them). He thinks the complicated use of CSS could open documents up to user error.
+
+Avneesh said reading systems can support a simplified list, but they may become more sophisticated over time. Why should we restrict ourselves? In our best practices, we can recommend the standard way. The other two types of lists can be noted as optional.
+ 
+Our recommendation would be to use LI and UL, OL, and DL for lists and variations on lists. As a separate issue, we can recommend simple lists for now but leave the other types open for future use. 
+
+List ticket is closed!
+
+William thanked everyone for being here. Some of these tags are much more complicated than the three tags we covered today. If you have thoughts, please make comments online on github or through the mailing list. 
+
+The next meeting will be on May 9th.
+
 # April 11, 2023
 
 ## Housekeeping
