@@ -23,11 +23,11 @@ William said running heads are one of the places where we can abbreviate. Titles
 
 William explained with mark-up, we are separating the presentation from the content. The HTML would be tags H1-H6, but then we can apply whatever attributes or classes we want. A class could tell the reading device to include (or not include) a blank line above and below the text. 
 
-George said we should adopt the principle that the heading hierarchy should follow the hierarchy in the text (e.g., part - <H1>, chapter - <H2>, section - <H3>). This is something Microsoft Word will check for. This also makes for easier and quicker navigation when you collapse different parts of a document. The style would be defined with CSS properties. You could have a heading level 1 for both a chapter title and the bibliography but with a different style associated with each. 
+George said we should adopt the principle that the heading hierarchy should follow the hierarchy in the text (e.g., part - \<H1>, chapter - \<H2>, section - \<H3>). This is something Microsoft Word will check for. This also makes for easier and quicker navigation when you collapse different parts of a document. The style would be defined with CSS properties. You could have a heading level 1 for both a chapter title and the bibliography but with a different style associated with each. 
 
 William said transcribers will already be trying to follow heading hierarchy as it exists in the book. It is a larger discussion whether we want to make a formal recommendation – this is venturing into defining the rules of braille.
 
-George asked if the validator we create would flag it as an error to jump from <h1> to <h3>. James replied that the validator cannot flag that because if your document is badly type-set, we are not supposed to fix it. If original print is wrong, braille transcriber is not supposed to fix these. 
+George asked if the validator we create would flag it as an error to jump from \<h1> to \<h3>. James replied that the validator cannot flag that because if your document is badly type-set, we are not supposed to fix it. If original print is wrong, braille transcriber is not supposed to fix these. 
 
 William suggested having a larger discussion about that at a different time.
 
@@ -59,7 +59,7 @@ First closed issue!
 
 ## Paragraph
 
-The paragraph tag can be applied to any block of text that is “sort of generic.” It can be used for blocked, indented, or displayed paragraphs. <p> is a good baseline for paragraphs. Are there places where the paragraph tag would not be appropriate? 
+The paragraph tag can be applied to any block of text that is “sort of generic.” It can be used for blocked, indented, or displayed paragraphs. \<p> is a good baseline for paragraphs. Are there places where the paragraph tag would not be appropriate? 
 
 James said the question becomes navigation! We probably want a “navigate to paragraph” (any kind of paragraph). Do we need to be more specific? To navigate to a blocked paragraph, an indented paragraph, etc. etc. This would put requirements on CSS vocabulary. William said we will have to define these things in the class in order for CSS to properly display them. Braille regions have their own sorts of paragraphs which also need to be defined using classes. If reading system wants to allow that sort of granular navigation by paragraph type, this would be available as a CSS class. Are we fine using <p> tag for generic blocks of text, AKA paragraphs? Michael suggested we use the p tag for anything we would call body. 
 
