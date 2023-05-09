@@ -1,5 +1,112 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# April 11, 2023
+
+##Housekeeping
+The meeting was short this week because of technical difficulties.
+
+James Bowden asked for “spaces” to be added to the agenda. William added this and said HTML tags will take up the majority of the meeting.
+
+William will send a follow up message to mailing list and circulate the notes. He will also post last meeting’s notes this week.
+
+William reminded all to introduce themselves when they speak.
+
+William brought up the topic of meeting frequency. As we are getting further into creating the specification now, we may want to meet more frequently.
+ 
+It was brought up in a DAISY admin meeting that many people will be gone in July and August, so work will slow for that period (vacation, conferences) and then again in November and December. Our goal is to release the first spec by the end of 2023. To meet this goal, it may be useful to meet more often in April, May, June, September, and October. William asked, “what do you all think about meeting twice in April/May/June?” He clarified it is ok if you cannot make every meeting.
+
+Jen Goulden said this would be a good idea. The meetings are going to help drive the work forward.
+
+James agreed and is happy to meet twice a month, especially when we’ve “got the real meat to sort out.”
+
+George echoed this and said it important to meet every other week at this stage. He added that when we start again after August, we will be able to gauge if every other week was enough or if we may need to meet every week in the autumn to meet our deadline. At that point, we will be better able to assess how quickly we can move.
+
+James asked if it would be worth having meetings specifically for those interested in a particular topic, like braille page numbers. Not everyone will be interested in this, but there is a lot of detail that needs sorted out.
+
+William agreed this would be a good idea. He suggested we hold regular meetings in addition to supplemental topical meetings, which will be scheduled through the mailing list. Anyone can propose we need an extra meeting. We will try to do get as much done as possible in the main meetings, then we’ll meet separately for specific issues. William shared that the Tactile Graphic task force has a regular meeting the first Tuesday of each month. We will meet every other week, but we will need to skip certain weeks for TG task force meetings. Our next meeting will be April 25, then May 9, then May 23. After that, we will skip a week for the June 6 TG task force meeting. William will schedule these through APH. That way, there will always be someone available to handle technical difficulties.
+
+##Spaces
+
+James said he was not sure if we have agreed what character we want to use for an ordinary space in ordinary text. We had been talking about Unicode characters for braille. James came across a potential problem – according to Unicode’s website, a braille space is NOT a word breaking character. There was discussion on this in Unicode’s archive many years ago. Spaces may be a problem for us. The advantage of using an ordinary space is that it is “word breaking,” but it is not the correct width; braille spaces, on the other hand, are the correct width but are not word breaking. 
+
+William shared that his team encountered this issue when developing Braille Blaster. Does this make it too complicated to use the braille space all the time and then use a breaking/non-breaking space in addition? James pointed out that this would make the file size very large.
+
+Matthew Horspool asked, “At what level is word breaking dealt with?” This may be an issue for the reading system. Can we tell the reading systems to treat Unicode spaces at word boundaries? How easy a task is this to do?
+
+James agreed that it is a reading system issue, but it’s also an authoring issue. If any tool, reading or authoring, relies on standard components, such as a standard HTML viewer control, there could be problems. 
+
+David Holladay asked, “What if, for space, we use two characters? The braille space and then something Unicode that is either extremely small or has no thickness whatsoever but has word breaking ability.” James said this would help minimize the size of the file.
+
+William pointed out that we’re going to need non-breaking spaces, too. Sometimes the author will need this. Non-width space will increase file size, but William thinks this may be ok. Characters are not going to be the bulk of the file size anyway (tactile graphics will). 
+
+Matthew shared his view that this is a Unicode problem. He suggested we use the Unicode braille space and then contact Unicode to tell them their braille spaces are causing problems for our "big international braille standard.” He added he wasn’t sure how long that may take or whether Unicode would be responsive to us.
+
+James asked if anyone at DAISY has connections with Unicode to discuss this. George replied no.
+
+William asked, “Would it be all right to start with this suggestion: using braille space for breaking spaces and then a braille space combined with non-breaking space for non-breaking spaces?” Then we can try to get this sorted with reading systems and/or Unicode. If that doesn’t work, we will have time to revise it.
+
+George asked if we will be able to address this in the context of converting an EPUB using automated tools to eBraille. Will we have the capability to make this determination?
+
+James says yes! The source text should use print spaces or non-breaking spaces. The braille translator will know what kind of space it should be.
+
+William proposed we take this up on the mailing list and asked if there was a github issue about this yet. There is not, but James will put one in. 
+Metadata
+
+Riane said she was happy to wait to talk about this. Her thought is that we can base this off the sum of what is being done with EPUB. From there, we can look at braille specific things we want and wording for accessibility metadata terms with respect to braille. Riane will get use cases posted, and we can comment on them from there.
+
+## CSS
+
+Bert and William have emailed a bit on this topic. William asked if there is anyone who feels familiar enough with CSS to break the CSS ticket (Issue #65) down into smaller chunks that would be easier to comment on.
+
+James mentioned he had issues navigating the table with his screen reader. 
+
+George asked Bert if CSS can be based on language, e.g., could it choose a different formatting based on language? Bert replied yes, there is a special selector designed for this. If a language attribute is a root element (true of HTML), then you could use that as a root selector.
+
+George asked, “So then you’d be using all the style sheets related to that language?”
+
+Bert clarified that you could not select multiple style sheets for every language, but you can have rules based off a language. It’s a bit limited, but it’s possible.
+
+William suggested we break this ticket down because of the volume of detail.  If we break it down, it will be easier to notice where we’re missing things. William will make a word document where he separates each ticket with a heading, send it to Bert for review, allow him to flag any misunderstandings, then pending his approval, William will make a series of tickets available on github.
+
+James proposed making each row of the table its own ticket. William thinks each heading needs to be a ticket (automatic numbering, page-box model, etc.).
+
+Bert asked how people will be able to make new suggestions that aren’t on this list yet. Will they just create a new github ticket? William said yes, they would make a new ticket. If they see an issue with the current proposal, they can comment. If they think something is misrepresented, they can make a new ticket. William will make a CSS label that can be applied so the tickets can be sorted for this topic.
+
+Bert suggested calling the label “formatting requirements” instead of “CSS” since we aren’t sure whether we want to use CSS for formatting requirements. William will call the label “formatting requirements.” William will apply this label to Bert’s table. We will keep the table but will add these extra tickets to make discussion easier. William will have this document created before we meet next, even if he hasn’t put in all the tickets. 
+
+## Tag Tickets
+
+William was going to run through each of the tickets, but he will not in lieu of the shortened meeting. He listed the following issues: graphics, links, boxed material, emphasis, line numbers, page numbers, tables, lists, paragraphs, and headings. Are there any glaring issues that are missing? 
+James proposed horizontal rules.
+
+William said he was wondering about a generic, centered style. He suggested we could use a p style tag or a class = horizontal divider. James replied that sounds like a piece of centered text rather than a horizontal rule, which is a divider line. It might need its own specific tag.
+James also asked William to add “input forms.” We talked a while ago about having fields you can fill in on a braille file. These will need tags if we intend to include them.
+
+William asked if anyone knows this topic already and could volunteer to make a ticket. Otherwise, William will learn about it and make a ticket. Anyone who sees any mistakes in his assumptions can comment on that ticket.
+
+Robert Jaquiss asked about footnotes, end notes, indexes, and glossaries. 
+
+William responded that in the BANA region, all of these are covered by lists (almost everything is a paragraph or list). “List” tickets cover those topics. He didn’t mention footnotes, but at least for BANA, they are just another list. You could use an attribute of some kind, or a class, but then otherwise the tagging would just be a list.
+
+Caryn Navy asked about tables of contents. Jen echoed this question. William says yes, and he will add a comment to the “List” ticket.
+
+William recalled Svetlana mentioned footers and headers. He doesn’t know of anything that NEEDS a footer or a header. Do other braille regions need these? Or should running heads be treated as a header? If so, we would need a separate ticket specifically for headers and footers. 
+
+James asked William to explain the difference between a header and a running head. William replied a running head and header would be the same. The issue is that you could do a header that is both a running head and the page numbers, whereas a running head could be treated separately from page numbers. Do we include all these as one thing? Print, braille page numbers, and the running head all go on same line in Australia and the UK. This is one way it could be handled in those braille regions; other braille regions could interpret those files the same way or according to their own standards.
+
+Ashley Nashleanas asked if there is any reason to include page breaks in this formatting list.
+
+William explained those are in the page number issue. In their work on the eBraille converter thus far, page numbers have been complicated. They will be for the spec, as well. James mentioned having separate topic-based meetings. Page numbers would be a great topic to meet about! They appear in different locations based on braille region, typically share space with other text, and a lot of dynamic reading systems do not want to display them.
+Robert brought up footers. He referenced braille dictionaries – in BANA regions, you put the first and last words of the page in the footer. William said this is a reading system issue, but it is something we need to think about. Robert asked what would happen if you took the New World Dictionary of the American Language, the last braille dictionary produced that he knows of, and wanted to convert to EBRF? Data is now invalid if pages are not the same size. Are we going to constrain the size? William said no, we would want to convert it.
+
+James mentioned that he has run into a similar issue in the UK. He suggested we would need some kind of tag or attribute to define attributes. Duxbury tags exist for doing this specific thing. We need to adopt something similar. At least, we need to allow the reading system to know there is a footer or that it needs to change the footer. James said they have these in the header in the UK, as well.
+
+Jennifer suggested we add protected blank lines. These are used for breaks in thought, like stanzas in poetry. William suggested this be added to section break issue James added.
+
+Caryn asked about line numbers in line numbered poetry. William says there is a ticket for line numbers, but there are still questions to be answered there.
+
+William encouraged everyone to please check out github. No account necessary. 
+
 # March 14, 2023
 
 Present: See posted meeting attendee list
