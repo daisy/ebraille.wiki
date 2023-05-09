@@ -1,5 +1,79 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# March 14, 2023
+
+Present: See posted meeting attendee list
+
+Agenda
+Bert’s GitHub ticket RE formatting requirements [#65](https://github.com/daisy/ebraille/issues/65)
+
+Bert: Has done this before with DAISY. Wants to make sure it works with CSS. This project has some similarities and differences with that. One difference is that embossing isn’t the main goal, so we may be able to consider dropping related formatting. Approach: configure everything. Some things weren’t covered by CSS, so they looked at extensions to CSS, etc. In the eBraille use case, it’s different... we aren’t having everything be handled by the author, but rather letting users format some of it.
+
+David Holladay: Are we abandoning formatting for paper braille? He has experience with this area, and his group experienced problems. We may need to address different transcribing groups and types of documents when formatting headings and other aspects of documents. For example: If one formatting requires a blank line after and another requires one before, how do we prioritize these? How will we handle this in our structure?
+
+Richard: While it’s desirable to cover both embossable and electronic formats, it’s his understanding that if push comes to shove we will need to forego the embossable.
+
+James Bowden: Referred to an example in the UK where there may be competing rules; e.g., bulleted lists and nested bulleted lists.
+
+Bert: This is part of what he’s addressing in his GitHub issue—competing formatting, the ability of the author and user to edit formatting. He’s used CSS for this in the past, but there are some cases where CSS won’t work. He thinks this group needs to decide whether to extend CSS, add extensions, or come up with other solutions to correctly format braille.
+
+Matthew Horspool: Is there an option to ignore clauses before and/or after some instances of formatting in CSS?
+
+Bert: Yes, CSS can do this. Requested that Matthew add a specific use case to the GitHub issue. He also requested that others add comments and add some examples to the table.
+
+William: The table can be overwhelming, so instead of trying to understand the entire table, look for the areas that you’re familiar with and add use cases to those areas.
+
+James Bowden: Thinks the CSS and HTML will both need to be modified. E.g., font definitions aren’t identified. But page numbers may require extensions since they may vary depending on if they’re print or braille.
+
+Manfred: If we agree to work on this table, how do we continue that? Did Bert include all formatting use cases yet? (He attempted to.) Manfred suggested we go through the formatting use cases again and see if something is still missing. Bert agreed.
+
+Bert: Has not considered all formatting options, including code-switching. He doesn’t believe you have to know CSS to be able to navigate/understand the use cases. You can ignore the CSS part of the table and focus on the requirements instead.
+
+William: Is there anyone with braille expertise on the call who would be willing to go through the use cases and see if everything’s covered on the table? This would include taking into account more complicated braille issues and how we might be able to handle them. William will take care of the second part of this request. Jennifer Dunham said she’ll do it, and she can assist with William’s part too. James and William agree that there should be people from other countries represented in this effort.
+
+David Holladay: Example is that someone from France should be represented, and he expects Germany and Russia may also have complicated formatting codes. Commented that the BANA rules are insane. E.g., why are attributions so complicated? Can we do something to address this complexity?
+
+William: While we cannot do everything at once, we should basically just our best. He thinks that BANA’s complexity is a good thing, and he thinks it may be helpful in addressing the more complex formatting issues with our countries’ braille codes.
+
+Ashley: Given the competing priorities and the fact that we cannot cover everything, how will we prioritize which issues to address first?
+
+William: Yes, we can prioritize. Suggests the best we can do is focus on the expertise from countries that are currently represented in this group. When new countries join the effort, we can address their formatting issues then. Also, we need to focus on the issues that are most likely to come up (if, e.g., a user can handle something in a manual way, we may not need to do something about them in this effort).
+
+Michal Tkacik: We are trying to identify the graphics in a certain way and to include info about BANA (e.g.) rules. Is there a way (manually? with code?) to manage the rules, given that there are so many different types of rule across the world? How will the file be printed? Will the digital file look the same as the embossed file?
+
+William: Understands Michal’s point. He thinks it would be wise to have a “fixed version” of your braille so it’s obvious what the braille will look like on paper. He would like users to know what it will look like on BrailleBlaster, the Chameleon, etc. This is largely a problem for braille-producing software (such as BrailleBlaster and Duxbury). We’ll need to cover this area, so that it’s possible on the UI (user interface) side to look at the options.
+
+Riane LaPaire: Agrees it’s up to the braille software. She would like to enlist the help from people in areas like math and science, to find out what their specific requirements might be.
+
+William agrees. This would be nice, because it will allow them to be involved in this specific way rather than asking them to be involved with the entire effort.
+
+Riane: Thinks they should be involved as early as possible.
+
+William: Has heard concern from the field that this is going to be super complicated/overwhelming.
+
+Reiner Delgado: He would like to help organize how Germany’s formatting rules can be addressed. He needs help accessing/understanding how to use the GitHub so he can look at the use cases. William will help him with this.
+
+Bert: Suggested the author tools should have a preview function so the end user can see how the formatting will look.
+
+Jennifer Sutton: Thinks we may need “exemplars” for transcribers and something else for reading systems. E.g., with one book you’d have one version for transcribers and one for reading systems. She will write this up in GitHub, because the group doesn’t fully understand what she’s referring to.
+
+William: Thought it was a given that it would be possible for the writing system and reading system to work from the same set of rules, and that it would be clear that something was from the style that was used and the CSS that was associated with that style. Foresaw the transcriber not even needing to know that CSS was used; some may even be intimidated by it. He gave an example where transcribers need to deal with conflicting rules: Transcriber applies styles and maybe also applies override styles, and then the writing system goes behind and adjusts the CSS. A hypothetical example is that a style might says that “p” is for “paragraph,” and a class might say “blocked, no space”; that tells the reading system, “this is a blocked paragraph with no paragraph afterwards.” With classes you can get very granular in how a particular item should be treated.
+ 
+George Kerschner: Base style is applied to the element, and then nuance is with the classes. You could have many classes associated with “paragraph.” Hopes the CSS will be available to reading systems and authoring tools. If the transcriber highlights a paragraph and wants to apply a style, they are using the same style the reading system is going to use. He wants to standardize the CSS, rather than require/allow an override option. Thinking about the automatic translation of, for example, ePUB into this format, the paragraph style for braille would be applied to this set of files. You wouldn’t get nuance, classes unless someone applied more detail. For example, a transcriber could add different classes, if necessary. Also gives you the navigation you need. Go to next paragraph or next heading, e.g. We need to see how the navigation is impacted by the braille formatting. Navigation and base formatting come from the semantics, and the class applies nuance.
+
+William: Was thinking the same thing (though he said George said it better!). While the classes may differ depending on braille region, we need to come up with a common set of classes to use so that the reading system knows what is wanted regardless of that region.
+
+James Bowden: Agrees and disagrees. Brilliant from George—semantics comes from the HTML and the layout comes from the CSS. Disagrees that we need a standard set of classes. We need a standard set of HTML semantics, and a standard CSS vocabulary. Class names are irrelevant in some respects. Referred to a use case he added early on that says in an ideal world, you’d apply your styles in exactly the same way and save as eBraille. All the styles are linked to the HTML, the CSS, and the classes they represent. It will appear on the screen, braille display, and printed page exactly the same way. The magic is in the style.
+
+Bert: This is the ideal world. CSS is very strict about how it should look. The difficulty is in the formatting that will be done by the reading system. There’s no easy way for how the reading system should handle, e.g., the page numbering. You’ll need reference implementation or test suite.
+
+William: Asked those who are or who know transcribers to try to think of use cases related to the different styles, where we need context, where things are going to get muddled, where CSS is going to have the most challenges. Not all of this will be this group’s problem to solve—some of this may fall to Duxbury and BrailleBlaster and other transcription programs, but it’s good to be mindful.
+
+Avneesh: Would like someone to add an issue to the GitHub about the HTML markup requirements.
+
+William: Had hoped we could cover that today, but we ran out of time. Will send an email asking for a volunteer to start making a list of the things we need to represent in braille (paragraphs, blocked paragraphs, multi-level lists, etc.) and how that will be represented in HTML and sets of classes.
+
+
 # February 14, 2023
 ## Agenda
 * Housekeeping
