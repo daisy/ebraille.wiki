@@ -1,3 +1,102 @@
+# 2023-5-2
+
+Attendance:
+William Freeman, Sarah Welch, Avneesh Singh, James Coughlan, Sarah Bradley, Svetlana Vasilyeva, Susan Osterhaus, Orbit Research, Ka Li, George Kerscher, Ashley Nashleanas, Nicole Gaines, Dan Gardner, Danielle Montour
+
+Notes:
+The main goal of the meeting today is to finalize file types.
+
+One of the main things from the last meeting was reaching out to hardware developers to see what can be supported
+
+Monarch – most excited about SVG for dynamic tactile graphics, and not excited about PDF.  PNG is fine, but not scalable. 
+
+Orbit – JPEG is by far the most common currently. Thinks PNG is better in many ways but not as available. Third choice would be SVG. Hopeful that SVG becomes more widely used. Do support PDF, but that has been a mixed bag. PDF can have any content / mixed text and graphics / diagram. This becomes hard to deal with on a hardware system. Does not see utility of PDF. Graphical content can be converted, the user can convert PDF files to another format. Thinks challenges of PDF outweighs benefits.
+
+PDF is a document file type in its own right. 
+
+Dan – all have unique challenges. SVG is the most interesting, is scalable, and can mix graphics and text. Challenge is with braille that does not scale. This is a common standard. Not all SVG is identical. Views PDF is a necessary evil since they are not all created the same. Pure graphics like JPEG are fine for graphical content but are not good for text. JPEG and PNG are currently very common. Would need a way to render text on these files.
+
+SVG and PDF created the right way would allow tactile graphic with layers – like text and graphics. Thinks it is not as much the file type, but how things are standardized across devices.
+
+Susan – What does Dave like?
+
+William – Dave said that PDF does not make sense. 
+
+William – We don’t have to limit ourselves to 3 file types. Can do 4. Could be good for tactile graphics generally if they do not recommend PDF. 
+
+Dan – Why is that burdensome?
+
+William – It is burdensome because of all the PDFs that would have to be converted. 
+
+Dan – Challenge is they would love for PDF to go away, but they do not seem to. PDF has a free viewer. Not many good free conversion tools for PDF’s. Most TVI’s do not have the tools to convert PDF’s. Currently, a lot of content is in PDF.
+ 
+Susan – The teachers want the things at no cost. Maybe we need our own free software
+
+Orbit – Some free software programs available, but these seem not well known in the TVI community.
+
+William – Stakes seem high to not include PDF. Looking at 4 types – SVG, JPEG, PNG and PDF. Can recommend things like only single page PDF. Maybe they can improve PDF to make more palatable and can recommend best practices. PDF is an option but not the best one. 
+
+George – Would like to not include PDF.
+
+A vote was proposed on including PDF’s, but was never carried out.
+
+George – How many people can live without PDF? 
+
+William – Knows that people will be upset at having to convert all their files
+
+Nicole – How difficult to do conversions?
+
+William – Tools exist to convert files out of PDF, but may be hard on large scale. Does burden of converting outweigh the burden of supporting them?
+
+Dan – PDF is predominant in print text. Maybe support but give guidance on how to do good pdf. For instance, having the PDF be only one page and the text must actually be text instead of a picture.
+
+Avneesh – We can always write the specification in a way to allow user to support PDF for legacy content but know that new content should not be PDF. Would be more complex to include PDF. Complexity could discourage authors of eBraille.
+
+William – Thinks we should discourage future PDF. 
+
+George – likes that approach. Group should look at pdf to sng conversions. Can they be batch processed? 
+
+Avneesh – in the specifications should not encourage iframe. Would take away accessibility. 
+
+Dan – For the supporting file types are we talking about input, output or internal use?
+ 
+William – Was thinking supporting the inclusion of these file types in the eBraille file. Can give recommendations for each file type so files can be viewed tactically and not wrapping everything in a svg. Must think about lower powered devices – these devices will be the standard until prices can be driven down. 
+
+Dan – looking at content creation side of it. 
+
+William – braille blaster is not going to convert anything – things can be inserted. User tells minimum amount to be scaled, full out alt text, and additional metadata. Then they will click done and it will get inserted. Have print view and braille view. Will not show tactile graphic in braille view – but could have an image viewer. 
+
+Dan – What if you bring image type and then define scalability, then all the other metadata – svg component with all the metadata. Then resave the jpeg with all the information. 
+
+William – Think we are getting into implementation, and should refocus on support for now.
+
+Dan – Says support all 4 types is fine but will come down to implementation.
+
+William – Some of that you can do with HTML tags and you do not necessarily need a wrapper
+
+George – PDF linked. SVG, JPEG, and PNG referenced.
+
+William – how to implement in next piece. PDFs will have to be treated as a download link.
+
+George – UI reading document – link to PDF launches another program that views PDF then go back to regular interface. Very similar to having your extended description of am image linked. 
+
+William – simple example how to do PDF – 
+\<p>Open a PDF file \<a href="/uploads/media/default/0001/01/540cb75550adf33f281f29132dddd14fded85bfc.pdf">example\</a>.\</p>
+
+William – that is the most basic implementation using object data. Probably what we want to do for alt text and image descriptions
+
+Dan – likes all but PDF. Legacy support for PDF to get into system. Maybe not part of the spec but part of the implementation. Special flag for PDF
+Ka – from library perspective – going with best practices, but most likely link to PDFS. 
+
+William – How to simple implementation for images:
+\<img src="img_girl.jpg" alt="Girl in a jacket" style="width:500px;height:600px;">
+
+William – image tag is already set up to include many things we need for accessibility but does not have text. 
+
+William – will look more into batch processing PDF into other file types
+
+Next meeting will be the 6th. William will get thread going on email list of what kinds of information we want to include with these file types. 
+
 # 2023-4-4
 
 In Attendance:  Avneesh Singh, Danielle Montour, William Freeman, Dan Gardner, George Kerscher, Ka Li, Nicole Gaines, Svetlana Vasilyeva, Ashley Nashleanas, Sarah Bradley, Steve Landow
