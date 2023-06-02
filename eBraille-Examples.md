@@ -66,6 +66,13 @@ All details of layout are left to the CSS.
 
 \<h1\>⠠⠊⠝⠞⠗⠕⠙⠥⠉⠞⠊⠕⠝\</h1\>
 
+### Example: Multiline heading
+The below heading has some new lines in it to make it appear on multiple lines:
+
+\<h1\>⠠⠉⠓⠁⠏⠞⠑⠗ ⠼⠛\<br/\>
+⠠⠞⠓⠑ ⠠⠗⠑⠍⠁⠗⠅⠁⠃⠇⠑ ⠠⠞⠗⠥⠞⠓\<br/>
+⠁⠃⠕⠥⠞ ⠠⠚⠕⠓⠝ ⠠⠎⠍⠊⠞⠓\</h1\>
+
 ### Example: A couple of different headings
 
 Below are a few headings, one of which has special layout requirements.
