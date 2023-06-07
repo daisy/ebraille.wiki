@@ -60,30 +60,37 @@ Note: a "header" is not classed as a "heading", see Running Page Header.
 
 Headings are formatted in various ways in braille, and the precise detail may even vary per book, depending on how many levels of heading are needed in a particular work. The precise layout detail is set by CSS.
 
+**Note:** the names of CSS classes are for illustration only.
+
 ### Example: Basic main heading
 
 All details of layout are left to the CSS.
-
-\<h1\>⠠⠊⠝⠞⠗⠕⠙⠥⠉⠞⠊⠕⠝\</h1\>
+```
+<h1>⠠⠊⠝⠞⠗⠕⠙⠥⠉⠞⠊⠕⠝</h1>
+```
 
 ### Example: Multiline heading
 The below heading has some new lines in it to make it appear on multiple lines:
 
-\<h1\>⠠⠉⠓⠁⠏⠞⠑⠗ ⠼⠛\<br/\>
-⠠⠞⠓⠑ ⠠⠗⠑⠍⠁⠗⠅⠁⠃⠇⠑ ⠠⠞⠗⠥⠞⠓\<br/>
-⠁⠃⠕⠥⠞ ⠠⠚⠕⠓⠝ ⠠⠎⠍⠊⠞⠓\</h1\>
+```
+<h1>⠠⠉⠓⠁⠏⠞⠑⠗ ⠼⠛<br/>
+⠠⠞⠓⠑ ⠠⠗⠑⠍⠁⠗⠅⠁⠃⠇⠑ ⠠⠞⠗⠥⠞⠓<br/>
+⠁⠃⠕⠥⠞ ⠠⠚⠕⠓⠝ ⠠⠎⠍⠊⠞⠓</h1>
+```
 
 ### Example: A couple of different headings
 
 Below are a few headings, one of which has special layout requirements.
 
-\<h1\>⠠⠊⠝⠞⠗⠕⠙⠥⠉⠞⠊⠕⠝\</h1\> <br/>
-\<p\>⠠⠺⠑⠇⠉⠕⠍⠑ ⠞⠕ ⠲⠲⠲\</p\> <br/>
-\<h1 class="newpage"\>⠠⠃⠁⠎⠊⠉ ⠠⠕⠏⠑⠗⠁⠞⠊⠕⠝\</h1\> <br/>
-\<h2 class="sidenoblankline"\>⠠⠍⠁⠊⠝ ⠠⠙⠊⠎⠏⠇⠁⠽\</h2\> <br/>
-\<p\>⠠⠞⠓⠑ ⠍⠁⠊⠝ ⠎⠉⠗⠑⠑⠝ ⠎⠓⠕⠺⠎ ⠲⠲⠲\</p\> <br/>
-\<h2\>⠠⠎⠞⠁⠞⠥⠎ ⠠⠇⠊⠝⠑\</h2\> <br/>
-\<p\>444\</p\>
+```
+<h1>⠠⠊⠝⠞⠗⠕⠙⠥⠉⠞⠊⠕⠝</h1>
+<p>⠠⠺⠑⠇⠉⠕⠍⠑ ⠞⠕ ⠲⠲⠲</p>
+<h1 class="newpage">⠠⠃⠁⠎⠊⠉ ⠠⠕⠏⠑⠗⠁⠞⠊⠕⠝</h1>
+<h2 class="sidenoblankline">⠠⠍⠁⠊⠝ ⠠⠙⠊⠎⠏⠇⠁⠽</h2>
+<p>⠠⠞⠓⠑ ⠍⠁⠊⠝ ⠎⠉⠗⠑⠑⠝ ⠎⠓⠕⠺⠎ ⠲⠲⠲</p>
+<h2>⠠⠎⠞⠁⠞⠥⠎ ⠠⠇⠊⠝⠑</h2>
+<p>444</p>
+```
 
 ## Interactive Form Fields
 
@@ -117,32 +124,35 @@ Specific formatting requirements such as margins, blank lines, keep together and
 
 ### Example: Basic paragraph
 
-A simple "ordinary" paragraph:
+Here is a simple "ordinary" paragraph. The words will be wrapped to fill the available space on the reading system:
 
-\<p\>⠠⠞⠓⠑ ⠟⠥⠊⠉⠅ ⠃⠗⠕⠺⠝ ⠋⠕⠭ ⠚⠥⠍⠏⠎ ⠕⠧⠑⠗ ⠞⠓⠑ ⠇⠁⠵⠽ ⠙⠕⠛⠲\</p\>
+```
+<p>⠠⠞⠓⠑ ⠟⠥⠊⠉⠅ ⠃⠗⠕⠺⠝ ⠋⠕⠭ ⠚⠥⠍⠏⠎ ⠕⠧⠑⠗ ⠞⠓⠑ ⠇⠁⠵⠽ ⠙⠕⠛⠲</p>
+```
 
-The words of this paragraph will be wrapped to the available space.
+No CSS information is given here, so the settings for indentation and blank lines will be the default settings in the style sheet.
 
-No CSS information is given here, so the settings for indentation and blank lines come from the default settings in the style sheet.
+### Example: Two types of paragraph
 
-### Example: Two kinds of paragraph
+This example includes two different kinds of paragraph. The "class" attribute in the second paragraph points to additional details given in the CSS file to change the margins. The CSS is not shown and the class name is for illustration only
 
-This example includes two different kinds of paragraphs. The "class" attribute in the second paragraph points to additional details given in the CSS file to change the margins. The CSS is not shown.
-
-\<p\>⠠⠞⠓⠊⠎ ⠊⠎ ⠁⠝ ⠕⠗⠙⠊⠝⠁⠗⠽ ⠏⠁⠗⠁⠛⠗⠁⠏⠓⠲\</p\> <br/>
-\<p class="display-57"\>⠠⠞⠓⠊⠎ ⠊⠎ ⠊⠝⠙⠑⠝⠞⠑⠙ ⠲⠲⠲\</p\> <br/>
-\<p\>⠠⠁⠝⠕⠞⠓⠑⠗ ⠕⠗⠙⠊⠝⠁⠗⠽ ⠏⠁⠗⠁⠛⠗⠁⠏⠓⠲\</p\>
+```
+<p>⠠⠞⠓⠊⠎ ⠊⠎ ⠁⠝ ⠕⠗⠙⠊⠝⠁⠗⠽ ⠏⠁⠗⠁⠛⠗⠁⠏⠓⠲</p>
+<p class="display-57">⠠⠞⠓⠊⠎ ⠊⠎ ⠊⠝⠙⠑⠝⠞⠑⠙ ⠲⠲⠲</p>
+<p>⠠⠁⠝⠕⠞⠓⠑⠗ ⠕⠗⠙⠊⠝⠁⠗⠽ ⠏⠁⠗⠁⠛⠗⠁⠏⠓⠲</p>
+```
 
 ### Example: Preformatted text
 
 The following example uses the `pre` tag for text which must appear exactly as shown: spaces and line breaks will be preserved, text will not be wrapped to the available space.
 
-The following example is a couple of bars of music in the bar-over-bar format. The "keeptgr" class in the CSS would make sure the lines are not separated over a page break.
+The following example is a couple of bars of music in the bar-over-bar format. The "keeptgr" class (name for illustration only) in the CSS would make sure the lines are not separated over a page break.
 
-\<pre class="keeptgr"\>⠁ ⠨⠜⠨⠝⠫⠳   ⠺⠄⠽⠉⠵⠹⠧  ⠨⠎⠳⠰⠹ <br/>
-  ⠸⠜⠐⠙⠓⠋⠓⠶ ⠑⠓⠛⠓⠙⠓⠋⠓ ⠙⠐⠊⠛⠊⠐⠙⠓⠋⠓ <br/>
-\</pre\>
-
+```
+<pre class="keeptgr">⠁ ⠨⠜⠨⠝⠫⠳   ⠺⠄⠽⠉⠵⠹⠧  ⠨⠎⠳⠰⠹
+  ⠸⠜⠐⠙⠓⠋⠓⠶ ⠑⠓⠛⠓⠙⠓⠋⠓ ⠙⠐⠊⠛⠊⠐⠙⠓⠋⠓
+</pre>
+```
 
 ## Running Page Headers and Footers
 
@@ -154,64 +164,70 @@ Tags used: `table`, `tbody`, `td`, `tfoot`, `th`, `thead`, `tr`
 
 The semantic description of the table (that is, what each cell contains and any associated headings) is given with the standard tags for tables.
 
-Tables may be laid out in several ways in braille, the best method may depend on the available space. Details of the table format and relative sizes of items is defined in the style sheet. The user may also have options to reformat the table on the reading system.
+Tables may be laid out in several ways in braille, the best method may depend on the available space on the reading system, or a user may choose to override the default. Details of the table format and relative sizes of items is defined in the style sheet.
 
 ### Example: Basic table
 
 The following is a simple table showing names and scores (perhaps at a game):
 
-\<table\> <br/>
-  \<tr\> <br/>
-    \<td\>⠠⠚⠕⠓⠝\</td\> <br/>
-    \<td\>⠼⠃⠑\</td\> <br/>
-  \</tr\> <br/>
-  \<tr\> <br/>
-    \<td\>⠠⠍⠁⠭\</td\> <br/>
-    \<td\>#ag\</td\> <br/>
-  \</tr\> <br/>
-  \<tr\> <br/>
-    \<td\>⠠⠞⠁⠗⠁\</td\> <br/>
-    \<td\>⠼⠃⠓\</td\> <br/>
-  \</tr\> <br/>
-\</table\>
+```
+<table>
+  <tr>
+    <td>⠠⠚⠕⠓⠝</td>
+    <td>⠼⠃⠑</td>
+  </tr>
+  <tr>
+    <td>⠠⠍⠁⠭</td>
+    <td>#ag</td>
+  </tr>
+  <tr>
+    <td>⠠⠞⠁⠗⠁</td>
+    <td>⠼⠃⠓</td>
+  </tr>
+</table>
+```
 
 ### Example: Table with defined headings
 
 Add headings to the previous table:
 
-\<table\> <br/>
-  \<tr\> <br/>
-    \<th\>⠠⠝⠁⠍⠑\</th\> <br/>
-    \<th\>⠠⠎⠉⠕⠗⠑\</th\> <br/>
-  \</tr\> <br/>
-  \<tr\> <br/>
-    \<td\>⠠⠚⠕⠓⠝\</td\> <br/>
-    ... (as per previous example) <br/>
-\</table\>
+```
+<table>
+  <tr>
+    <th>⠠⠝⠁⠍⠑</th>
+    <th>⠠⠎⠉⠕⠗⠑</th>
+  </tr>
+  <tr>
+    <td>⠠⠚⠕⠓⠝</td>
+    ... (as per previous example)
+</table>
+```
 
 ### Example: Using thead and tbody
 
 Using a table header and body section, the table headings can remain fixed on a multiline display, or will be reiterated at the top of each embossed page.
 
-\<table\> <br/>
-  \<thead\> <br/>
-    \<tr\> <br/>
-      \<th\>⠠⠙⠁⠞⠑\</th\> <br/>
-      \<th\>⠠⠙⠑⠎⠉⠗⠊⠏⠞⠊⠕⠝\</th\> <br/>
-      \<th\>⠠⠉⠗⠑⠙⠊⠞\</th\> <br/>
-      \<th\>⠠⠙⠑⠃⠊⠞\</th\> <br/>
-    \</tr\> <br/>
-  \</thead\> <br/>
-  \<tbody\> <br/>
-    \<tr\> <br/>
-      \<td\>⠼⠛ ⠠⠚⠥⠝\</td\> <br/>
-      \<td\>⠠⠉⠁⠎⠓ ⠺⠊⠞⠓⠙⠗⠁⠺⠁⠇\</td\> <br/>
-      \<td\>\</td\> <br/>
-      \<td\>⠈⠎⠼⠁⠚⠚⠲⠚⠚\</td\> <br/>
-    \</tr\> <br/>
-    ... (and further rows) <br/>
-  \</tbody\> <br/>
-\</table\>
+```
+<table>
+  <thead>
+    <tr>
+      <th>⠠⠙⠁⠞⠑</th>
+      <th>⠠⠙⠑⠎⠉⠗⠊⠏⠞⠊⠕⠝</th>
+      <th>⠠⠉⠗⠑⠙⠊⠞</th>
+      <th>⠠⠙⠑⠃⠊⠞</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>⠼⠛ ⠠⠚⠥⠝</td>
+      <td>⠠⠉⠁⠎⠓ ⠺⠊⠞⠓⠙⠗⠁⠺⠁⠇</td>
+      <td></td>
+      <td>⠈⠎⠼⠁⠚⠚⠲⠚⠚</td>
+    </tr>
+    ... (further rows)
+  </tbody>
+</table>
+```
 
 ## Text Breaks
 
