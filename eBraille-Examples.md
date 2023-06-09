@@ -112,9 +112,31 @@ to do
 
 Tags used: `span` (with specific attributes)
 
-A new print page number may occur either within or between paragraphs.
+Note: the DPUB-ARIA module role of doc-pagenumber is used.
 
-to do
+See [issue 70](../../issues/70)
+
+A new print page number may occur either within or between paragraphs. Information in the CSS determines how the new print page number is shown in the braille output. The aria-label gives the braille that represents the actual number part of the page number.
+
+### Example: Within a paragraph
+
+The text of the paragraph is interrupted by the new print page number:
+
+```
+<p>⠲⠲⠲ ⠁⠝⠙ ⠁⠇⠇ ⠞⠓⠑
+<span id="page23" role="doc-pagebreak" aria-label="⠼⠃⠉">
+⠕⠞⠓⠑⠗⠎ ⠁⠛⠛⠗⠑⠑⠙⠲ ⠲⠲⠲</p>
+```
+
+### Example: outside a paragraph
+
+The new page coincides with a heading:
+
+```
+<span id="pagexvii" role="doc-pagebreak" aria-label="⠠⠠⠭⠧⠊⠊">
+<h2>⠠⠋⠕⠗⠑⠺⠕⠗⠙</h2>
+<p>⠠⠞⠓⠊⠎ ⠃⠕⠕⠅ ⠊⠎ ⠁⠊⠍⠑⠙ ⠁⠞ ⠲⠲⠲</p>
+```
 
 ## Paragraphs
 
