@@ -113,9 +113,30 @@ to do
 
 ## Lists
 
+Tags used: `dd`, `dl`, `dt`, `li`, `ol`, `ul`
+
 See [issue 68](../../issues/68)
 
-to do
+Various document elements can be coded as lists. This includes numbered and bulleted lists, glossaries, tables of contents, indexes, footnote definitions and poetry.
+
+A lot of the precise formatting detail is left to CSS. This would include left/right margins, any need for blank lines above/below, any generated symbol (bullet, number etc) and so on.
+
+### Example: simple list
+
+In this list, all formatting detail is left to the CSS. Thus, this is a "default layout" unordered (bulleted) list:
+
+```
+<p>⠠⠎⠓⠕⠏⠏⠊⠝⠛ ⠇⠊⠎⠞⠒</p>
+<ul>
+  <li>⠠⠉⠁⠗⠗⠕⠞⠎</li>
+  <li>⠠⠉⠓⠑⠑⠎⠑</li>
+  ...
+  <li>⠠⠞⠕⠍⠁⠞⠕⠑⠎</li>
+</ul>
+```
+
+
+
 
 ## New Print Page Numbers
 
