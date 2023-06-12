@@ -35,16 +35,45 @@ A standard HTML file has a `head` and a `body` element, the same basic structure
 
 
 ## Boxed Material
+Tags used: `div` with CSS.
+
+**Note:** the CSS tags in these examples are for illustration only.
 
 See [issue 73](../../issues/73)
 
-to do
+To do
+
 
 ## Emphasized Text
 
+Tags used: `em`, `strong`
+
+Note: tags `b`, `i`, `mark`, `u`, are not recommended.
+
 See [issue 72](../../issues/72)
 
-to do
+Note: CSS classes in these examples are for illustration only.
+
+### Example: a word in bold
+
+```
+<p>⠠⠏⠗⠑⠎⠎ ⠞⠓⠑ <strong>⠘⠂⠎⠟⠥⠁⠗⠑</strong> ⠃⠥⠞⠞⠕⠝⠲</p>
+```
+
+### Example: Also mark the braille characters used for the bold
+
+```
+<p>⠠⠏⠗⠑⠎⠎ ⠞⠓⠑ <strong><span class="boldind">⠘⠂</span>⠎⠟⠥⠁⠗⠑</strong> ⠃⠥⠞⠞⠕⠝⠲</p>
+```
+
+### Example: a custom emphasis mark
+
+Assume the braille signs ⠸⠼⠶ ... ⠸⠼⠄ have been defined for three or more words in blue:
+
+```
+<p>⠲⠲⠲ ⠎⠁⠊⠙ ⠓⠑ <span class="colorblue"><span class="brlind">⠸⠼⠶</span>⠑⠝⠄⠞ ⠛⠕⠄ ⠝⠕ ⠍⠕⠗⠑ ⠙⠕⠥⠛⠓<span class="brlind">⠸⠼⠄</span></span>
+⠐⠣⠓⠁⠙⠝⠄⠞ ⠁⠝⠽ ⠍⠕⠗⠑ ⠍⠕⠝⠑⠽⠐⠜⠲</p>
+```
 
 ## Footnotes
 
@@ -103,9 +132,35 @@ Below are a few headings, one of which has special layout requirements.
 to do
 
 ## Line Numbered Text
+Tags used: `span` (with specific attributes)
+
+**Note:** A role of doc-linenumber is used in these examples, it is not listed as part of the DPUB-ARIA module.
 
 See [issue 71](../../issues/71)
-to do
+
+Line numbers are inserted into the text at the position they would occur. CSS is used to position the lines in the appropriate place when the braille is rendered. The whole of a line numbered section is enclosed in a div so that margins can be adjusted as needed.
+
+### Example: Isolated line number
+
+This example simply shows possible codeing for a line number:
+
+```
+<span id="line50" role="doc-linenum" aria-label="⠼⠑⠚">
+```
+
+### Example: Line numbers in prose
+
+Following is a paragraph of text with line numbers:
+
+```
+<div class="linenumbers">
+  ...
+  <p>⠲⠲⠲ ⠺⠁⠝⠙⠑⠗⠑⠙ ⠥⠏ ⠞⠓⠑ ⠎⠞⠕⠝⠽ ⠏⠁⠞⠓⠲ 
+<span id="line135" role="doc-linenum" aria-label="⠼⠁⠉⠑"</span>
+⠠⠞⠕ ⠞⠓⠑⠊⠗ ⠇⠑⠋⠞⠂ ⠁ ⠎⠍⠕⠅⠽ ⠓⠁⠵⠑ ⠋⠗⠕⠍ ⠞⠓⠑ ⠧⠁⠇⠇⠑⠽ ⠃⠑⠇⠕⠺⠂
+⠞⠕ ⠞⠓⠑⠊⠗ ⠗⠊⠛⠓⠞⠂ ⠁⠝ ⠁⠇⠍⠕⠎⠞ ⠧⠑⠗⠞⠊⠉⠁⠇ ⠉⠇⠊⠋⠋⠲ ⠲⠲⠲</p>
+</div>
+```
 
 ## Links
 
@@ -117,7 +172,7 @@ Tags used: `dd`, `dl`, `dt`, `li`, `ol`, `ul`
 
 See [issue 68](../../issues/68)
 
-Various document elements can be coded as lists. This includes numbered and bulleted lists, glossaries, tables of contents, indexes, footnote definitions and poetry.
+Various document features can be coded as lists. This includes numbered and bulleted lists, glossaries, tables of contents, indexes, footnote definitions and poetry.
 
 A lot of the precise formatting detail is left to CSS. This would include left/right margins, any need for blank lines above/below, any generated symbol (bullet, number etc) and so on.
 
@@ -135,8 +190,29 @@ In this list, all formatting detail is left to the CSS. Thus, this is a "default
 </ul>
 ```
 
+### Example: Multichoice exercise
 
+A multichoice exercise might be coded like this. Note the CSS classes are for illustration only:
 
+```
+<ol class="nonumber">
+  <li>⠼⠁⠲ ⠠⠺⠓⠊⠉⠓ ⠏⠇⠁⠝⠑⠞ ⠊⠎ ⠉⠇⠕⠑⠎⠞ ⠞⠕ ⠞⠓⠑ ⠎⠥⠝⠦</li>
+  <ol class="nonumber">
+    <li>⠁⠲ ⠠⠧⠑⠝⠥⠎</li>
+    <li>⠃⠲ ⠠⠍⠑⠗⠉⠥⠗⠽</li>
+    <li>⠉⠲ ⠠⠍⠁⠗⠎</li>
+  </ol>
+  <li>⠼⠃⠲ ⠠⠓⠕⠺ ⠍⠁⠝⠽ ⠍⠕⠕⠝⠎ ⠙⠕⠑⠎ ⠠⠍⠁⠗⠎ ⠓⠁⠧⠑⠦</li>
+  <ol class="nonumber">
+    <li>⠁⠲ ⠼⠚</li>
+    <li>⠃⠲ ⠼⠁</li>
+    <li>⠉⠲ ⠼⠃</li>
+  </ol>
+  ...
+</ol>
+```
+
+to do: example of table of contents and poetry.
 
 ## New Print Page Numbers
 
