@@ -36,9 +36,13 @@ A standard HTML file has a `head` and a `body` element, the same basic structure
 
 ## Boxed Material
 
+See [issue 73](../../issues/73)
+
 to do
 
 ## Emphasized Text
+
+See [issue 72](../../issues/72)
 
 to do
 
@@ -53,6 +57,8 @@ to do
 ## Headings
 
 Tags used: `h1`, `h2`, `h3`, `h4`, `h5`, `h6`
+
+See [issue 66](../../issues/66)
 
 The heading tags set the overall document heading structure.
 
@@ -98,6 +104,7 @@ to do
 
 ## Line Numbered Text
 
+See [issue 71](../../issues/71)
 to do
 
 ## Links
@@ -105,6 +112,8 @@ to do
 to do
 
 ## Lists
+
+See [issue 68](../../issues/68)
 
 to do
 
@@ -133,7 +142,7 @@ The text of the paragraph is interrupted by the new print page number:
 The new page coincides with a heading:
 
 ```
-<span id="pagexvii" role="doc-pagebreak" aria-label="⠠⠠⠭⠧⠊⠊">
+<span class="keepwithnext" id="pagexvii" role="doc-pagebreak" aria-label="⠠⠠⠭⠧⠊⠊">
 <h2>⠠⠋⠕⠗⠑⠺⠕⠗⠙</h2>
 <p>⠠⠞⠓⠊⠎ ⠃⠕⠕⠅ ⠊⠎ ⠁⠊⠍⠑⠙ ⠁⠞ ⠲⠲⠲</p>
 ```
@@ -141,6 +150,8 @@ The new page coincides with a heading:
 ## Paragraphs
 
 Tags used: `blockquote`, `code`, `p`, `pre`, `samp`
+
+See [issue 67](../../issues/67)
 
 Specific formatting requirements such as margins, blank lines, keep together and so on are controlled with CSS attributes.
 
@@ -179,10 +190,13 @@ The following example is a couple of bars of music in the bar-over-bar format. T
 ## Running Page Headers and Footers
 
 to do
+See [issue 66](../../issues/66)
 
 ## Tables
 
 Tags used: `table`, `tbody`, `td`, `tfoot`, `th`, `thead`, `tr`
+
+See [issue 69](../../issues/69)
 
 The semantic description of the table (that is, what each cell contains and any associated headings) is given with the standard tags for tables.
 
