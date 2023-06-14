@@ -41,8 +41,25 @@ Tags used: `div` with CSS.
 
 See [issue 73](../../issues/73)
 
-To do
+### Example of a box
 
+```
+<div class="boxsingle">
+  <p>⠠⠎⠑⠑ ⠁⠇⠎⠕ ⠠⠉⠓⠁⠏⠞⠑⠗ ⠼⠃⠑</p>
+</div>
+```
+
+### Example: A box with centred heading and a list
+
+```
+<div class="boxdouble">
+  <p class="center">,⠏⠕⠊⠝⠞⠎ ⠞⠕ ⠗⠑⠍⠑⠍⠃⠑⠗</p>
+  <ol>
+    <li>⠠⠍⠑⠁⠎⠥⠗⠑ ⠉⠁⠗⠑⠋⠥⠇⠇⠽</li>
+    <li>⠠⠁⠇⠺⠁⠽⠎ ⠺⠗⠊⠞⠑ ⠞⠓⠑ ⠥⠝⠊⠞⠎</li>
+  </ol>
+</div>
+```
 
 ## Emphasized Text
 
@@ -81,7 +98,19 @@ to do
 
 ## Graphics
 
-to do
+Tags used: `img`, `svg`
+
+Attributes to these tags give details of the graphic. Graphics may be in several formats and are separate resources.
+
+See [issue 75](../../issues/75)
+
+### Example: A simple graphic
+
+```
+<img width="54px" height="27px" src="..\graphics\diagram187.jpg"
+alt="⠠⠙⠊⠁⠛⠗⠁⠍ ⠕⠋ ⠞⠺⠕ ⠊⠝⠞⠑⠗⠎⠑⠉⠞⠊⠝⠛ ⠉⠊⠗⠉⠇⠑⠎"/>
+```
+
 
 ## Headings
 
