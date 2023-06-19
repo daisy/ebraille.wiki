@@ -247,11 +247,11 @@ to do: example of table of contents and poetry.
 
 Tags used: `span` (with specific attributes)
 
-Note: the DPUB-ARIA module role of doc-pagenumber is used.
+Note: the DPUB-ARIA module role of doc-pagebreak is used. An ARIA label may be used for the number.
 
 See [issue 70](../../issues/70)
 
-A new print page number may occur either within or between paragraphs. Information in the CSS determines how the new print page number is shown in the braille output. The aria-label gives the braille that represents the actual number part of the page number.
+A new print page number may occur either within or between paragraphs. Information in the CSS determines how the new print page number is shown in the braille output. An aria-label may be used for the braille that represents the actual number part of the page number.
 
 ### Example: Within a paragraph
 
@@ -259,17 +259,19 @@ The text of the paragraph is interrupted by the new print page number:
 
 ```
 <p>⠲⠲⠲ ⠁⠝⠙ ⠁⠇⠇ ⠞⠓⠑
-<span id="page23" role="doc-pagebreak" aria-label="⠼⠃⠉">
+<span id="page23" role="doc-pagebreak">⠼⠃⠉</span>
 ⠕⠞⠓⠑⠗⠎ ⠁⠛⠛⠗⠑⠑⠙⠲ ⠲⠲⠲</p>
 ```
 
 ### Example: outside a paragraph
 
-The new page coincides with a heading:
+The new page coincides with a heading and in this example, the new page number must be kept together with the heading:
 
 ```
-<span class="keepwithnext" id="pagexvii" role="doc-pagebreak" aria-label="⠠⠠⠭⠧⠊⠊">
+<div class="keeptgr">
+<span class="keepwithnext" id="pagexvii" role="doc-pagebreak" aria-label="⠠⠠⠭⠧⠊⠊"/>
 <h2>⠠⠋⠕⠗⠑⠺⠕⠗⠙</h2>
+</div>
 <p>⠠⠞⠓⠊⠎ ⠃⠕⠕⠅ ⠊⠎ ⠁⠊⠍⠑⠙ ⠁⠞ ⠲⠲⠲</p>
 ```
 
