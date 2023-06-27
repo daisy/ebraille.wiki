@@ -93,8 +93,30 @@ Assume the braille signs ⠸⠼⠶ ... ⠸⠼⠄ have been defined for three or 
 ```
 
 ## Footnotes
+Tags used: `a` for links.
+The DPUB-ARIA module role attributes of `doc-noteref`, `doc-footnote` and `doc-endnotes` are used for identify notes.
+The footnotes and endnotes are likely to be shown as a list.
 
-to do
+See [issue 85](../../issues/85)
+
+### Example: a footnote reference in running text
+
+```
+<p>⠲⠲⠲ ⠎⠞⠁⠞⠑⠎ ⠞⠓⠊⠎ ⠊⠝ ⠠⠞⠓⠕⠍⠏⠎⠕⠝⠲
+<a href="#footnote_28" role="doc-noteref">⠰⠔⠼⠃⠓</a></p>
+```
+
+### Example: the actual footnote text
+
+```
+<ol class="nonumber">
+...
+<li id="footnote_28" role="doc-footnote">⠰⠔⠼⠃⠓ ⠠⠞⠓⠕⠍⠏⠎⠕⠝⠂ ⠠⠞⠲⠒ ⠠⠏⠥⠃⠇⠊⠉ ⠠⠎⠏⠑⠁⠅⠊⠝⠛ ⠠⠙⠑⠍⠽⠎⠞⠊⠋⠊⠑⠙ ⠲⠲⠲</li>
+...
+</ol>
+```
+
+Note that endnotes are handled in a similar way, except the <ol> would be given the role  of "doc-endnotes" instead of the individual notes within the list.
 
 ## Graphics
 
@@ -110,7 +132,6 @@ See [issue 75](../../issues/75)
 <img width="54px" height="27px" src="..\graphics\diagram187.jpg"
 alt="⠠⠙⠊⠁⠛⠗⠁⠍ ⠕⠋ ⠞⠺⠕ ⠊⠝⠞⠑⠗⠎⠑⠉⠞⠊⠝⠛ ⠉⠊⠗⠉⠇⠑⠎"/>
 ```
-
 
 ## Headings
 
@@ -156,6 +177,14 @@ Below are a few headings, one of which has special layout requirements.
 <p>444</p>
 ```
 
+### Example: Heading marked as the destination for a link
+
+The below heading is given an id, so a link somewhere else in the document can gopoint here:
+
+```
+<h1 id="chapt_04">⠠⠉⠓⠁⠏⠞⠑⠗ ⠠⠠⠊⠧</h1>
+```
+
 ## Interactive Form Fields
 
 to do
@@ -192,8 +221,40 @@ Following is a paragraph of text with line numbers:
 ```
 
 ## Links
+Tags used: `a`
+Attribute `href` detail where a link points.
 
-to do
+Note that an eBraille package may consist of multiple files and also point to resources outside the bundle.
+
+See [issue 74](../../issues/74)
+
+See also Footnotes.
+
+### Example: link within the same file
+
+```
+<p>⠠⠎⠑⠑
+<a href="#sect_24">⠠⠎⠑⠉⠞⠊⠕⠝ ⠼⠃⠙</a> ⠋⠕⠗ ⠋⠥⠗⠞⠓⠑⠗ ⠊⠝⠋⠕⠗⠍⠁⠞i⠕⠝⠲</p>
+```
+
+### Example: a link to a chapter in a different file in the package
+
+Note that this link gives a file and the name of an id within the file. It is vital that the reading system jumps directly to the correct place within the file, not just displaying the first part of the new file.
+
+```
+<p>⠠⠎⠑⠑
+<a href="appendices.htm#app_b">⠠⠁⠏⠏⠑⠝⠙⠊⠭ ⠠⠃</a>
+⠋⠕⠗ ⠋⠥⠗⠞⠓⠑⠗ ⠊⠝f⠕⠗⠍⠁⠞⠊⠕⠝⠲</p>
+```
+
+### Example: an online resource
+The below link would open a file on a (fictitious) internet site:
+
+```
+<p>⠠⠍⠕⠗⠑ ⠙⠑⠞⠁⠊⠇⠎ ⠁⠗⠑ ⠁⠧⠁⠊⠇⠁⠃⠇⠑ ⠁⠞
+<a href="https://somesite.com/pages/.../details.aspx?sl=1&ui=37">
+⠠⠉⠇⠑⠁⠝ ⠠⠺⠁⠞⠑⠗ ⠠⠏⠗⠕⠚⠑⠉⠞</a> ⠺⠑⠃⠎⠊⠞⠑⠲</p>
+```
 
 ## Lists
 
@@ -316,9 +377,26 @@ The following example is a couple of bars of music in the bar-over-bar format. T
 ```
 
 ## Running Page Headers and Footers
+Tags used `footer`, `header`.
 
-to do
+Running headers and/or footers generally appear at the top and/or bottom of physical pages of hardcopy braille. They may be completely ignored when reading on a refreshable braille display.
+
+Different running header lines may be needed to cater for different lengths of reading line, particularly as shorter line lengths may require the header to be summarised.
+
+Typically, a running header would be specified just after the heading to which it applies.
+
+Details of how the running header appear, along with placement of running print and/or braille pag numbers, is left to CSS.
+
 See [issue 66](../../issues/66)
+
+### Example: a running header
+
+The following running header is for chapter 17 of a book. The chapter heading is also given:
+
+```
+<h1 id="ch-17">⠠⠉⠓⠁⠏⠞⠑⠗ ⠼⠁⠛</h1>
+<header>⠠⠙⠗⠲ ⠠⠞⠓⠕⠗⠝⠑⠲ ⠼⠁⠛</header>
+```
 
 ## Tables
 
