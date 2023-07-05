@@ -385,7 +385,7 @@ Different running header lines may be needed to cater for different lengths of r
 
 Typically, a running header would be specified just after the heading to which it applies.
 
-Details of how the running header appear, along with placement of running print and/or braille pag numbers, is left to CSS.
+Details of how the running header appear, along with placement of running print and/or braille page numbers, is left to CSS.
 
 See [issue 66](../../issues/66)
 
