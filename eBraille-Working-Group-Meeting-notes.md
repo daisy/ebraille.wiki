@@ -1,5 +1,105 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# June 13, 2023
+
+## Attendance:
+
+George Kerscher, Sarah Welch, Richard Orme, James Bowden, Caryn Navy, William Freeman, Christian Egli, Peter Brass, FMC, Svetlana Vasilyeva, Bert, Reiner Delgado, Matthew Horspool, Anja Lehmann, David Holladay, Avneesh Singh, Dan Gardner, Jen Goulden, Jennifer Dunnam, Jennifer Sutton, Jmeddinson, John Ylioja, Matt Garrish, Matthew Horspool, Robert S. Jaquiss, Susan Osterhaus
+ 
+## Notes:
+
+### The Tactile Graphics Task Force would like to recommend the following: 
+Use IMG tag for SVG, PNG, and JPG. Also support embedding SVG directly into html using the SVG tag. Required attributes: width, height, alt text, and src. Optional: Would like to include extended description, potentially include media, and an audio recording tour of the graphic. For extended descriptions, we recommend that they be used with complex tactile graphics. 
+
+Recommend using aria-details and the details element for extended descriptions. Could also potentially include an audio file that covers the "tour" aspect using the details element. 
+
+For media, we recommend specifying the preferred output type of the graphic (multi-height, paper, dynamic, etc.) when relevant. Not sure if media will work the way we want it to here since media seems to be deprecated in CSS. 
+
+### Anchor tag
+
+Use "a" tag with download attribute for PDF. 
+
+Would like to include as much of the same information here as is possible but may be limited by the anchor tag itself. 
+
+The implementation detail here is that the user will be reading the main file and then come to the download link for the PDF, they will activate that link and then the PDF will be opened. Once the PDF is opened the user will review it and potentially want to navigate back and forth between the PDF and the text. Importantly, when the user closes the PDF, they will want to remain at the same location in the text they were at before closing the PDF.
+ 
+James - What happens if the system cannot handle it?
+  
+William - Up to the reading system 
+ 
+James - What about a very simple system, such as BRG. BGR equivalent to BRF but for graphics, very simple.  What about labels for diagrams? How will that be handled?  
+
+William - SVG it is easier, there are built in ways, to assign where it goes. As well as PDF, you can have text as an image and text as a graphic, which might cause issues. We can make recommendations. 
+ 
+James - Did it make it in a ticket? 
+ 
+William - Will add 
+
+Avneesh - It should have its own ticket  
+
+Robert - I would think you could label in a PNG file drawn in 
+ 
+William - We can make recommendations  
+
+Richard - BRG or braille graphic files, are full page graphics. 
+ 
+James - Not correct, can be any size you like.  
+
+Caryn - Does not have to be full page (from Duxbury) 
+ 
+William - We can go back and address after we investigate more. 
+ 
+Christian - To me BRG seems more like a faster format as opposed to a more flexible vector format like SVG 
+
+William will put in a ticket regarding graphic labels 
+
+James - Issue if the labels are a part of the graphic, it will get lost or distorted during zoom in/out 
+James - Alt text mandatory?  
+
+William - Mandatory and description are also recommended.  
+
+Richard - What are the units of height and width?  
+
+William - Characters are not defined. Braille cells or pixels?  Could be its own ticket. Unit formatting requirements are its own ticket. Open question in a different ticket.  
+
+James – Is it possible to have graphics besides for pdf to be a link – user presses a button to open the file?
+
+William – That would be on the reading system. Concern anchor tag could not contain as much info as an image tag. What would be the benefit of anchor tag?
+
+George – Problem with PDF – completely different parser. Outside of the XML processing tools. Outside the normal flow of content. 
+
+William – Cannot use image tags with PDF – technically can use the anchor tag with other file types – do we allow?
+
+James – Have an anchor to another page in your file – has SVG as an IMG. The advantage is that it is more interactive.
+
+Avneesh – Specifications say this is the way to do it. Do not specify to not do something. User can go outside use case if they need. 
+
+Richard – Recommendation from the working group looks good
+
+George – Think we need to flag this behavior of the pdf in some way. Downloading versus opening
+
+John – Authoring tool? Leave up to the author? 
+
+William – Will need to define what information can be included with the anchor tag. Might be best as a discussion via the ticket
+
+George – No problem adding a details element following the anchor. Can write a rule in the validator that analyzes if anchor goes to a PDF then detail element is needed. 
+
+### Boxed material
+
+William – Boxed material is the next topic. Boxes are handles in different ways. Suggestion is to use a div. it is a element that takes up the entire line. Does lose some functionality. Using CSS to populate the number of braille characters necessary
+
+Robert – One div, more div would add complexity. 
+
+James – In favor of a single div
+
+George – How do we know that this is a special div that has meaning?
+
+William – Class to specify – like box
+
+George – Not really reserved words, but a convention that is used. Attribute could be added with specific words that can be validated. An approach to adding semantics to this. 
+
+William – Separate discussing with the use of classes versus attributes. 
+
 # May 23, 2023
 
 ## Attendance: 
