@@ -1,3 +1,112 @@
+# 23-7-11
+
+## Attendance:
+
+Nicole Gaines, Avneesh Singh, Sarah Welch, George Kerscher, William Freeman, Susan Osterhaus, Doug Schepers, Ashley Nashleanas, Sarah Bradley, Svetlana Vasilyeva, Ka Li, Dan Gardner
+
+## Notes:
+
+### Recommendations to main group
+
+We sent in recommendation to the main group. The main group had questions and comments
+
+* Using BRG file type.
+* Use case for labeling diagram.
+* Width and height and minimum size of graphics 
+* If you use the anchor tag, then it temporarily hides the image file instead of appearing directly in the text.
+* Do we want to recommend the anchor tag for all graphics?
+
+Nicole- Implications of using anchor versus image tag?
+
+William – The main issue is more options and built-in support with image tag.
+
+George – The anchors are links to something on same page or another page. Issue is that you are leaving your publication with an image tag
+
+Nicole – Implications for embossing?
+
+William – We are only including anchor tag because we have to for pdf. Only including pdf because it is it is currently so common for tactile graphics
+
+Doug – If you want to treat the image and emboss that you may want to isolate the image from the text. A mixed medium with a style sheet. An argument for both the image tag and the anchor for people to access the image. Supplementing the image tag.
+
+William – Good point about combining image and anchor tag. What is the best way to get the additional information with the anchor tag?
+
+Doug – No standard but could use CSS. It is a matter of in line versus replacement
+
+William – Any way to get the information we want with a pdf?
+ 
+Doug – It can be done, but it is unorthodox. 
+
+George – Some applications taking the pdf and converting on the fly. If we could figure out a way to transform or done on the fly for a reading system to put into a SVG
+
+Doug – Could transform into SVG. No native way for SVG to render a pdf. Can end up with a lot of gibberish with preprocessing.
+
+George – Explain why they cannot require the pdfs be converted for use in these publications to convert ahead of time? The rendering time will be faster. 
+
+Doug – Not sure if true. Converting a pdf into a different format that can be rendered will be very inefficient. It becomes very large.
+ 
+George – The pdfs we are talking about are just tactile graphics and shorter in length.
+
+Doug – Does the spec talk about this being the use case?
+
+William – This is the use case. It is a fear that people will just put into pdf and say they created an ebraille file.
+ 
+George – You convert it. You know height and width, then use the image element with it. 
+
+Doug – PDF has drivers to print or emboss. Using other file types might introduce errors
+
+George – We do want it in line. Want to treat it as image. 
+
+Avneesh – This is mainly for the legacy content of the pdf. May be deprecated in the future. Then can handle both cases. 
+
+William – We are stuck with pdf for the near future. Could the answer be embedding the alt text into the pdf itself?
+
+Avneesh – In the text inside the anchor that can be going to the alt text.
+
+William – Trying to think of how the reading system will handle it. Could mistakenly end up changing the original document.
+ 
+Avneesh – Width and height is carried inside the pdf format. 
+
+Dan – Alt text in pdf is built in.
+
+Avneesh – If it is exposed in the text then that is sufficient.
+
+Doug – You can add the alt text in the anchor text as well.
+
+William – Main thing was the alt text. Improving tactile graphics generally by making alt text standard. Back to where we were with better justification for how the anchor tag can be used. 
+
+### Ticket 81
+
+William – The relevant ones can be a benefit. Can be measured in braille cells. Can also be pixels, cm, mm, and inches. For a lot of measurements in ebraille the braille cell could make sense. With tactile graphics you are not dealing with braille characters anymore. Best measurements are cm, mm, and pixels.
+
+Dan – Rather use actual measurements like inches, mm, pixels, and cm.
+
+William - That makes a lot of sense.
+
+Doug – Document that is both digital and printed? 
+
+William – Yes.
+
+Doug – Encourage people to use physical dimensions. You are talking about a relative unit in your display space. Agree with Dan that physical units are useful in a printed medium. Many content creators do not know how to do that.
+
+Dan - You want enough resolution. Relative units are fine. Use the abstract user units of SVG and define on the root. 
+SVG has a lot of work to be done to know what size things will be printed at. Might be out of purview of this group, but something that the community at large needs.
+
+Doug – Want the text to remain the same size no matter the magnification of the image. Special considerations with SVG. Think it is good to raise the issue of SVG text sizing. Separate issue to be discussed later. 
+
+William – Standard measurement for print and relative measuring for dynamic medium.
+
+Doug – Want to do certain things for print versus dynamic medium. CSS would override the dimensions in the image tag.
+
+Avneesh – Width and height are not needed. CSS can handle it. 
+
+Doug – The width and height of the anchor tag is meaningless. 
+
+George – Does this mean that we will have unique CSS for each image? 
+
+Doug – If the image has an implicit size, and you specify you want the image to be a specific width. The height would be determined by the width. 
+
+Discussion will be continued on the mailing list. 
+
 # 23-6-6
 
 ## Attendance: 
