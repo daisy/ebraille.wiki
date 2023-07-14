@@ -1,3 +1,55 @@
+# 23-6-6
+
+## Attendance: 
+
+Sarah Welch, George Kerscher, William Freeman, Ashley Nashleanas, Avneesh Singh, Danielle Montour, Ka, Sarah Bradley, Susan Osterhaus, Svetlana Vasilyeva, Nicole, 
+
+## Notes:
+
+### Issue 75
+
+William - Main agenda item – tags for graphic tickets - issue 75
+
+Image tag is a standard html tag. Example: img src="img_girl.jpg" alt="Girl in a jacket" width="500" height="600"
+
+Width and height is important – when not included it can cause issues with the page loading or a document loading,  so they should be included where possible.
+
+PDF would need to treat as download link. Example: a href="/images/myw3schoolsimage.jpg" download   img src="/images/myw3schoolsimage.jpg" alt="W3Schools" /a
+
+We will be limited by the anchor tag. 
+
+SVG will use image tag. Could also do a link to a long description. 
+
+What else do we need to include? 
+
+George - Info to tour a graphic – is that in extended description? audio recording tour to explore image / tactile. 
+
+Willaim – Feels like this is needed in audio and text.
+ 
+Avneesh – The minimum required is alt text with width and height. Once minimum is established then we can determine farther.
+
+ George – It is possible to wrap one or more images in a figure element. 
+
+William – Image tag for SVG, JPEG.  Use the anchor tag with the download attribute for PDF – include width, height and alt text. This is all expanded upon in the ticket. 
+
+Ka – would caution with saying extended is optional - a complex diagram would need this.
+
+William – With media specify the preferred output medium of the graphic when relevant. 
+
+Demonstration from George – Extended description using HTML details and summary
+
+The details element is located within the file. Has expand and collapse capabilities. 
+
+Recommended to put html and aria details right below the element.
+ 
+Ka – Would it be also possible to also support link method?
+
+Avneesh – That is already supported with hyperlinks. 
+
+George – We see this fail sometimes that the reading system when you link back will put you back at the start of the page instead of where you were. When the audio is being played – need to make sure the display still shows the tactile.
+ 
+William – The recommendation is added to the ticket as a comment.
+
 # 2023-5-2
 
 Attendance:
