@@ -1,5 +1,96 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# May 9, 2023
+
+## Attendance:
+
+Jennifer Sutton, Sarah Welch, Michael Hunsaker, David Holladay, William Freeman, Ka Li, Bert, James Bowden, Sarah Bradley, Svetlana Vasilyeva, Caryn Navy, Sara Larkin, Steve Noble (Pearson), Susan Osterhaus, John Ylioja, Matt Garrish, Anja Lehmann, Charles LaPierre (Benetech), Doug Schepers, Matthew Horspool, Beth Pieters 
+
+## Notes:
+
+Goals for the meeting are to discuss tags for tables, tags for page numbers, and tags for number lines.
+
+William – With the tags for tables the html already has table tags built in. For instance, tr – rod, td – cell, th – designates cell to be a heading. Html also allows additional formatting such as emphasis. Does anyone think that the html handles tables is not sufficient?
+
+James – Looking at ticket number 8, need to direct reading systems to read tables. This needs to be tag or attribute to tell the reading system the default way to read the table in braille. 
+
+William – Might look into classes and attributes., after agreeing on basic tags.
+
+James – The way to specify how a table is laid out in html: column is 50%width … – things add up to 100%. 
+
+Bert – Do we have enough in html to represent tables – yes.
+
+Charles – Agrees that we have enough. We should also use t head and t body so that we can designate column headers initially. Row headers in body. 
+Charles – Not sure if t foot exists. Screen readers are doing well now in reading tables – only complex tables can be unclear – like with subheadings. 
+
+James – Good thing about t head, it can get repeated on each page when embossed. 
+
+David – For tables where you combine cells or spans columns – html seems overly complex for these types of tables to make sure processing goes smoothly. Example – one row where for a column you need to break it up into 5 cells in what would normally be a space of 1 cell. Example – what language is spoken frequently here? 
+
+David is going to send an example to William
+
+Bert – Even with complex tables – html should be able to handle it. Screen reader should know to which cells which header applies and should even be able to infer reading order. The coding might look nasty, not sure if we can come up with a different syntax that would be better. One thing in the past came across – sometimes when laying out a table with a list with multiple levels, and you repeat a header at some point with a shorter header for repeats. Might want to abbreviate stuff. Doesn’t believe way to currently do this is in html. 
+
+James – How to abbreviate table headings. Looking at tickets 8 and 23. 
+
+Doug – Has experience in w3c. He personally dislikes table syntax and would hesitate to lack parity with html. Value exists in modeling everything in html.
+
+William – Use what exists if you can.
+
+Doug – For abbreviated table headers in CSS the best way is to have a sticky header on t head. If repeating headers are needed, then have something that refers header back up to the original. 
+
+Greg agrees with keeping in harmony with html. May want to add a different braille label then the traditional heading. Aria’s new version adds an Aria braille label. This was introduced for types of math labeling such as UEB versus Nemeth. 
+
+John – for the table headers is an abbreviated attribute that is meant for screen readers for abbreviated headers. This is in specifications.
+  
+William – Thinks we will need a ticket on how to abbreviate headings.
+
+No objections were noted from the group on using html tags for tables. 
+
+ William – Html does not have a way to handle page numbers. In the USA and Canada, when the print page number first appears in the middle of a braille page it takes up the entire line. Will need clarification on other countries.  When the print number appears in the top corner it has to share space and be accommodated by the text. The proposal in the ticket is to handle page numbers in div tags. Div tags are a block element and does not have to share space with text when the numbers appear in the middle of the page. Span tags are midline elements and can share space with other elements. Ways do exist to make a div behave like a span and to have a span behave like a div. 
+
+James – Thinks the discussion should be split into three parts: new print page indicator line, running print page number, and braille page number.
+
+William – The braille page numbers will vary by reading system based on number of available cells. Print page numbers may be more useful if you want to know when you encounter a new print page. 
+
+Bert – The reading system only needs to know style sheet and original print page locations.  
+
+Jennifer – The print page number seems to be the most important. Different requirements may be needed based on embossing or reading on an electronic braille display.
+
+William – The preference will vary based on user.
+
+Jennifer – Daisy has spent a lot of time on this. Can we take anything from what they have learned?
+
+Charles – Works in the publishing space. Example for how this is currently done:
+<span id="page23" role="doc-pagebreak" aria-label=" Page 23. ">
+
+James – The new print page number is the most important thing. Prefers using span over div.
+
+William – Likes how this will address common problems and encompasses different numbering systems used for print page numbers. 
+
+James – Where would braille be put in that?
+
+Charles – put the braille in the Aria label.
+ 
+William – Knows we have a lot of work to do on the CSS side. The exact braille you need to display would go in the Aria label.
+
+David – Wouldn’t the exact braille needed vary between locations and languages?
+
+William – This would put the onus on the reading system to figure it out. This is going to be true in other locations too. The issue with exact braille is that you end up encoding hard braille.  Number lines are also going to be complicated. Could not find a standard way to do line numbers in html. Proposes to use span tags and then could apply attribute or class. Then this could be placed inside other tags as needed. 
+
+Jennifer – Thinks that numbers lines have been discussed with epub and Daisy. What are the use cases for line numbers?
+
+William – The use cases with braille are textbook texts, novels, and poetry.
+ 
+Charles – Authors frequently hardcode the numbers.
+
+James - Line numbers can be like page numbers in how we handle it. In a line numbered passage of text you probably need to mark the beginning and end of it since margins might change.
+
+William – Great point.
+
+Charles – Thinks group into a section or other encapsulating framework in html.
+
+
 # April 25, 2023
 
 Agenda: Tagging
