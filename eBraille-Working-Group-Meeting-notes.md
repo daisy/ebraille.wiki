@@ -1,5 +1,120 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# May 23, 2023
+
+## Attendance: 
+FMC, Sarah Welch, Avneesh Singh, Jennifer Sutton, William Freeman, Robert S. Jaquiss, George Kerscher, Tkáčik Michal, Svetlana Vasilyeva, Richard Orme, Susan Osterhaus, John Ylioja, Anja Lehmann, jmegginson, Sarah Bradley, James Bowden, Charles LaPierre, Paul, Steve Noble, Danielle Montour, bert, Dan Gardner, Reiner Delgado, David Holladay 
+
+## Notes:
+
+### Line numbers in text.
+
+Jennifer – Need beginning and ending notations to tell system to leave it alone. 
+
+James – The reading system knows that when it ends it can use the whole line length again. 
+
+Jennifer – Poems for instance need their lines to not reflow. Same with legal documentation. 
+
+James – Think that is a slightly different issue. Line number in UK appears on the line in braille on the line where that line occurs in print. Whether as ordinary paragraph or all lines starting at the left are a decision you have to make.
+
+William – Thinking of prose. Transcriber would put the line number where it begins. Reading system would know how to interpret it to displace the number where needed. 
+
+Jennifer – Reading system can know about reflowing and wrapping around
+
+James – Markup can also include where you want a new line whether it is numbered or not
+
+Robert – Will the number of the line be included in the code, or will it be system generated.
+
+James – It will be written in. Page numbers also must be specified. 
+
+James – Remember that the separate issue whether the number refers to placement in braille or print. That decision is down to the author. 
+Robert – Thinks the number will often refer to printed text.
+
+James – Frequently it is this way, but not always.
+
+William – Using role can identify if print or braille line number. Any objections to resolving this with the plan to format with id, role, and aria label? Use CSS for reading system to know where to place it. All line numbered text can be contained in a div identified with a class or attribute that denotes that it deals with line numbers. 
+
+No objections noted. 
+
+William – Goal by next month to have basic document showing how ebraille can work based on what has already been decided. 
+
+James – Willing to help if shown how to make a wiki. 
+
+William will reach out and help James get started
+
+### Issue 72 
+
+William - Different ways to do emphasis. Thinks better to be specific. Span can be over relied on. Em for italics, u for underline
+
+Jennifer – Screen readers are late to the table in supporting mark. Something to be aware of,
+
+William – Mark up is not being used to create braille characters. 
+
+James – Wondering how we might cope with issue of braille characters already included but hiding them retroactively. Could use span around those indicators. 
+
+William – Seems like it will bloat the size of the flies considerably. 
+
+James – Need to discuss how important it is to hide / show indication of bold.
+
+Richard – What’s the role of bold in braille? Is it more typographical?
+
+Charles – A lot of controversy over bold vs strong. Do screen readers change behavior based on this? Publishers are doing this incorrectly. Trying to educate publishers to use emphasis, bold, and italic correctly.
+
+William – Use em or strong when emphasis is needed, and bold when something is just typographical.
+
+James – Practical use – all tags are the same, makes no difference in set up. 
+
+John – Still have issue when more information than necessary is presented and braille has to choose to hide some of that.
+
+Jennifer – Separating specific attribute in braille – think we should stay away from that. Bold be bold. Italics be italics. 
+
+William – Agreed bold with bold. User with dynamic display can pick and choose which emphasis to view. Do not know how to enforce in creation of the files.
+
+Robert – What happens in a print book?
+ 
+Richard – Where there might be something typographical done that is not really emphasis. Allows for future use cases. 
+
+Avneesh - This is version 1.0 – lets keep things simple.
+ 
+William – Are we fine with making this option available for em for strong, b for typographical, underline u. Mark up with clasp, to cover things not covered by standard html. 
+
+James – A lot of this will be dependent on transcriber. Bana folks – what do you have?
+ 
+William – Nicole could not make it. William will review and up update on ticket.
+
+Bert – Do not quite get why tags like b and I and u exist. If something is bold but not for emphasis, then why would you mark it up. Would rather use a span and add a class so you can style it how you want. 
+
+George – Many elements like a reference to a glossary term in print would be shown as bold.
+ 
+John – Glossary item comes down to a semantic question. Why does it have the visual formatting that it has?
+ 
+William – Span with class for all other types of emphasis.
+ 
+Avneesh – Thinks that is a good direction.
+
+William – Any tags represented and does not have ticket – feel free to make ticket. Seeing links and boxed material as remaining tickets. Graphics will be handled by tactile graphics task force meetings. 
+
+### Ticket 73
+
+William – Box in print around material, box is replicated in braille. How is this handled outside Bana regions? Suggestion in ticket is to handle as div. Handle entire box as div? Or do you treat the bottom and top line as separate div? Something better to use?
+George – Think having as a container for box material. Boxes are normally one type of emphasis. Should fit into the flow of the text. One div for the whole thing
+
+James  - Is CSS capable of one line at the top and on at the bottom?
+
+William – Boxes allows for braille formatting rules
+
+William – An issue is that you do not know length of line. 
+
+James – CSS can do that part.
+
+George – Does not consider the lines being part of the content. Finding a semantic way of expressing the content that is boxes. Sometimes it is a block quote. 
+
+James – Emphasis is text decoration. 
+
+William – You can have multiple things in a box. Many different types of boxes in Bana. A div with a class could handle that. Could even have an aria label if it has text in print. 
+
+James – Is it possible to identify something in CSS to draw the lines of the box? 
+
 # May 9, 2023
 
 ## Attendance:
