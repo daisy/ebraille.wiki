@@ -1,5 +1,123 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# June 27, 2023 
+
+## Attendance:  
+
+Sarah Bradley, Caryn Navy, Robert S. Jaquiss, William Freeman, George Kerscher, James Bowden, Nicole Gaines, Avneesh Singh, Christian Egli (SBS), Jen Goulden, Bert, Doug Schepers, Ka Li, David Holloway, Michael Cantino, Sara Larkin, John Ylioja, Matt Garrish, Sventlana Vasilyeva, Jennifer Dunnam, Jennifer Sutton, J Megginson, Susan Osterhaus, Matt Garrish, Anja Lehmann, Basile Mignonneau  
+
+## Notes:  
+
+Meeting once a month in July and August – go back to two times a week in September. Next meeting July 18th. Then August 22nd. This is to accommodate summer travel schedules. 
+
+### Ticket #74 Tags for Links 
+
+William – In links you have anchor tags in html. href attribute tells it where to go.  
+
+Example: a href="url" link text /a  
+
+Example: a href="https://www.w3schools.com/" Visit W3Schools.com! /a 
+
+Anything we need to do that is not standard?  
+
+James – these specifications need to be addressed: Same page links, different file in the same package, jumping to another ebrf, Another ebrf outside the bundle, Another resource not an ebrf (website) 
+
+William – In the eBraille bundle – have files within zipped folders. Combined files become very large and hard to open. Have separate volumes as separate files within the bundle. Link can also point to an external resource.  
+
+James – Links to files within the package have to be relevant links. 
+
+William – Lets think about it. 
+
+Doug – Links are often used for footnotes. Special footnote property in epub? The navigation back to the original place also need to be considered. Target attribute – the target is intended to change the context. Might open in a new tab for example. Can see links open model dialogues. Need to think about target attribute and whether it needs a special value 
+
+James – Backlinks is covered by ticket 16.  
+
+William – The reading system would have to handle backlinks. Will need to talk about target attribute.  
+
+Matt – Linking between publications can be very problematic. Epub still has many issues with this. 
+
+Robert – Think we would have to make sure that a reading system must have a way to back up to the previous page.  
+
+George – We want to be able to select between grade 1 and grade 2 braille. Links to other locations withing the publication would be to other files with the same grade of braille. Another reason linking between publications can be problematic.  
+
+Avneesh – Focus on main points of links first. 
+
+David – Use of anchor is very problematic. Think about the implecation. Are we making something that only works in non-paper environments?   
+
+William – Links are a thing that are only going to benefit dynamic braille. The main purpose is for navigation. The inclusion of links is a benefit of the new file types. Paper braille will still be able to emboss the text.  
+
+James – You have a file, or a hash sign, or a file a hash and an id.  
+
+Doug – For print braille – do we want to have an attribute that offers a print attribute to the link. Kinda like alt text? Would that enhance a static braille experience? We might provide a way for author to provide explanatory text about the link.  
+
+William – Good point Doug. Make a ticket about it to go over after the mvp. 
+
+Jennifer – Thinks it is an interesting idea. Feels a bit out of scope for the first version. Thinks that this deals with links where you create a paper version and a navigatable version. Hunch is this is something that an authoring tool would do 
+
+Doug – Good point. Will raise an issue. 
+
+George – Think that for internal links we want to make sure that not full file name is used - just the id. A convention that we would adopt in coding. Reading system must take you directly to the id. Many times, we see that the reading system just takes you to the file currently in epub and not the exact spot. 
+
+William – Use the anchor tags, use the id for internal, href for external website.  
+
+James – The id is the destination? Then we would use href. 
+
+William – Going to close this. Wiki will have examples. Thanks James for working on that. Link: https://github.com/daisy/ebraille/wiki/eBraille-Examples  
+
+### Tags for footnotes and endnotes  
+
+James – The semantic information needed. No standard html tag for a footnote. A footnote is not the same as an ordinary link.  
+
+Avneesh – Part of the aria specification.  
+
+Matt – Essentially it is a set of common publishing semantics. These came out the epub conventions.  
+
+George – Specification 1.1 in epub aria. https://www.w3.org/TR/dpub-aria-1.1/  
+
+James – Note ref is the footnote reference and dot footnote is the correct placement. 
+
+George – This gets applied to the anchor tag.  
+
+William – So this is standard and accepted. Any reason we should not use it? 
+
+Robert – We ought to use the current standard.  
+
+John – In notes specifically where end notes specify a container of notes. Each one would have an identifier for individual 
+
+Matt – One of the changes required of us by aria group in 1.1 versus 1.0. It basically breaks the list model that they have. We should be following the 1.1. 
+
+Avneesh - The main purpose is to provide nesting.  
+
+William – Added notes to ticket.  
+
+James – In a print book, footnotes appear at the bottom of each page. Not always true of a braille book. Any real bearing on eBraille?  
+
+William – Good question. 
+
+Doug – That is a styling issue in my opinion. The important thing is the relationship between the link and the content.  
+
+James – Less relevant to dynamic braille. More relevant to hard copy. 
+
+Doug – The semantic structure of the markup does not take it into account. The renderer will have its own rules for how it prefers to do those things. 
+
+James – Believe that it is a transcriber decision normally 
+
+Jen – It can be. The transcriber can make the decision to move them.  
+
+William – Think we are getting into how the writing system will work. The link and the role will only be used in a dynamic way. On the reading system to render that. 
+
+George – Footnotes are part of the content. They are not hidden somewhere. Readers will encounter even if they do not engage the link 
+
+William – Made a note of this to review after mvp. Will look at the graphics in July.  
+
+Robert – I think we can close it. 
+
+William – Closed, but people can still comment on closed tickets. Tags for graphics will be the next thing looked at in tactile graphics task force meeting. Then our next meeting will be over tags for graphics.  
+
+James – Not sure how to do page numbers in running headers and footers for braille versus print page numbers. 
+
+William – Will need to address metadata next. CSS task force has been established and is getting started.  
+
 # June 13, 2023
 
 ## Attendance:
