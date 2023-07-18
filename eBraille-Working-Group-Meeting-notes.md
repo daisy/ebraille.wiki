@@ -1,5 +1,67 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# July 18, 2023
+
+## Attendance:
+
+Anja Lehmann, Avneesh Singh, Bert, Charles LaPierre, David Holladay, Doug Schepers, George Kerscher, James Bowden, Jen Goulden, Jennifer Dunnam, Jennifer Sutton, jmeggingson, John Ylioja, Ka Yat, Matt Garrish, Nicole Gaines, Richard Orme, Robert S. Jaquiss, Sara Larkin, Sarah Bradley, Sarah Welch, Steve Noble, Susan Osterhaus, Svetlana Vasilyeva, William Freeman 
+
+## Notes:
+
+### Class Names
+
+William F – Complicated because we can almost do whatever we want. Can use class names to differentiate between different types of paragraphs. 
+
+James B. – Do we need to define the class names? The class names can he whatever they like, and if the html matches the CSS it works. 
+
+William F – If we can agree on a set of class names, then not overwhelming amount of CSS files. Good to work with a common set of information. 
+
+James B – The CSS will be packaged with the eBraille. The other advantage he sees is navigation and what we want to navigate to. We still must define what kind of items we want to jump to. A particular class name could mean that we jump to a particular type of thing. For instance, transcriber notes. Another reason is reapplying formatting rules. 
+
+Jennifer S – Book sharing through library sharing book – standardization could really help. Thinking about existing authoring tools – do they already implement something like class names that we should build upon? 
+
+William F – As far as he knows – no. 
+
+Matt G – Having these standardized class names potentially allows user agent to define style sheet. Help to not repeating CSS over and over again for every book. 
+
+Avneesh S – Can work in some situations. In regions like North American can have a BANA style sheet. So, the BANA CSS will override the CSS of other regions. 
+
+Doug S – Likes the idea of customizing style sheet for particular environments.  We need to think about localization and context. 
+
+William F – For the most part people are not doing to hand code an eBraille file. They will usually work inside a software such as software. When they go to save as an eBraille file – the system will automatically apply the class names. 
+
+James B – About not including a CSS file – sees as extremely bad form. Left as the mercy to whatever the reading system will do. Bad form generally to not include CSS file with HTML. The BANA template has 159 styles. The UK has 84 styles. 
+
+Matt G – Microformats – where tagging classes have been done before. 
+
+George K – In Scandinavia – they have standardized class names they use with their contracts in India. They have written a script to validate the classes used in these converted documents. Generally hard to do – you can put any string in a class. Not a reserved word list. One of the problems we must address – the class names and how we deal with misspellings and different languages. The default style sheet is going to be important. You have a heading and each one has default presentation, and the paragraph has the default. If we use the default most of the time, then we do not have to make a cascading style sheet. When we are doing conversions from EPUB to EBRF – unless a human being can look at the appearance then we will have to use the default style sheet. Anything from automatic conversions are going to be using the default style sheet for everything. 
+
+Charles L – The default style sheets will not have a class – it will be built in. You will not have to add in something unless you want to deviate. We need to add way it is presented when going between different countries. You also want to hide things at times such as transcriber notes. 
+
+William F – Got a ticket started. For hiding we do already have a ticket. 
+
+Avneesh S – Everything may not fall in classes, many things already standard in HTML. Once used all the standards, then can use classes. This reduces the number of classes. We should identify the most important things we need classes for. 
+
+William F – Good direction. Will be helpful to work on this on GitHub
+
+Doug S – A way to think about this is selectors or CSS patterns instead of classes. 
+
+John Y – Can make a baseline. Combing semantics. More deeper roles for more braille specific things. 
+
+William F – Let’s try to get a baseline of how we will tackle this. 
+
+Nicole G – About 8 tickets in GitHub already for meta data. A need for different types of meta data. Taking a first pass on use cases and recommendations. Seems like in the trade market more of a focus on onyx instead of meta data in the document itself. 
+
+Doug S – Way to work in a modular way for different industries to work on? Separate specifications for something like this. 
+
+Avneesh S – Lets settle on a conceptual direction first. 
+
+William F – Will make a ticket for the idea of starting with braille need for formatting, then decide can it be handles by tagging, if no move on to aria dpub, then move on to class names and can we agree on a class name. 
+
+James B – The html tags give you the semantic info, the dpub aria adds to that. Every element needs formatting information – either a default or an exception such as a class. 
+
+William F – still have some questions to settle. Can continue discussion on GitHub. 
+
 # June 27, 2023 
 
 ## Attendance:  
