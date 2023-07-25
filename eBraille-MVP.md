@@ -1,8 +1,11 @@
-## Navigation 
+## Navigation
+
   * Links- could be either to a location inside the current document or to a location within another document within the eBraille bundle or to an URL
   * The ability to navigate to structural elements
   * Should leave open the possibility to synchronize navigation between several versions of the text (e.g. contracted braille and ink print version of the text)
+
 ## Semantic markup
+
 This information is necessary so the file can be reflowable for different displays sizes or, for embossing, paper sizes. Also useful for navigation. 
   * Headings 
   * Paragraphs 
@@ -25,7 +28,9 @@ This information is necessary so the file can be reflowable for different displa
 * Tactile Graphics 
   * Support for at least two appropriate tactile graphic file formats 
   * Support for alt text and extended descriptions 
+
 ## Metadata 
+
   * Braille code(s) 
     * Identifies any braille codes used in the file.
   * Braille grade(s) 
@@ -45,14 +50,18 @@ This information is necessary so the file can be reflowable for different displa
     * Title (required) 
     * Author (required) 
     * ISBN (where applicable) 
-    * Publisher (where applicable) 
+    * Publisher (where applicable)
 * Encoding 
   * Unicode, UTF-8
-* Implemented at launch
+
+## Implemented at launch
+
   * 2 authoring tools- these will be software that can be used to make valid eBraille files
   * 1 validator- this tool will ensure that an eBraille file meets the standards of the specification
   * 2 reading solutions- these will be tools that can be used to read eBraille files
-* Additional design considerations
+
+## Additional design considerations
+
   * Support multiple versions of the same content inside the publication. For example, one set of files can be of contracted braille and another version of the same content in uncontracted braille, or one set of files can be in braille and other version of files of the same content in print text.
   * Ability to switch from one version to another version of the content file without losing the reading position.
   * Ability to read reflowable braille as well as emboss the braille from the same braille publication. It is worth mentioning that in the principles which we established for this project, we prioritized supporting reflowable braille in case we end up with competing priorities.
