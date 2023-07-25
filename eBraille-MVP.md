@@ -1,8 +1,9 @@
-* Navigation 
+## Navigation 
   * Links- could be either to a location inside the current document or to a location within another document within the eBraille bundle or to an URL
   * The ability to navigate to structural elements
   * Should leave open the possibility to synchronize navigation between several versions of the text (e.g. contracted braille and ink print version of the text)
-* Semantic markup- necessary so the file can be reflowable for different displays sizes or, for embossing, paper sizes. Also useful for navigation. 
+## Semantic markup
+This information is necessary so the file can be reflowable for different displays sizes or, for embossing, paper sizes. Also useful for navigation. 
   * Headings 
   * Paragraphs 
   * Lists 
@@ -24,7 +25,7 @@
 * Tactile Graphics 
   * Support for at least two appropriate tactile graphic file formats 
   * Support for alt text and extended descriptions 
-* Metadata 
+## Metadata 
   * Braille code(s) 
     * Identifies any braille codes used in the file.
   * Braille grade(s) 
