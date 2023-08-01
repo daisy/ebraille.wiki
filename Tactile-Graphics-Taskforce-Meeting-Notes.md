@@ -1,3 +1,43 @@
+# 23-8-1
+
+## Attendance:
+
+Ashley Nashleanas, Dan Gardner, George Kerscher, Ka, Nicole Gaines, Sarah Bradley, Sarah Welch, Steve Landau, Susan Osterhaus, Svetlana Vasilyeva, William Freeman
+
+## Notes:
+
+### Collecting Samples
+
+Do we just create a project on GitHub?
+
+Project area already set up. Create a sub folder at the same level as the specs. Make a samples folder. Then can make sub folders for each file type like PDF, PNG, etc. For each sample have people put a statement on the copyright status. 
+
+Do we have some type of standard form for copyright permissions? 
+
+At which point is a tactile graphic far enough removed from the original work to not require permission of the original owner. No really good answer for this right now.  For full answer would need input from an IP attorney. 
+
+Not sure people would have the time to make something for an eBraille spec. People can take what they already have.
+
+Could we use an old textbook at APH? Especially one from Pearson’s – they have been supportive in the past. 
+
+We are only talking about taking a small number of tactile graphics from a book to use as an exemplar. Not for profit. May be under fair use exemption, will check with IP person at APH for advice. 
+
+APH can supply the PDFs. Other places can supply PDFs if they want. 
+
+Files can be sent to William Freeman [wfreeman@aph.org](mailto:wfreeman@aph.org). They will be added to the GitHub. 
+
+Looking for 2 to 4 examples per file type to get started. Max of 10 of each file type.
+
+What do we need associated with each file we upload? This will be made into a template:
+1. What is this
+1. Why is this here
+1. How do we know it is working properly?
+1. Language of sample
+1. Permissions
+1. Contracted or uncontracted braille
+1. Source
+
+
 # 23-7-11
 
 ## Attendance:
