@@ -1,5 +1,108 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# August 15, 2023
+
+## Attendance:
+
+Anja Lehmann, Avneesh Singh, Bert, Caryn Navy, Charles LaPierre, Christian Egil, Dan Gardner, David Holladay, Doug Schepers, George Kercher, James Bowden, Jennifer Dunnam, Jennifer Sutton, Jmegginson, John Ylioja, Ka, Matthew Horspool, Nicole Gaines, Richard Orme, Robert S. Jaquiss, Sarah Welch, Steve Noble, Susan Osterhaus, Svetlana Vasilyeva, Tkáčik Michal, Will Freeman
+
+## Notes:
+
+### International braille formatting document
+
+Want to collect as many different versions as possible of this one document transcribed by the rules of the local code. Can translate into local language or leave in original document. Will collect document in GitHub. This document is very simple. Could do a more complicated document later. 
+Richard – document looks great. 
+
+James – probably a good idea to not translate it into a different language. Can help to find certain strings in the document. 
+
+Will – agrees but does not want to stop people translating it. Did not want to make the burden too great for those not in a UEB location.
+
+Anja – personally will not translate. In German speaking countries they usually have several ways to do something – not fixed rules for braille documents. For example – different ways to do headings.
+
+David – parallel project like to see. Collecting short tidbits of information about braille formats. Might be easier to compare differences. Where he works has braille manuals from around the world. Working to push to get these online
+
+Doug – thinking about different kinds of content – ordinals like 2nd 3rd, wondering about numbers being put in content. Might want to include more punctuation. Like semicolons. 
+
+Will – great point that we do not know what we do not know. For instance, in UEB punctuation does not matter for formatting, but maybe in some places it does. 
+
+David – do not know any languages that are right to left braille. 
+
+Doug – in Japanese or other languages – they will frequently mix alphabets. Like one document might have different alphabets or language types using within one language. 
+
+David – prepared a Japanese translator for Duxbury – has indicator to show were switching between alphabets. 
+
+Doug – thinking of edge cases we might want to consider at some point.
+ 
+Will – good to include in the more difficult document
+
+David – For example Thai will be complicated. Tends to not have spaces between words, making formatting challenging. The solution Duxbury uses is a software that captures zero width spaces so a word does not get split between lines. Invisible symbols to indicate formatting. Recommends people download a third-party software for this case. 
+
+Will – cannot cover all possible uses cases. But good to cover what we can
+
+Charles – document stops at heading level 4. Recommends having up to heading level 6 to match html. Some braille codes have more than 4 headings. 
+
+James – in the UK they only have a limited way to indicate headings, but each has variants. Recommends staying with 4 headings level for simple document. Can do more heading levels in the difficult document. What page size do we want? 
+
+Will – best to use whatever your standard page size is. Makes us aware of different page sizes. 
+
+Caryn – going back to multilanguage documents. UEB does have symbols to mark language changes.
+
+Richard – hearing people like the idea that people like keeping the document simple and plain. What about the coverage question? Could we do something to reach out to languages and regions not represented in current call? 
+
+Will – great idea. Can reach out to Daisy members and world braille council. Can see what is represented in call and what braille regions they claim – then can reach out to get other regions covered. 
+
+David - in a lot of places people just use the software they have. Only a small number of locations where people are very particular to define braille formatting. May find that people in some braille regions may have braille formatting that default to whatever software they have access to. 
+
+Robert – when you send in the document be sure to include what sort of braille code and paper size used in the submitted document
+
+James – What about world braille formatting from Perkins institute?
+
+David – just a rough guide mostly using grade 1 and no formatting. But it does list who sets the braille standard in each braille region. 
+
+Tkáčik – will transcribe file for Slovakia. They use Duxbury and try to fit their formatting to what Duxbury allows. Many things fit nicely, but some exceptions. 
+
+James – UEB has nothing to do with formats. The rule book for North America is from BANA. 
+
+Tkáčik – making rule book for Slovakia currently. 
+
+Will – we will ultimately need some meta data like page size, and some notes. Can include a text file with that information
+
+David – people can add an extra braille page at the end with the information. 
+
+Will – likes that – then they will not get separated. 
+
+Doug – include a short questionnaire at the end to make things more uniform
+
+James – might not be able to read other braille codes. Better to have as a text file for the extra date. Also, all name file in a particular way
+
+Will – good point. Can email finished documents back to the list. Then Will can add them to get hub. 
+
+Tkáčik – did not see the document yet. Suggest it is in uncontracted English to make easier for those in non-English countries. 
+
+Will – good point. Well make document again in uncontracted. 
+
+James – folks using Duxbury to translate as well. Would It be helpful to have DXB files?
+
+David – think a BRF is all that is needed
+
+Charles – do need to worry about italic and underline? 
+
+Will – will add to the more complicated document. 
+
+James – emphasis does have an effect. For example, paragraphs that are all emphasized. 
+
+Will- can start on the more complicated version next month
+
+Svetlana – seconds wanting the document in uncontracted braille
+
+Will – important to start spec writing. Done inside GitHub. Estimated to take 3 months or so. Planning to set up a training on using GitHub to help with the spec.
+
+Doug – has written several specs. Recommends tool called bike shed. It is easier to author in. People that are spec minded might have a separate meeting to help decide best way to go forward. Good distinction between authors and editions. Authors do not need much tech knowledge. Editor have more of the tech knowledge to format things correctly and check integration. Having multiple authors will help take advantage of the expertise in the community. Volunteers for some of the editing. Smaller group of editors. Larger group of authors. 
+
+Charles - happy to help with editing. 
+
+Will – if you would like to be an editor reach out to Will Freeman or the mailing list. Same thing for authors. 
+
 # July 18, 2023
 
 ## Attendance:
