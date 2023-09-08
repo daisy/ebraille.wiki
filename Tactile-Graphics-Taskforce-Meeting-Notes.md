@@ -1,3 +1,55 @@
+# 5-9-23
+
+## Attendance
+
+Avneesh Singh, Dilip Ramesh, Ka, Nicole Gaines, Sarah Welch, Susan Osterhaus, Will Freeman
+
+## Notes
+
+### Future Tactile Graphics Meetings
+
+How many more meetings does the tactile graphics task force need?
+
+Will have some questions later about how does CSS work with tactile graphics. These questions might be better in large group. So technical people and tactile graphics people can collaborate.
+
+Will cancel meetings going forward but can reinstate them if needed. A lot of discussion on mark up needs to happen in main group. 
+
+Will - Susan and Ka, do you have thoughts on tactile graphics to include as samples that you have the right to share?
+
+Susan – Did speak to BANA tactile graphics people. They do not want to share due to copyright issues.  Their concerns are that you need the print graphic to know if the tactile graphic has been does well. 
+
+Will – Our issue is can the software by company “x” do the tactile graphic. The original creation of the tactile graphic is outside this current scope.
+
+Susan – The graphic artists use CorelDRAW. They convert to pdf to share with Susan. The artists do not want to be associated with a pdf – the images are better viewed in CorelDRAW.  
+
+Will – The idea was that not all exemplars to not come from APH. Looking for representation of each file type. 
+
+Susan – Agrees on having exemplars from more than just APH. 
+
+Ka – Trying to figure out if they have rights to share their graphics. 
+
+Will – Will talk with TGIL and try to find graphics that we have the right to share. Then get these graphics made in all the formats they can. Then put a call out on the mailing list for people to check them and send in additional graphics. Each file type is going to be handled by the embosser differently. For example – two different ways to make the color black – and different embossers need different ways for black. 
+
+Ka – Same thing with transparency and white backgrounds. It can add an extra layer of dots that are not needed. 
+
+Will – Do we need to go as specific as these are for these graphics. Or more general, like these graphics have these backgrounds.
+ 
+Ka – Thinking about the Graphiti – different resolutions and filters can apply. 
+
+Will – Each reading system needs to know which embosser/Graphiti/ monarch the graphic was designed for. 
+
+Ka – Will be matter of transparency versus something that is more ease for use.
+
+Will – Worry about leaving someone out, like the smaller manufacturer. 
+
+Ka – Got a message from coworker saying anything in their repository should be fine to use. 
+
+### Proposal on GitHub for image tags and tags for pdfs
+
+Will – The approach on GitHub is what is the most basic straightforward way to handle pdfs. Include in first spec. then revise it as feedback comes in from community.
+
+Avneesh – Need to test the objects. The structure is sometimes lost. Need thorough testing. There is a way of building pdfs in html, something can cause structure to appear as a series of lines instead of going through. 
+
 # 23-8-1
 
 ## Attendance:
