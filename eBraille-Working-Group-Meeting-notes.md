@@ -1,5 +1,79 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# September 26, 2023
+
+## Attendance:
+
+Alexa Miller, Avneesh Singh, Christian Egli, Dan, David Holladay, FMC, George Kerscher, James Bowden, Jen Goulden, Jennifer Dunnam, Jennifer Sutton, Jmeggingson, John Ylioja, Liz Schaller, Matt Garrish, Michael Cantino, Michael Ryan Hunsaker, Nicole Gaines, Richard Orme, Sarah Welch, Will Freeman
+
+## Notes:
+
+Future meeting dates: Oct 10, Oct 24, NOV 14
+
+Nicole – collected all the requirement from the tickets in GitHub. Framework for capturing meta data. Main goal for today – getting input on what is included in the sheet.
+
+James – lots of different prefixes. Any ways to make more uniform? What format is the metadata, this was not noted in many columns?
+
+Nicole – metadata format will depend on what approach we take to the metadata. Several different items included as possibilities. What do folks deem essential for a 1.0 release? 
+
+Christian – looking at metadata associated with Louie tables. https://github.com/liblouis/liblouis/wiki/Table-discovery-based-on-table-metadata#standard-metadata-tags
+
+In the metadata for lib louis – indicated 6 or 8 dot, literary or computer braille. What is point of braille grade for example?
+
+Will – was based on tickets. Was more to help libraries and producers of braille. More information for the libraries to organize it. 
+
+Christian – note 6 or 8 dot braille?
+
+Michael - The more fastidious the better for what we include regarding braille metadata. Bookshare has some books in EBAE that are labeled as “braille” and I end up with frustrated students.
+
+Will – do not specify in metadata of UEB literary and UEB math – they are same code
+
+James – it is very important for user to know grade 1 or grade 2. Do we need any metadata for braille music codes?
+
+Jen – from an information perspective – noting music braille can be helpful and noting stuff like bar over bar
+
+Will - ultimately take what Nicole has done and make individual tickets for each row and things not represented. People comment on them. Them at the end of the time period, things that was settled are resolved and become part of the spec. Discuss the items that need discussion.
+
+Richard - row 28 reading system requirements – to what extent is it considered good practice to include items that can be derived from other metadata that exists?
+
+Nicole – what are reading systems expecting as far as what the metadata is providing.
+
+Doug - Pros and cons. Pro of having metadata be more inclusive is that it puts the burden of categorizing things that have the most resources. Metadata can get out of data with the content itself. Document can be updated and they forget to update the metadata. Would advocate for more inclusive metadata.
+
+Will – it might be helpful to think about metadata wizard that has criteria and automated tool that you can run. 
+
+Doug – leads to include it in the metadata.
+
+Will – for the first spec go on the side of more
+
+Matt – agree with being explicit and having one way to find information
+
+Nicole – what is the essential metadata that a reading system needs?
+
+Will – we have multiple use cases with different data requirement.
+
+James – if your document has links to external resources, and no internet connection, then cant display the information, to tell use cant display document fully.
+ 
+Will – combine NLA core element and other, or make our own thing? 
+
+Nicole – looking for advice of others.
+
+George – assuming including metadata in the file set of the book. Just start with what is required
+
+Nicole – where do those requirements live?
+
+Richard - Ask about the core metadata specification for the ABC Global Books Service
+
+Doug – notion of asking partners what they need is a good way to go. There is some overhead in processing names spaced stuff. Using the stuff from schema.org might not need to be included in spec, since it is in spec elsewhere. Might be better to reference schema.org for that stuff. 
+
+Will – we can take from multiple sources. But consistency is good to have
+
+Avneesh- starting point is to figure out what is the conceptual minimum metadata we require. 
+
+Nicole – what we have now as our starting point is based is on what was requested. Needs more specificity in some areas. May be able to jettison some items. 
+
+Will – volunteers to divide table up and make tickets, then people can comment on the tickets
+
 # August 15, 2023
 
 ## Attendance:
