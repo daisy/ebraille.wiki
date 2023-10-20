@@ -1,5 +1,109 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# October 10, 2023
+
+## Attendance:
+
+Alexa Miller, Avneesh Singh, Charles LaPierre, David Holladay, Doug Schepers, Dr. Alexander Hars, Francisco Martínez, George Kerscher, James Bowden, Jen Goulden, Jennifer Dunnam, Jennifer Sutton, Jmegginson, John Ylioja, Kim Charlson, Liz Schaller, Michael Cantino, Michael Ryan Hunsaker, Nicole Gaines, Robert S. Jaquiss, Sarah Welch, Steve Noble, Susan Osterhaus, Svetlana Vasilyeva, Willow Freeman
+
+## Notes:
+
+Link to ai transcript - https://otter.ai/u/5g5J507QeDWej4lcBGiXYss3Gec?utm_source=va_chat_link_1
+
+### Metadata
+
+ticket: https://github.com/daisy/ebraille/issues?q=is%3Aissue+is%3Aopen+label%3Ametadata
+
+Jennifer Sutton – if we are concerned about more than the accessibility metadata then an option is to check with contacts within the librarian community.
+
+George – believe that libraries use the onyx metadata. This does not have the accessibility metadata piece properly mapped.
+
+At the next meeting talk about what is unresolved. 
+
+Nicole – you need to be careful on what you require – might end up with generic and not useful information.
+
+Matt’s helpful comment - https://github.com/daisy/ebraille/issues/111#issuecomment-1753214086
+
+Robert – any metadata on books that have tactile diagrams in it? 
+
+Nicole – a proposed yes/no to indicate if contains tactile graphic or not. 
+
+Doug – also working with ViewPlus on a different metadata standard. And designating different printer and embosser types. This project might be complimentary to this standard. 
+
+Willow – has received feedback from tactile graphic artists on this – for instance different ways to do the color black, and only certain embossers can do certain ones. Won’t solve this, but good to be aware of. 
+
+Doug – our project is working on that level of detail. 
+
+### Formatting
+
+Formatting Link - https://github.com/daisy/ebraille/tree/main/experiments/international-brfs
+
+Willow – found surprising rules of some places adding braille characters after the heading. Several differences in how folks indent lines. 
+
+James – the sheer variety in bullet points was surprising, as well as list items. At the moment, is UK is the only one to have a marker at the end of major sections?
+
+Jen Goulden – think the ONCE one does have one too, or at least something similar.
+
+Svetlana – we do use a whole line after h1. Will be submitted. Usually put headers on the left side, not centered. 
+
+David- in Finland a blank line between paragraphs and then everything in the margins. Basically, everything is left justified
+
+Willow – the need to push headings to a new braille page. At least in the examples. Several are doing it.
+
+James – almost like an h1a and an h1b
+
+Willow - sounds like all stuff that can be done with CSS. Printed braille page numbers might be the most difficult. Simple brf to get us going. Helpful to have another more that is a more advanced transcription. Can add some more complex things in. for example a table of contents, additional heading levels, technical material, line numbered text, different types of tables, boxed material, anything else?
+
+James - Index, footnote, transcriber note
+
+Jen Goulden - sidebars
+
+Robert - endnotes
+
+Jennifer Dunnam - symbol for braille characters that are not represented. Like emojis. 
+
+James - computer text different than math
+
+Robert – in print books, computer text seems to be different. 
+
+Willow - feel like bold italics, and underline are covered. Maybe we need yellow highlighting. 
+
+James - quoted material?
+
+Willow - meant by its covered is that everyone is going to have a way to distinguish, or they will not care and treat them the same. Would not change how we do markup. 
+
+Jennifer Sutton - thought UEB had some type of font indicator font symbol
+
+Willow – it has transcriber font forms, which can basically be anything
+
+Jennifer Dunnam - one exception is strikethrough 
+
+James - a short passage in a different language and a short passage of music. Code switching. 
+
+Willow - don’t have tables, but need them, and lots of different kinds of tables. 
+
+Doug – in html the code element indicates that something is a technical code. Nothing to distinguish what type of code it is. Useful to add things useful for AT, and not just braille in general
+
+Jennifer Sutton - we are focused on braille, and that screen readers are out of scope. 
+
+Avneesh – what is the purpose that we want to solve with this exercise? 
+
+Willow - to my thinking, we don’t know what we don’t know. Can do music as separate file. Severe shortage of music transcribers. Want to establish what the minimum that braille needs in CSS
+
+Susan – number lines that are completely done in braille. 
+
+Willow – maybe different advances files for literary, math, music
+
+James – different programming languages, don’t think it is good to have a vocabulary of programming languages. Distinction between math and computer programming might be a valuable one. 
+
+Symbols for word pronunciation. Is that a multinational thing? How is it done in other braille systems? Things like menu items like on a restaurant menu. 
+
+Jennifer Sutton – these files will be helpful in the future to help reading systems and authoring tools. 
+
+Willow - a good test of ebraille when the file type is ready. Will have the example. James will make example of music braille file. 
+
+Next meeting on the 31st of October.
+
 # September 26, 2023
 
 ## Attendance:
