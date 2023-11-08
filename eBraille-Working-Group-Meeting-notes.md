@@ -1,5 +1,109 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# October 31,2023
+
+## Attendance:
+
+Alexa Miller, Alice O’Reilly, Avneesh Singh, Charles LaPierre, Christian Egli, Dan Gardner, Doug Schepers, Edwin Wong, George Kerscher, James Bowden, Jen Goulden, Jennifer Dunnam, Jennifer Sutton, Jmegginson, John Ylioja, Matt Garrish, Robert S. Jaquiss, Sara Larkin, Sarah Welch, Steve Noble, Willow Freeman
+
+## Notes:
+
+### BRF sample
+
+James B – Can you mark it French inside Word document? The second table is 28 columns wide, should we transpose the table to be only a couple of columns wide?
+
+Willow F – can make it simpler, but wanted a table that was too wide for braille paper. Also did not want to leave any countries off the table.
+ 
+Willow F is sharing screen of BRF document
+
+Willow F – with braille you can key a table. In BANA rules you can come with shorthand to make a table easier. Wanted the table to be awkward to transcribe. But not too burdensome. Wanted to see how different countries would translate it. 
+
+Jennifer S – you don’t just make changes to what is presented in print, you have to explain changes in transcriber note. 
+
+Doug S – if I had a table this long, in html would change some content to abbreviation table.  In html for the printed version would abbreviate things. Was wondering how that kind of abbreviation might happen in braille
+
+Willow F – abbreviated as written.
+
+James B – we sometimes do shortened column header, like a grammar table from a language textbook has abbreviated column headings to save space. 
+
+Willow F – want to go back. If you do make changes to this table you would put a transcriber note. We listed that we wanted transcriber notes. If your code does not need a transcriber note for this document – in the note section write that you did not need a transcriber note
+
+Doug S – does seem like should be a semantic way to indicate a transcriber note
+
+Willow F – our concern with this document is less the markup, and more the CSS. 
+
+James B – one example is the underlining of heading is different in different areas of the world. In the UK have end markers.
+
+Robert J – if you were to key a table – would you then make a list in the transcriber note about the table being too long to braille?
+
+Willow F – more or less that is what you do.
+
+Willow F – will make the table shorter, but still too big for a braille page.
+
+James B – if you make it so that the table would fit in tabular form if transposed, then might take away opportunity for transcriber note. 
+
+Willow F – tried to get multiple things in document. 
+
+Willow F – looking at math samples. The idea is something that would not fit on one line.
+ 
+Doug S – none of this content is available in the html version. 
+
+Willow F – good point. Had made the html version mostly for the table. Will revisit that.
+
+Willow F – next is the simpler example – the numberline – it is just a picture of a numberline, did include alt-text. After that are 4 vertical equation problems. Also called column equations. Alt text included. Then an inline example. Then two examples of computer code. The whole document is 10 pages.
+
+Christian E – for things not used in location, will they be in MVP?
+
+Willow F – not necessarily. For things in document that your country does not do, or in a different way. That is good for us to learn now. 
+
+Jen G – who will do the document from BANA?
+
+James B – add index? 
+
+Willow F – will find an index and copy and paste into the document
+
+James B – sample piece of music? Six bars of music have been created. 
+
+Christian E – this really blows up the scope of the document to add music.
+
+Willow F – keeping music as a separate document. In the USA only between 5 to 10 certified people in the field. 
+
+Robert J – sad that so few music transcribers
+
+Jennifer D – the numbers do vary, but more than 10. 
+
+Willow F – the number is probably just the ones working and not just at a school or similar organization.
+
+Willow F – will review the document for accessibility again. Will also simplify the table. Try to get out by the end of the week
+
+### Metadata
+
+Willow F – by having tickets it should make it easier to discuss where there are issues. https://github.com/daisy/ebraille/issues?q=is%3Aissue+is%3Aopen+label%3Ametadata
+
+James B – the metadata thing that needs to be added is 6 dots vs 8 dots
+
+Willow f – don’t think we have a ticket yet
+
+Doug S – will add right now
+
+Doug S – question. The metadata especially if talking about a document with multiple original sources. You might find that each of those has their own, like a whole bunch of different features from different books. Not everything in one document is going to be consistent. There seems to be an assumption that for some values there is a single correct entry. Where multiple might be needed, like an anthology. Two ways to handle. 1. Master metadata. 2. Per section metadata that pertains only to that section. 
+
+Willow F – I see what you mean. You can have a document with English and French. So, metadata for language would be English, French. With language used the most in the beginning. For braille code UEB, French. That is what I was imagining for one metadata for whole, and mot make too difficult
+
+Jennifer S – we already have precedence – for what libraries are doing for anthologies in brf. Would it be easier to replicate what already exists? 
+
+George K – we are talking about published materials as opposed to a document that someone is creating from various sources. Nothing the primary source. Indicate things that are relevant to braille
+
+Doug S - the other thing I noticed, some seem to be duplicated with 3 or 4 different issues for unique identifiers. 
+
+James B – copyrights and rights are almost the same as well
+
+Doug S – go thought and see if we need or differentiate in a different way.
+ 
+Willow F – we can close things as completed. 
+
+Willow F – when to meet next? Want to meet generally twice a month. Not sure if it is realistic at this time of year. Next Nov. 14th? Then decide when to meet next. We will discuss metadata. Next meeting to discuss any that seem contentious. The other aspect is the spec writing. Meeting with folk at Daisy and other experts.
+# 
 # October 10, 2023
 
 ## Attendance:
