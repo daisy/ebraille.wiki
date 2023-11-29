@@ -1,5 +1,103 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# November 14, 2023
+
+## Attendance:
+
+Avneesh Singh, Beth Pieters, Charles LaPierre, Christian Egli, Dan Gardner, Doug Schepers, Edwin Wong, Francisco Martínez, George Kerscher, James Bowden, Jen Goulden, Jennifer Dunnam, Jennifer Sutton, Jmegginson, John Ylioja, Ka Yat, Matt Garrish, Michael, Richard Orme, Robert S. Jaquiss, Sarah Welch, Susan Osterhaus, Svetlana Vasilyeva, Willow Freeman
+
+## Notes:
+
+### Metadata Question
+
+https://github.com/daisy/ebraille/issues?q=is%3Aissue+is%3Aopen+label%3Ametadata+-label%3Aquestion
+
+What are things we can close without implementing, things to add later, and things we need now?
+
+#### Things to close without implementing
+
+-contains alt text – we discussed making it a requirement for tactile graphics to have alt text. Then seems redundant to have metadata on alt text as well. This is closed.
+
+-designate math code – braille code should cover all we need for this. 
+
+James B – Is one of them meant to be primary braille code?
+
+Willow F – you can list them in order in the metadata. Closed
+
+#### Unique identifier attached to the file. 
+
+Willow F – has been tried before. Hard to generate, hard to use. Might not be super useful. If file has one – include the ISBN.
+ 
+James B – we have ISBN and internal identifier for things without ISBN
+
+Willow F - does it get too muddy if we have identifier across organizations?
+
+Doug S – make it optional, not unified. 
+
+Christian E – optional sounds good
+
+Matt G – agree that hard to get all on board, technical side is doable.
+
+Doug S – could have field be an array of objects with the label of it. Each organization can have own identifier, don’t have to overwrite previous id. Place to store your organizations organizer.
+
+Willow F – like it, and it allows you to somewhat track a file. 
+
+#### The rights metadata
+
+Willow F – to me it seems very words and potentially an issue you might not want to deal with
+
+Robert J – Bookshare on files has a while section/page at beginning that it is a Bookshare book and not to share.
+
+George K – requirement under copyright exemptions that you have to do this. Marked with beginning and end allows the library to put their own statement and copyright info
+
+Willow F- lets open an issue on this
+
+Richard O – good place to indicate when things are under a creative common
+
+Matt G – a set of elements that are required, then other metadata may be optional, so people can access if they have a purpose for it
+
+#### Grade level 
+
+Willow F – to me seems confusing. 
+
+Matt G – educational, value to it in education publishing, maybe not a core requirement, but can be helpful if accommodated.
+
+#### Subject
+
+Willow F – feels like same problems as grade level. Maybe decided at the local level
+
+#### Extent of excerpt of incomplete transcription
+
+Willow F – think will be instance of incomplete transcription common thing to only transcribe half a book. Before each file was in a folder to make a whole file. With ebraille, going to be in a zipped folder, that will not be as quick/easy for end user to check how much has been transcribed.
+
+Charles L- on a Mac renaming an epub to zip doesn’t work. That only works on pc
+
+Willow F – could it just be chapters?
+
+James B – could have an entire book with no index – still partial. Or entire book with no diagram – still partial. 
+
+Dan G – partial / complete. Then another field on what is present
+
+Doug S – see the metadata as a filtering system for repositories
+
+John Y – in a lot of cases, if not there, then we assume a complete thing?
+
+Richard O – don’t want people to interpret the complete metadata when absolutely everything with metadata is.
+
+Jennifer D – do we only want one – assume it is complete unless otherwise indicated
+
+James B – do we have any accessibility data
+
+George K – tons of accessibility metadata in epub. 
+
+James B – so missing in our MVP completely
+
+Willow F – For MVP, we can always reword it later.
+
+#### Producer name
+
+Avneesh S – having it optional, can revisit if make it non optional in future
+
 # October 31,2023
 
 ## Attendance:
