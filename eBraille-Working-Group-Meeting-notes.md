@@ -1,5 +1,65 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# December 12, 2023
+
+## Attendance:
+
+Anja Lehmann, Avneesh Singh, Caryn Navy, Charles LaPierre, Christian Egli, David Holladay, Doug Schepers, Edwin Wong, Francisco Martínez, George Kerscher, James Bowden, Jen Goulden, Jennifer Dunnam, Jmegginson, John Ylioja, Joshua Miele, Ka, Maharshi, Matt Garrish, Michael Ryan Hunsaker, Nicole Gaines, O’Reilly Alice, Peter Brass, Robert S. Jaquiss, Sara Larkin, Sarah Welch, Steve Noble, Susan Osterhaus, Svetlana Vasilyeva, Willow Freeman
+
+## Notes:
+
+### Work going forward. 
+
+We would like you to use these class values when applicable. How to propose changes? If you know how to use git hub – pull down changes, make edits yourself on separate branch, make pool request, edit team reviews, then it is approved or not. Not realistic way for most people.
+ 
+Alternative method - copy text you want to change. Paste it into a ticket, put what you propose to be changed and why.
+
+GitHub desktop – does a lot of the git hub stuff for you.
+
+How straightforward the change can also change the complexity of using git hub.
+
+Ticket and issue are different things.
+
+Issue is about one thing you want to see changed. Once consensus, then editor makes changes and do pr, merge, then close issue.
+
+Tagging best practices document.
+
+Metadata document.
+
+Can do issue for pull request.
+
+Tracking changes - all changes need an issue.
+
+Willow to make wiki to describe process.
+
+Robert J - result is ebrf format is html document.
+
+George K – all operating systems support html. Building reading system would take advantage of all the stuff that is built in
+
+Willow F – exemplars of ebrf, and validator
+
+Joshua M – likes wiki idea. In addition to tooling, talk about recommended workflow. Also cultural stuff about GitHub. Cli – recommended for screen reader users
+
+Bash is the interface recommended for command line, it is universal, allows cut and paste.
+
+To edit in GH wiki – send email to Avneesh, he will check permissions.
+
+Maybe use markdown instead of html – Matt – says has seen it tried but not seen it successful.
+
+Christian E – thought text only format would be easier to edit.
+
+Charles LP – abandoned because of complete tables. Caused the switch back to html.
+
+James B – one monolithic document or break it down?
+
+Willow F – have a best practices document for tagging, one for CSS, and one for metadata, spine, open to suggestions.
+
+Still questions for CSS group.
+
+Willow F will get wiki going, layout process, and how to work with GitHub. 
+
+Next meeting – second Tuesday of January, January 9, 2024
+
 # November 14, 2023
 
 ## Attendance:
