@@ -1,5 +1,83 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# January 9, 2024
+
+## Attendance
+
+Anja Lehmann, Avneesh Singh, Charles LaPierre, Christian Egli, Dan Gardner, Edwin Wong, Francisco Martínez, George Kerscher, James Bowden, Jen Goulden, Jennifer Dunnam, Jmegginson, John Yiloja, Maharshi, Matt Garrish, Nicole, Richard Orme, Robert S. Jaquiss, Sarah Welch, Steve Noble, Susan Osterhaus, Svetlana Vasilyeva, Willow Free
+
+## Notes
+
+Next – January 23, February 13, in general the 2nd and 4th Tuesday of the month
+
+### Reviewing process for making changes
+
+Willow F – confusion is my fault. Proposing a system of editors and authors. Editors group small. Help prevent errors. Writing style more consistent. Authors will be basically anyone who makes tickets and proposed changes.  Tickets will be looked at by editors to implement changes. Authors need to know how to make an issue and how to comment on an issue. 
+
+George K – If not familiar with html – the most important thing is to make your comment, and they can do the coding. 
+
+### Idea behind doing a best practices document
+
+Willow F – the thinking is that we don’t need to rewrite the html spec (i.e., p for paragraph). Take the things in html and give guidance on how those can best be used for braille. 
+
+George K – want to use the semantics present in html
+
+Matt G – best practices. We are not forcing people to do everything the same way. 
+
+James B – do we somewhere to define the minimum html that is supported and any exclusions that are not supported.
+ 
+Matt G – difference between best practices and specification document
+
+Willow F – we will also have exemplars of this file type. 
+
+Avneesh S – similar discussion in epub working group a decade ago. Support for html comes by default from the browser
+
+George K – the epub systems today use the web browser to present information. Not writing code themselves
+
+James B – some braille displays run on bare bones and don’t have a premade web browser
+
+Willow F – future creative solution - software that converts the ebraile file into something they can understand.
+
+https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#quoting-code 
+
+### Use of the words reserved class values
+
+Willow F – element, boxed text, div, reserved class values. Choice of the word reserved is helping guide the development and help inform on where to go, how to work with spec
+
+Charles LP – one caveat – freedom to do whatever they want. Problem is file then goes somewhere else and they can’t override the reserved classes.
+
+Matt G – reserved aspect is the class names that are defined by best practices. Can’t reuse names. 
+
+James B – initially thought no reserved words, all braille programs use different names. We don’t need reserved class names. Helpful to know why we need or don’t need reserved class names. 
+
+Willow F – the Bana template can stay the same with the names used. The user experience is not impacted by reserved names used. The reserved names happen in the background. 
+
+Christian E – the ebraille format is also a distribution format. To exchange between different areas. Some of the things are just identified by class name. 
+
+James B – don’t need reserved class names to go between countries. Need to work out a list of things to note. Thinking of navigation functions for the user. 
+
+George K – if we have a paragraph and paragraphs are normally like “this” then we don’t need a class name for the default paragraph. Do we need a class name for the paragraphs that are different?
+
+James B – yes
+
+George K – so when we are taking a file from a publisher not in braille, we would get the default braille out. task is to apply the styles that are different in this case. 
+
+Willow F – nimas accessible file type is great. It is also permissive and the files you get are great mostly. Occasionally get files where things were done a bit differently but still to the specification. What happens is that we now must decide – do we ignore the unusual thing or support it? What to do with the next unusual thing? For braille blasters they had to define what they would use and what they would ignore. 
+
+James B – same issue with epub files. 
+
+Willow F – initially needed to transform braille files. Make a robust file type and let reading systems do their thing
+
+James B – disagrees. For transcribe note – if not reserved name, then can’t directly navigate to transcriber note.
+
+John Y – value in exploring what elements are unique to braille. 
+
+Avneesh S – want to highlight difference between html and ebraille. Html comes with its own CSS. For things like ebraille interoperability becomes very important. 
+
+Robert J – on the reserved class names – any thought as to something like picture caption
+
+Willow F – link in agenda takes to best practices document. It is rendered and doesn’t show all the code. For emphasis could have used a span – the problem with doing that is that screen readers may not recognize it. if you have emphasis and put a class on it. we don’t need a perfect spec for the mvp – but we should be thinking of these things as best as we can. 
+ 
 # December 12, 2023
 
 ## Attendance:
