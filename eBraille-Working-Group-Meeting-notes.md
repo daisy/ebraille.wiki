@@ -1,5 +1,139 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# January 23, 2024
+
+## Attendance:
+
+Avneesh Singh, Caryn Navy, Charles LaPierre, David Holladay, Doug Schepers, Edwin Wong, Francisco Martínez, James Bowden, Jen Goulden, Jennifer Dunnam, Jmegginson, John Ylioja, Ka, Maharshi, Melanie Romer Noel, Nicole, Richard Orme, Robert S. Jaquiss, Sarah Welch, Steve Noble, Susan Osterhaus, Svetlana Vasilyeva, Willow Free
+
+## Notes:
+
+### Reviewing documents and notification of changes
+
+Willow F – tagging document is the highest priority issue. Will start with metadata in meeting. Before we get into that – asks for people to review documents in meeting invite and make issues in GitHub. If not comfortable with GitHub – can email mailing list. The last option is to email Willow directly. This is least preferred because we want everyone to be aware of what is happening. 
+
+James B – way to find out when the wiki document is changed? Notifications?
+
+Willow F – can set yourself as a watcher of the project. Will send instructions to the mailing list. 
+
+Avneesh S – changes will be a comment on the issue. Will alert watchers
+
+### Metadata
+
+Willow F – Nicole made a very helpful table. What to require versus what to make optional. The wiki is to make this into a simpler format. Broken down into where the data comes from. The idea is to agree on what we want to require. Then can make decisions on what schema to base metadata requirements on.
+
+The first section is Dublin core – dc description for that. 
+
+John Y – in the Dublin core description is a synopsis, or do we just use as complete or incomplete status. 
+
+Willow F – was thinking complete or incomplete. 
+
+Doug S – don’t see the point in using a metadata field for something that is not a description. Makes it hard to find anything, or to impose microformats. Why not mint a new field. Make a field called quota extend
+
+Willow F – great point. We need to revisit that issue in GitHub. 
+
+Doug S – I fear that we might be reusing existing fields rather than minting our own. Good to reuse or not to misuse. 
+
+Avneesh S – great feedback. Let’s split it into 2 parts. Is this information metadata should convey? Can dc convey this? In this case we need metadata to convey this information. We may need to investigate how to display this
+
+James B – surprising that DC title is not listed. Title is the most important thing we need. 
+
+Willow F – probably an oversight on my part
+
+James B – seem to recall something about using the html tag title. Looking at Daisy books, they seem to have both
+
+Nicole – dc title
+
+James B – dc metadata title
+
+Nicole - if dc title is not showing up there. It should be. 
+
+James B - should we have dc colon date?
+
+Avneesh S - the title in html is the title of that specific file. The dc title if the title of the publication
+
+James B - dc date is also important. Date of the original source, date of the original production. 
+
+Willow F – possible that I left that off. Will review and update
+
+Francisco M – metadata categorized as optional that I think should be required. Like subject. Does the publisher refer to the print or braille version? Date for print version or braille version? Think also should be there. 
+
+Willow F – good point. The original idea was only to require what we absolutely must. We can revisit on adding things to the original
+
+Avneesh S - we need to think about if the field would be used by majority of people, or if mandatory then people would put garbage in. keep in mind
+
+James B - was going to say a very similar thing. Not every book will have all these fields. Like not every file will have an isbn. Do we need required, recommended, and optional. 
+
+Willow F – good suggestion. Like the three categories
+
+Nicole – important point about the isbn – rational to require a unique file set? 
+
+Willow F - our goal is to make as perfect as possible
+
+Robert J – are we presuming that we are always starting with a print document into braille? 
+
+Willow F – has a minimum page size. 
+
+Robert J – thinking of music scores, and things where the original format of the braille page is important
+
+Willow F can set minimum page size to whatever is needed. 
+
+Doug S – jumping back to the required optional thing. We may find that if something is optional people put in junk answers. Then if one thing is filled out then you must fill out associated fields. Think we want to capture that as a nested field. 
+
+Willow F - interesting idea
+
+Doug S - will see if can find any examples and make issue
+
+Willow F – take subject – made a good point about subject being required. Individual places can require subjects. Wouldn’t be required for the file type itself. 
+
+James B - how to check unique identifiers. GUID – globally unique identifiers. Way to make unique without the isbn.
+ 
+Nicole - next question on how to get people to make
+
+James B – get the authoring software to make them. Just need to generate once when you generate the book
+
+Willow F - if we make it required, then any software would be required to include that feature
+
+Franisco M – what is the purpose for metadata – just internal? Or a way to discover books? The focus will affect what is required
+
+Willow F – really like the idea of a recommended section
+
+Jen G - might be a concern that people would not be taking seriously as optional. Maybe name the name recommended instead of optional
+
+Willow F – probably are safe to change title to recommended. If needed in the future can make an optional section
+
+James B - metadata data useful for libraries, and the actual user. User can make meaningful lists instead of just file name strings are that meaningless
+
+Francisco M - minimum required metadata make it easier to put into different catalogues
+
+Charles LP – if we want ebraille file in bookshare then we need metadata. 
+
+Willow F – we will take wiki and turn it into best practices document. The wiki is to help make discussion easier. 
+
+### Required metadata
+
+James B – suggests grade level is very confusing globally. Maybe use education level
+
+Willow F - that is an easy change
+
+Doug S - potential for confusion with education level. Is it the minimum education level or the appropriate level? 
+
+James B – in the UK we have reading age. 
+
+Jen G – reading level in Canada
+
+Willow F - education audience? Can update in the wiki and make issues
+
+Jen G - braille code in recommended versus required? Regions where a second language is prevalent?
+
+James B - more than one braille code in a book? Like a dual language dictionary?
+
+Willow F - maybe in the order of which one appears most, then list the others
+
+Charles LP – would make the braille code required
+
+Willow F – compelling reason. Including back translating
+
 # January 9, 2024
 
 ## Attendance
