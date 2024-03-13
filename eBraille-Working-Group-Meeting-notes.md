@@ -1,5 +1,115 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# March 12, 2024
+
+## Attendance:
+
+Avneesh Singh, Caryn Navy, Charles LaPierre, Christian Egli, Dan Gardner, Doug Schepers, Edwin Wong, Francisco Martínez, George Kerscher, James Bowden, Jen Goulden, Jennifer Dunnam, Jennifer Wenzel, Jmegginson, John Ylioja, Manfred Muchenberger, Matt Garrish, Matthew Horspool, Melanie Romer Noel, Nicole Gaines, Richard Orme, Robert S. Jaquiss, Sarah Welch, Steve Noble, Svetlana Vasilyeva, Willow Free
+
+## Notes:
+
+### Documents Discussion
+
+Continuing discussion on documents. These documents will help us make a lot of other decisions.
+
+Robert J – strong suggest whatever we do, we pick a format that is going to be useable for as long as we can. Would help put off needing to translate documents into new thing
+
+Willow F – balancing act of future proofing and barrier for entry to file type
+
+James B – strongly suggests that we need more feedback from manufacturers as they will need to support this. Particularly those with not off the shelf browsers
+
+Willow F – browser support is great for desktops and phones. Not great for braille displays and embossers. Think epub makes more sense. A lot of braille displays that support document types support epub. Leaning towards epub
+
+James B – you can used epub in browser if you push hard enough
+
+Willow F – folks from daisy know more about that
+
+Manfred M – think what James said is right. Should find a way to make a reading system manufacturer to be able to do in next 1 or 2 years. Something that takes as little effort as possible to encourage widespread acceptance. Changing standards later, can we dealt with at that time and will happen regardless. 
+
+Willow F – four kinds of tech to think about. Embossers which all work differently, terminal only braille displays would rely on browser (all displays are terminal displays), hybrid braille displays which are all very different have basic reader and functions some only txt and some more complicated, then notetakers which are best for support and have browser and reader and better specs. The multiline displays are some level of terminal only, hybrid, or notetaker. 
+
+Doug S – what operating systems do they use? Off the shelf? 
+
+Willow F – Linux and android are very popular. Android for notetaker. Linux for hybrid. 
+
+Doug S - browser engines open source that support. Does not seem like a barrier. 
+
+James B – some custom operating systems. 
+
+Robert J – some older ones run Windows CE.
+
+Willow F – don’t know if we need to worry about older devices that no longer receive updates
+
+Doug S - make decision informed by manufacturers. In my experience we should ask them to make an informed decision. Want to not make a bottleneck for every other system. Inform them so they can make an informed decision in the long run. 
+
+Willow F – reached out to different manufacturers and the feedback was generally positive. Personally, not as concerned. When we put out the first spec, it is not unchangeable at that point. When we put out the first spec, we will get even more feedback. 
+
+Doug S - does the spec specify that it is malleable. People may not be familiar with that. Might be worth pointing out specific design decisions we think people may have issues with and ask for feedback.
+
+Willow F – good idea to be proactive. Think it will help when we have exemplars. 
+
+Avneesh S - first, when we say epub is better supported by braille displays. is it because of html is the parsers.
+
+Willow F - good question.
+
+Avneesh S second, think all are saying that the spec should be future proof and done in a way that current should be supported out of a box. Do more research on these? Principles: our specification that path of evolution available and done in a way to have support within six months to a year. 
+
+Willow F - agrees with the idea of adopting those as guiding principles. The part that is scary is delaying this decision too much longer, because too many other decisions depend on these. 
+
+George K – are there any braille display that currently support epub? Think HumanWare has easy reader. Are people mostly opening epub on computer and using as terminal?
+
+Doug S - do we have documentation somewhere else than here of ground truth and implementation and support of current manufacturers?
+
+Willow F - the only file type that has universal support is the basics, brf, txt. Comprehensive list is difficult to find all the braille displays and what file types they support. 
+
+Matthew H - thinks that brf file should not be disregarded. Many documents in repositories support these file types. Want to not break collection of brf files. Could be a significant failure point for adoption of ebrf. 
+
+Willow F - great point to not disregard how files are consumed today. Brf is great for casual reading, not for other situations. Like not great for classrooms. Principles were to consider less sophisticated devices, but not to be held back by them. Possible for companies to write converters for support.
+
+George K - clear on epub to ebraille conversions. And ebraille to brf would be likely pretty straightforward
+
+Matthew H – agrees that converter would not be difficult. The issue would be that users are not used to needing to convert. Then people may default with the most basic file. Want to avoid different filetypes with different companies
+
+Willow F – yes want to avoid different file types with different companies.
+ 
+James B – what are the main things that we want eBraille to do? The critical one is navigation. The metadata - what do we do with it? probably have to be custom. 
+
+Willow F – Avneesh had mentioned an idea to get support
+
+Christian E – best of both worlds 0 what would that be?
+
+Willow F – currently no braille transcription software supports ebraille
+
+James B – how many epub reading software use a browser control?
+
+Avneesh S - most of them
+
+James B – so we are looking at browsers anyways
+
+Avneesh S – when we talk about future proofing. The biggest thing is the dot epub. Browser cannot open dot epub. Complex zip. Is the struggle with dot epub. If you uncompress it – automatic support of browsers. The requirement of reading system goes away. Unzip it, open navigation system in browser, doesn’t touch reading system at all. This approach can be useful for ebraille. 
+
+George K – daisy does not have a packages form, all exploded. Exploded is unzipped.
+
+James B - question becomes what is the performance hit of using compressed files versus the exploded?  With exploded file sets you can store far fewer books. What is the typically compression of an epub versus uncompressed? How much memory do these braille displays have?
+
+Avneesh S - we are not restricting people to use packaging.
+
+James B – do we need to work out advantages and disadvantages of compressed versus uncompressed? How much time does uncompressing take on the fly. 
+
+Robert J – curious - Make a file with an epub extension with ebrf files. Download from bookshare. What is sighted teacher thinks is a book and starts opening it up. What about adding to end of file name ebrf or something so we know ebrf file versus ordinary epub file. 
+
+James B – would not call it an epub file. Would suggest the need to define a new file extension as a standard. 
+
+Willow F – in some cases the compressed versus uncompressed is huge, some minor. Will do more research on the file size and such and share on mailing list
+
+Manfred M - distribution may be a topic. Would it be easier to distribute compressed or uncompressed. The navigation part of it is potentially a risk for full support. 
+
+Willow F – Avneesh can you write up your idea and send to mailing list
+
+Avneesh S – will do. 
+
+Willow F – following up on discussions in email.  
+
 # February 27, 2024
 
 ## Attendance:
