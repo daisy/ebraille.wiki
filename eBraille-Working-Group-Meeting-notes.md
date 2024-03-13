@@ -1,5 +1,111 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# February 27, 2024
+
+## Attendance:
+
+Avneesh Singh, Caryn Navy, Charles LaPierre, Christian Egli, Dan Gardner, Edwin Wong, Francisco Martínez, James Bowden, Jen Goulden, Jennifer Dunnam, Jmegginson, John Ylioja, Ka Yat, Maharshi, Matt Garrish, Melanie Romer Noel, Nicole Gaines, Robert S. Jaquiss, Sara Larkin, Sarah Welch, Steve Noble, Susan Osterhaus, Svetlana Vasilyeva, Willow Free
+
+## Notes:
+
+CSUN summit – no decisions being made here. Idea to see each other in person and to have discussions. 
+
+CSS best practices – wanting feedback and will make public soon
+
+Nested items and lists – can be different ways
+
+Packaging format to discuss next meeting
+
+### Tagging best practices document
+
+The paragraph or p element
+
+Directions – div versus span. 
+
+James B - recommend a transcriber note be a span class. Any other html tags for paragraphs like block quote should be included. Display is also used in a mathematical context. Quote is more literary. Continuation paragraph is not a block paragraph with no blank lines.
+
+Willow F - agree with the idea of adding block quote
+
+Christian E - not familiar with BANA. Not sure what class values are to be. Not prefix things with BANA. Maybe something else is more universal than BANA. 
+
+Willow F - the idea is we would have definition with each of the class values. Even if not familiar with terminology you can see what was intended and see how it applies to your region
+
+Jennifer D – in BANA transcribers note that is embedded would make sense as a span. But for transcribers notes that are a paragraph would it also need a div
+
+Willow F - braille transcription software will do it. just put it in like you normally would do. 
+
+Jennifer D - wanted to make sure that it would be limited
+
+James B – block quote is a 7 5, display is a 5 7. In the UK. 
+
+Willow F – could do a p with a class of a block quote. This would be bad practice. Pre-element is meant to be a last resort. Already transcribers that already do not apply markup. They just apply margins and blank lines. The same thing can happen with the pre-element. Marking up a puzzle to get tit to read correctly. 
+
+Christian E - thought meant for code snippets. 
+
+Willow F - there too, not just puzzles
+
+Christian E – if we have code snippets. Seems like a perfectly legitimate use.
+
+Willow F – legitimate uses for it. afraid of someone wrapping a paragraph in it.  The point is to highlight something concerned about. 
+
+James B - in favor of having 3. Puzzle a great example. Example in document is a snippet of music with specific formatting requirements. Spaces are not compressed. Automatic line wrapping is disabled. 
+
+Willow F - that is a concern. Possible for software to catch that. 
+
+Matt G - chime in that format cannot force accessibility. Like from epub discussions where the content accessibility guidelines come into play. Get into using correct semantic structure for content. Can be dealt with.  Push people to better markup practices. 
+
+Willow F - makes sense. Limit to what we can do. Adage of accepting the things that we cannot change.
+ 
+#### Tables
+
+Willow F - Tables are very complicated in braille. Places where you need guide dots, spaces needed.  Intersection of different pieces of braille rules that need to work together. Also, other table types. HTML has very specific elements to handle tables. 
+
+Christian E – a bit confusing. All the elements in html that are part of how you mark up a table. Then mention class values. Class value only apply to the table element? Similar issue to lists? Make it clear where you can apply the class elements. 
+
+Matt G - comment on the line sizing table – common on mobile versus computer. 
+
+Willow F - great point about making sure it is clear. Agree that there is a need. These values can only be applied to the table. Best way to segregate.
+ 
+Christian E - this section is about tables. This section is about elements. Discussion in the lists. 
+
+Willow F – in the discussion on GitHub. List everything we are going to care about. Ultimately still assuming that you will know which ones you are making a class element. Need a separate thing for things that cannot have a class.
+
+James B - we should say what you can apply these classes to. 
+
+Willow F - will be clear what looks funny on first edit. Can always rework it. 
+
+James B - consistency thing
+
+Christian E - might make sense to remove it. Then only have elements you can attach class values to. 
+
+James B - disagree – part of the reason is useful to spell out the elements to spell out the element that would be supported is to make sure it is supported. No version number of html written in spec. probably not support some parts of html like video. 
+
+Willow F - good point. Easier to say this is what we support. Then to list everything that we do not support. 
+
+Matt G - one possibility is to sub section the tables. Not just one big section where you are dealing with all of it.
+
+Willow F - the big thing is the purpose of class elements are clear, which elements these are applied to.
+
+####  Transcriber Notes
+
+Willow F - right now generic. Span or div, and a class value. Anyone have anything to add to that. Transcriber notes in the fact that they exist are universal. Other braille regions are going to care about boxes but might be in different ways. 
+
+Christian E – we do use asides. Some special braille formatting rules. 
+
+Willow F – great, make an issue for that. 
+
+Jennifer G – does it make a difference if a country separates the content from the box, but no start or end lines. 
+
+Willow F - they would do what they do. Might be more of an aside. The need for a definition for the reserved class values and definitions for the headings. 
+
+John Y – working with epub accessibility. Where a div comes up. Box sounds like idea of starting and ending line. Dividers. Can you have a box or class values for a certain type? 
+
+Willow F - box is a very specific class value at the moment. We could apply it to something else. Like an aside. And have that have a separate meaning to the CSS. 
+
+Caryn N - displayed paragraph. In BANA start display and everything within that gets indented. Then the end display. Displayed material for everything within that. Like a box or an aside. 
+
+Willow F - great discussion. A lot more clarity on things that need to be done is best practices tagging documents. 12th of March and 26th of March for the next meetings. Will get those invites out. 
+
 # February 13, 2024
 
 ## Attendance:
