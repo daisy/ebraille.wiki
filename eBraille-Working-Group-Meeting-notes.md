@@ -1,5 +1,66 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# February 13, 2024
+
+## Attendance:
+
+Amanda Whelan, Anja Lehmann, Avneesh Singh, Charles LaPierre, Christian Egli, Dan Gardner, Edwin Wong, Francisco Martínez, George Kerscher, Hrishi, James Bowden, Jen Goulden, Jennifer Dunnam, John Ylioja, Ka Yat, Kathy Segers, Maharshi, Matthew Horspool, Melanie Romer Noel, Michael Ryan Hunsaker, Nicole Gaines, Richard Orme, Robert S. Jaquiss, Sarah Welch, Steve Noble, Susan Osterhaus, Svetlana Vasilyeva, Thomas Simpson, Willow Free
+
+## Notes
+
+Willow F - Big question – any point in best practices for tagging reserving class names at all? Just recommendations? Leave to software developers?
+
+James B - What is the purpose of defining class names for particular things? CSS control formatting and layout. I have one – will state later to not bias
+Christian E – elements that are simply spans or dif, like a line number, would need class attribute to identify. 
+
+James B - mine is quick navigation. If we decide we want to navigate to a blocked paragraph, then you must reserve the class name for a blocked paragraph. 
+
+Willow F – my thinking of reserving specific class names – the user interface does not have to match what class names we use. What the reader sees can be called anything by the local software. Markup not seen by reader or creator. If we don’t reserve class names, then we are leaving a lot of work up to software developers. Might end up in a situation where braille files are fractures. We are already going to have to extend CSS. Taken off burden and ensures commonality
+
+James B - think authors should be able to see the markup. Always edge cases where things do not work as you expect. Braille software already has templates. Just have to translate to ebraille. Braille displays depend on the CSS not the class names. Focus on templates and html
+
+Willow F – the codes, like in Duxbury, do not have to change. 
+
+James B - they would change. New would rely more on styles and classes. 
+
+George K – no envision class attributes to be used for navigation. We already have navigation
+
+Charles LP – having reserved class names is interoperability. The same file can be taken different places and countries, and it will confirm to the different style sheets to match the local formatting. You can have one class used in multiple different places. 
+
+Christian E – reiterate for page number and line numbers – no html element for markup. Need to attach a class attribute to this span. 
+
+Willow F – part of the problem is needing to facilitate communication between braille transcription and other software. Reserving class names makes it easier for transcriber software to support. The goal is to not have braille fractured where support is not universal. 
+
+James B – how is there a danger that a file from a specific software can’t be opened by a specific thing. Braille rendering is always the CSS. 
+
+Willow F – the big thing driving me is that braille blaster is about opening different file types. See strange things and is difficult to support. Class names will not eliminate problems, but can make easier.
+
+Nicole G – to chime in on page numbers. To ensure where base line so that everyone doing a specific way. We want to make sure the page number Is available. Pagination is important for our students.
+
+Richard O – reading systems toggling the display of certain things. To render items differently. Can be an interaction between a reading system and the CSS.
+
+Willow F – good point. 
+
+Robert J – supports reserved class names. 
+
+Willow F - with the CSS style sheet – idea of limited number of types of formatting that you can do on the braille page. Reserved class names make the process easier. Should be able to switch between style sheets to have documents match the local formatting
+
+James B - to summarize - defining objects with no special html tags, navigation on items, showing and hiding items, applying different style sheets, consistency of authoring. 
+
+Willow F - best practices document – what types of braille are not reflected? 
+
+Christian E - should we have the prefix to say a class name out of a set of class names.
+
+Willow F - we can make it a ticket and discuss it in greater detail. 
+
+James B – music and multi examples exist.
+
+Willow F – wants to investigate math more. Lot of use cases we can ensure we address. Math needs more clarity.
+
+Jen G – BANA updating graphing calculator guideline. Would examples from that be helpful.
+
+Willow F – it can be. 
+
 # January 23, 2024
 
 ## Attendance:
