@@ -1,3 +1,5 @@
+Note that this page considers the packaging issues from the perspective of distribution to end users. For exchange between organizations, any packaging could be used to move the ebraille file set.
+
 ## Scenario 1 : Standard EPUB
 
 ### Summary
