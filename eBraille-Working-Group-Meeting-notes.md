@@ -1,5 +1,285 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# July 16, 2024
+
+## Attendance:
+
+Caryn Navy, Edwin Wong, George Kerscher, James Bowden, Jen Goulden, Jennifer Dunnam, Jennifer Wenzel, Jmegginson, John Ylioja, Matt Garrish, Nicole Gaines, OsterhausS, Robert S. Jaquiss, Sarah Welch, Svetlana Vasilyeva, Willow Free
+
+## Notes:
+
+### Issues in GitHub
+
+Each braille region doing their own CSS document. The best practices document provides an overview
+
+GK – CSS is localization. We have a us bana version, then people localize their own. Like French for France. Localizations would be a different default CSS. Choose the one closest to your region’s rules to get started on your localization. Would items like Duxbury and braille blaster respect the CSS?
+
+Wf – for braille blaster, the CSS is something to package with the file when display it. reading systems can also take advantage of the CSS files. For example, you can have different files available on device, user choose what version they want, like French. 
+
+JB – defaults. Are they declared at all? If people don’t use defaults can lead to disaster. Thought we agreed to use uncontracted braille in examples to make it easier for non-English speakers
+
+Wf – will look into. 
+
+Jb – thought we agreed on uncontracted. 
+
+Wf – it doesn’t matter what braille is within the cells, but how it is laid out – for the example document. Not sure how defaults work with CSS. 
+Mg – user region defaults styles supplied. 
+
+Jb – we want an ebraille file to come out correctly, want to define defaults so people do not start guessing for example would not want people adding blank lines before indented paragraphs
+
+Gk – in the CSS – would you not have the default for all the common elements?
+
+Jb – let’s assume the example in indentation, any sighted person designing a reading agent may erroneously conclude that we want a blank line by defaults before every paragraph. Define all common tags so the reading agents do the right thing. 
+
+Gk – we want to set the defaults for everything, and then additional CSS rules are applied if you want it to be different.
+ 
+Jb – that’s right. We need to document in the CSS document. 
+
+Wf – CSS is “buffet” document. At the end of the day – if you are making a CSS file, you should know CSS and the braille rules for the region you are making it for. 
+
+Jb – we need to define default so we can prevent erroneous results. 
+
+JG – think this will work most of the time. Think we do need to keep in mind that some people will be trying to make files that do not know braille basics. 
+
+MG – think we are trying to push the work we are doing for the regional braille up a bit. Don’t know if that works. Our idea is that the default regional styles and then work from there. built in cascade CSS. Might wind up causing other problems. 
+
+Gk – so the user agent default styles would only be applied if no CSS is in the publication. This also raises the question. Braille blaster is going to do what it has been doing forever. Will you pre-format everything? 
+
+Wf – when the user is workingin Braille blaster, braille is formatting the way they want it. CSS generated when file is saved. 
+
+Gk – wont Duxbury and braille blaster have their CSS package that they use for the United States and wouldn’t the CSS from these 2 be identical. 
+
+Wf – no one is required to use the CSS best practices
+
+JB – I would guess they would not be identical. Style names may change and be different between the different places.
+ 
+Wf – This speculation beyond scope of this working group. included a better link for viewing the document. People can provide feedback on mailing list or create issues in GitHub
+
+Jb – music example in the CSS document?
+
+Wf – not currently. Something discussed in the editor’s call – can have too many examples where document is difficult to read. Can put additional examples in appendix. Like special math examples. 
+
+Jb – a version number is included in the metadata, in the dc code format
+
+WF: meeting on 07/30 may be cancelled  unless more topics come up on mailing list
+
+# June 25, 2024
+
+## Attendance:
+
+Anja Lehmann, Avneesh Singh, Bert, Caryn Navy, Charles LaPierre, Christian Egli, Doug Schepers, Edwin Wong, Francisco Martínez, George Kerscher, James Bowden, Jen Goulden, Jenifer Wenzel, Jennifer Dunnam, Jmegginson, John Ylioja, Matt Garrish, Melanie Romer Noel, Nicole Gaines, Richard Orme, Robert S. Jaquiss, Sarah Welch, Steve Noble, Susan Osterhaus, Svetlana Vasilyeva, Willow Free
+
+## Notes:
+
+WF: We have talked about packaging format and file extension first draft complete need formal resolution going with Epub packaging format. Wants to make sure everyone in agreement before publishing. First file is MimeType like in Epub
+
+AS: Checking if anyone has objections, if not can launch formal resolution
+
+JB: This only affects authoring creation software, not players?
+
+AS: Matt Garrish had good idea that reading systems should not have to search for INF files in reading systems 
+
+MG: Not an issue for reading system is more an authoring consideration is a zip file not complex for reading systems or authoring tools to handle
+
+CLP: Document needs be compressed shows should open the ebraille file, not reject it because Mimetype is not just like EPUb reading systems should load
+
+MG: Tested with reading systems so even though not officially part of EPUb does work
+
+WF: Sounds like can proceed with this can put out this specification work on best practice documents metadata is moved into main spec will be bigger effort some people have been waiting to get more involved so now they can help with reviewing spec and testing so can go to final published version
+
+### Metadata
+#### Ticket 168
+
+FM – replacing BRL created with BRL produce date this follows what Daisy does would be same thing with different name makes things clearer what field for conforms with what already being done. Separate what is in original and what is in reduced file.
+
+CE – DC date. DTB source date. DC is standardized by Dublin Core.
+
+FM: intention to separate original from produced file so thought DC tags more for original publication BRL tags more to produced material so thought could change produced tags to BRL
+
+CE: looking at specifications for talking books they are very specific DC date publication date for talking book source date is when original print book published
+
+FM – does not agree. Some things are mixed up. Wants fields more specific. Up to the group what to decide
+
+CE – don’t know if these decisions were best when done, but useful if adhere to daily talking book specification.
+
+WF – this would lead up to BRL produced date. Decisions do not have to be in stone. Can adapt as feedback comes in. Put some comments on the ticket. Use BRL produces date. Will add to best practices document and main specification
+
+#### ticket 169 
+
+We had a lot of discussion on how to handle referring back to the printed work. 
+
+CE – agrees with ticket
+
+NG – use DC source for original work
+
+WF – if no objections, then will add a comment that this is agreed upon. We replace dc source as previously used and use for original source.
+
+#### Ticket 170 dc creator with role attributes 
+
+FM – another attribute can be used to specify the originator. Chance to use the dc creator for all possible authors? Matt also mentioned this need specify if person has role of is translator editor or something else could use DC creator for any author then attribute role like author or translator
+
+WF – dc creator being used to designate author and contributors. 
+
+Mg – when documents created, used bare minimum, dc creator can already be used in this way. is different way of adding information is using a property can be part of document package metadata this already exists not something needs be added
+
+FM – does this means we need a control list of contributions?
+
+Wf – quality does vary between transcribers. Can be good to have a record on who transcribed each piece. 
+
+NG – to chime in. not confusion user on what metadata refers to accessible format versus original. Don’t mix tags, have separate.
+
+WF – need a brl creator / brl transcriber?
+
+NG – that is the direction I would go with it. brl prefaced element to make clear. Should not confuse user with what refers to original material.
+
+Ce – would go along with that. This also aligns with talking book that has DTB narrator
+
+WF: so could add BRL transcriber so can use other roles for original source 
+
+FM: can add contributors for braille book
+
+AS: maybe can provide examples of roles can get feedback about ideas for certain types of roles and names in different countries
+
+MG: might want have some harmony in names like contributors vs. transcribers but some terms can come later
+
+WF- maybe a place to use best practices document for these extra things. People can add things to the ticket
+
+#### Ticket 171 DC identifier
+
+WF - Should be made clear that DC identifier which is required by epub 3.3 should reference work being transcribed pointing to source document not braille transcription seems like have to have this to fulfill epub requirement. Will need something identify the ISBN. 
+
+MG: just requires identifier to be specific to book producing so would be an identifier specific to this book doesn’t have to be ISBN created for braille book need specific identifier for book
+
+CE: talking book has identifier for it is UUID
+
+MG: lot of times people put in a number 1 in that field better if can use UUID make it unique ultimately is string of characters to identify the work
+
+WF: can be about braille transcription this would align to what DT books does 
+
+NG: DC source would be used for ISBN Is there an unambiguous schema to make sure identifiers unique? Might have multiple people making ebraille for same textbooks so needs be unique is this just for each agency to determine?
+
+GK: this most useful when reading system brought in publication to make sure doesn’t already have it in its bookshelf are tools to generate random unique numbers but no real proposed schema real use case is for reading system
+
+FM: if same book produced twice should go o DC source ISBN this more for reader could put acronym of Agency then number to make sure unique
+
+NG – though we agreed that dc source would be used for the isbn
+
+WF- correct. 
+
+NG- is there an unambiguous schema that could be recommended for identify to ensure it is unique. Does this exist with dt book?
+
+GK – tools out there to generate random numbers that end up being unique. Only a few hundred publications on a reading system, not millions
+
+FM – go to ISBN of original publication to help avoid producing the same book twice. Can use an acronym of your organization before to help prevent duplicates. 
+
+NG - ISBN but with origination tag after that
+
+JB – RNIB underscore then the ISBN
+
+WF – dc source available for the ISBN. Dc identifier with suggestions in the best practices. Will come down to creation tools. Will be up to publisher houses to enforce.
+
+JB – can do validation on that. Prevent junk numbers by requiring specific format.
+
+AS – this may trigger a larger discussion. 
+
+WF – will need tickets for individual issues for discussion
+
+### Emails from Christian: 
+
+CE: need DC Date to align with talking books DC Date would be date of ebraille production DC type don’t need because would be ebraille coverage could be used for if partial or complete transcription BRF source date would be publication of print book source publisher would also be for print book don’t maybe need revision date which is used in talking books
+
+WF: do have DC Rights like further reproduction or distribution in other than accessible format prohibited” this one example. Ultimately would need make issues for individual changes then discussion on those especially where requiring something 
+
+FM: agrees can’t make decision on all of this now tickets work well for discussion
+
+WF: people now aware Christian can make issues can group some together
+
+Next email questions
+
+CE: not sure why have metadata regarding tactile graphics
+
+WF: would be way reading system knows have tactile graphic so if display or embosser can’t handle would know right away without reviewing whole file to let people know would help user if know can’t use them
+
+FM: could also recommend best device to handle a file to a user
+
+WF: dot number not clearer than dots just longer so could change to dot
+
+FM: can we use cell not dots?
+
+WF: cell type would be clear Christian will make tickets for any remaining issues
+
+### CSS best practices file
+
+Bert has done a lot of work should familiarize yourself with what document trying to do especially if know braille well should see what might be missing. Needs to be more generalized because is region specific tags may be specific but will be general so can use it for documents in any region
+
+CE: timeline on spec?
+
+WF: trying get it published in July what is Matt thinking?
+
+MG: close, need to get packaging and metadata then review on CSS maybe mid to late July should get draft
+
+WF: Next meetings would be July 16 and 30 will send out invites
+
+# March 26, 2024
+
+## Attendance:
+
+Avneesh Singh, Caryn Navy, Charles LaPierre, Christian Egli, Edwin Wong, George Kerscher, James Bowden, Jennifer Wenzel, Jmeggingson, John Ylioja, Matt Garrish, Matthew Horspool, Michael Ryan Hunsaker, Nicole Gaines, Robert S. Jaquiss, Sarah Welch, Steve Noble, Susan Osterhaus, Svetlana Vasilyeva, Willow Free
+
+## Notes:
+
+AS – want to future proof as much as possible. Looing at EPUB. Zip with extra caveats and constraints. Have many capabilities of daisy. And has much od html 5 standard. 
+
+MG – still need full epub structure. Will we have full epub file set?
+
+GK – what is the container?
+
+MG – must be the container file that gives path to the file. What reading systems look for to discover publication.
+ 
+JB - concerned that we have different metadata than a standard epub. Do we need to change the way it is named?
+
+MG - epub has a minimal set of metadata required. Can put anything you want in. 
+
+JB – what to allow? Discourage?
+
+MG - all per preference. Structure within epub is up t the author. 
+
+CE - if we deiced to use the epub file set in the standard. Then we haven’t decided on the packaging formatting, like zipping it. what do we gain by not zipping this like a standard epub? 
+
+AS - to make it more navigable friendly.
+
+Wf – any objection to using the epub file set? Can use existing validator. Should be easier for support. And have browser support relatively easy.
+ 
+JB – need to specify that based on epub 3
+
+WF – one of the ideas discussed for the browser – put the file in the root so that users can find easily.
+
+MH - people used to only having one type of file to open. 
+
+Jb – system would work out what file to open
+
+AS – are you coming from a brf file? 
+
+Mh - sounds like unzipping files is not CPU intensive
+
+Wf – this approach gives us the best path to quick support
+
+Wf – low-cost braille displays – the makers may need a separate converter to go to the lower standard. 
+
+Wf – how do folks feel about the epub file structure
+
+Sv – what about braille translation software?
+
+Clp – something in w3c when voting on issues that come up. 
+
+WF - sounds like everyone in favor or neutral of using the epub
+
+Exploded versus simple versus epub. On the agenda next. 
+
+As – exploded is not for distribution. For server. Exploded will be there by default. 
+
+Jb - would vote for a simple zip with an ebrf extension.
+
 # March 12, 2024
 
 ## Attendance:
