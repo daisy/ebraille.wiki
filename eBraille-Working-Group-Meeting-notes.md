@@ -2,104 +2,164 @@ Meeting notes will be added to this wiki page. New meetings will always be an h1
 
 
 # August 13, 2024
+
 ## Attendance:
+
 Willow Free, Jennifer Wenzel, Sarah Welch, Thomas Simpson,  James Bowden, Edwin Wong, Nicole Gaines, Jen Goulden, Matt Garrish, Matthew Horspool, Bert, Deborah Ting, John Ylioja, Francisco Martínez, 
 Dan Gardner, Robert Jaquiss Steve Noble Svetlana Vasilyeva, Jennifer Dunnam, Anja Lehmann
 
 ## notes:
 
 WF:  should make example a short demonstration of concept enough braille to make the point keep it short with that style should be uncontracted braille  
+
 Bert: maybe should be in English then braille code should not matter
+
 WF: idea of eBraille is limited amount of styles in principle want represent as many kinds of braille formatting this makes buffet for creating own CSS
- Bert: document explains CSS  features what need to use s they need to use
+
+Bert: document explains CSS  features what need to use s they need to use
+
 WF: media queries section 2.1. The idea is  you can match what the ebraille document is doing to the hardware that is trying to do it.   
 2.2-2.5 which are about spacing and indenting is majority of braille formatting
-##section 2.2
+
+### section 2.2
 
 Starts with blank lines after paragraphs then into indentations 
-JB: How do you force blank lines? Is this example that is missing? 
-WF: Would need to specifically say need a blank there so will note multiple blank lines example needed
-Bert: tried to make document not as technical so all should let him know what missing
-WF: too many examples might be confusing, don’t have to figure all of this out today
-Indentation: first line indenting in paragraphs block paragraphs and nested lists
-JB: maybe different examples should be subheadings so not so  hard to find 
-WF: can work on this so easier to navigate document 
-## Section 2.4
 
- WF: need examples have example of table of contents but no dot indicators
+JB: How do you force blank lines? Is this example that is missing? 
+
+WF: Would need to specifically say need a blank there so will note multiple blank lines example needed
+
+Bert: tried to make document not as technical so all should let him know what missing
+
+WF: too many examples might be confusing, don’t have to figure all of this out today
+
+Indentation: first line indenting in paragraphs block paragraphs and nested lists
+
+JB: maybe different examples should be subheadings so not so hard to find
+ 
+WF: can work on this so easier to navigate document 
+
+### Section 2.4
+
+WF: need examples have example of table of contents but no dot indicators
+
 JB and SV: dot indicators are used, JB will look into example he may have thought 
 
-## Section 2.5
- needs example of increased line spacing like children’s books like making  books for beginners
+### Section 2.5
 
+needs example of increased line spacing like children’s books like making books for beginners
 see need for examples for word spacing, do we need examples for letter spacing?
 Lot of questions around spacing
-JB: Maybe need letter spacing for word search or sodoku puzzles
+
+JB: Maybe need letter spacing for word search or sudoku puzzles
 
 JG: are some guidelines for puzzles like this, is this just on fringe?
+
 JD: usually transcribers doing these so maybe don’t need examples for this
+
 WF: will be kind of like other spacing do have preformatted option more give examples for things like this don’t need as many preformatted options 
-##Section 2.6
+
+### Section 2.6
+
 WF: white space handling does have issue like example for keeping white space 
+
 JB: has example in Wiki bar over bar music formatting 
+
 WF: also has matrix example
-##Section 2.7 wrapping and breaking text
+
+### Section 2.7 wrapping and breaking text
 
 WF: Need example Unicode line breaking properties 
+
 JB: if split word at hyphenation point could be different rules for how characters used like in staff-room would be differences in how can use double f
+
 WF: was thinking of optional hyphen for headings like if had centered item don’t know size of user screen could put in optional hyphen so centered heading could align properly 
+
 JB: that is conditional line break not hyphenation
+
 WF: maybe this outside scope of ebraille
+
 JB: up-to-the-minute would be in scope
+
 WF: don’t think these are things need to do in CSS can do them with character
+
 JB: is soft hyphen character allowed?
+
 WF: soft hyphen and no-break space characters allowed 
+
 JB: want have no-break space for something like section 3
+
 WF: maybe this could be in main spec because can use character  
+
 Bert: maybe this not in tagging best practices maybe is a formatting issue
-WF: has been thinking of styling best practices as way to show people how to make CSS  but maybe it is more for styling a document so maybe need more of these coding things
+
+WF: has been thinking of styling best practices as way to show people how to make CSS but maybe it is more for styling a document so maybe need more of these coding things
+
 Bert: wide space also similar can control properties of spacing with CSS or with Unicode character maybe should keep everything together
+
 WF: will note that soft hyphen and no=break space don’t have to have CSS but maybe should be included
+
 JB: staff-room would be example of problem word; responsibilities would be good word no problem when breaking long web addresses liner math equations so might need to break 
 
 JB: example for choosing hyphen character would be for web address 
-## Section 2.8 page break forcing
-JB: something like title page then page break then contents or contents then break then first chapter
-JG: sometimes need force with tables
-JB: that’s a conditional page break
-JB: thinking contents to chapter 1 is always a page break
 
-at end of chapter in Britain have horizontal line markers they shouldn’t be on line 1 of a page come at end of chapter 
+## Section 2.8 page break forcing
+
+JB: something like title page then page break then contents or contents then break then first chapter
+
+JG: sometimes need force with tables
+
+JB: that’s a conditional page break
+
+JB: thinking contents to chapter 1 is always a page break at end of chapter in Britain have horizontal line markers they shouldn’t be on line 1 of a page come at end of chapter 
 WF: this is “keep with next” situation and need examples of those too headings also a very clean way to use keep with next
+
 WF: BANA also has examples of text shouldn’t be n line 1
+
 JD: also attributions
+
 WF: avoiding page break which is keep together
+
 JB: this would be like table example
+
 WF: don’t want split table if can avoid
-##Other Needed Examples
-WF; Also need example avoiding orphan or widow lines like one line of paragraph being on a page
+
+### Other Needed Examples
+
+WF: Also need example avoiding orphan or widow lines like one line of paragraph being on a page
 Also need example of column layout
+
 RJ: maybe need this for computer code like C program
+
 WF: could have word lists lot of examples for this
-JB: in coding don’t want an end as orphan line
-kind of like don’t want single line of end on new page would move so hae two lines on a page this like orphan or widow lines
+
+JB: in coding don’t want an end as orphan line kind of like don’t want single line of end on new page would move so hae two lines on a page this like orphan or widow lines
+
 ## Section 2.9
+
 WF: borders and lines need example of shrinking content to fit in a border
+
 Bert: thinking about having line under box don’t want it go past so like German headings can pull from example brf’s
+
 WF: looking for braille example horizontal end markers
+
 JB: can provide if needed
+
 WF: will send out action items to email list people can reply volunteering to take different ones she will take ones she will do
 Looking for brf’s in uncontracted braille with enough braille to show what demonstrating don’t need page unless absolutely needed for what showing
+
 JB and Bert agree border numbers need more explanation
+
 JB: will provide example of box for Britain with certain strings of horizontal characters
+
 WF: do have example of vertical box will point to the ones did not get to can figure them out in email next meeting Sept. 10 would like have best practices document released in September will need do some work via email to meet that goal
+
 JB: where should he send examples
+
 WF: could use mailing list probably this best use zipped folder make file titles clear for examples could just do as a document put multiple examples in zipped folder
+
 SV: using email list is preferred
 
-
-
-b
 # July 16, 2024
 
 ## Attendance:
