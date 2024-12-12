@@ -1,5 +1,177 @@
 Meeting notes will be added to this wiki page. New meetings will always be an h1.
 
+# December 10, 2024
+
+## Attendance:
+
+George Kerscher, Beth Pieters, Jennifer Wenzel, Venus, Thomas Simpson, Michael Ryan Hunsaker, Svetlana Vasilyeva, Avneesh Singh, Bert, Dang Hoai Phúc, Matt Garrish, James Bowden, Charles, Christian Egli, Susan Osterhaus, Francisco Martínez, Sarah Welch, Jennifer Dunnam, John Ylioja, Melanie Romer Noel, Edwin Wong, Nicole Gaines, Jen Goulden, Ka Yat, Richard Orme, Caryn Navy, Willow Free, Bert, Robert S. Jaquis
+
+## Discussion of Styling Best Practices and Volunteers for Examples:
+
+Bert: May have some things not real use cases, so if no one volunteers for them will assume don’t need until someone comes up with them.  
+Helpful to have real use case examples; can then explain what is needed in HTML and CSS.  
+
+**Line Breaking:**  
+- Line breaking properties of soft hyphen and no-break space.  
+- Hyphen: Only shown if there’s a break in the word.  
+- No-break space: Similar, shows where lines can be broken in words with no hyphen.  
+
+JB: If examples are needed, he is happy to work on those.  
+
+Bert: Page breaking, avoiding orphan or widow lines or lines belonging to a block of text like paragraphs or list items ending up alone on a page.  
+
+JB: Also about making sure heading isn’t broken from the first line of text?  
+
+Bert: Have examples of this already. Now working on something where one line would be on one page, and the rest on another page. Would allow lists to be broken across pages, but don’t want just one line on a page.  
+
+WF: Have an example of this in BANA rules, like should avoid starting a list on the last line of a page.  
+- Also, in BANA, "The End" goes at the end of work or volume, and if it would be on a page by itself, can put it on the same page or line with other text so it isn’t by itself.  
+
+JB: Similar in UK where "The End" or end of volume can’t be by itself.  
+
+Bert: BANA rule already has example but no solution in CSS. First example given might be applicable.  
+
+JB: Can do an example of that.  
+
+SV: Has question about an example—like uses hyphenation a lot in her language but not much in English. Could make one in Russian braille for hyphenation in Unicode.  
+
+Bert: Not sure if this one is a real use case but looking for an example of a block of text with a line underneath, where the line does not go further left or right than the text.  
+
+JB: This happens in German. In England, line at bottom.  
+
+CE: Can make an example for this.  
+
+Bert: Horizontal line of type end marker to mark the end of a section. This was created by James.  
+
+JB: Can do an example.  
+
+Bert: Last issues about tabular data:  
+- One about abbreviating table headings. Sure this is done sometimes; thinks it’s mostly used when headers are repeated, so they need to be short. Abbreviations are explained in a key after the table.  
+
+JB: This is done in UK and BANA.  
+
+WF: Will make examples each of ways I can think of, so will make these.  
+
+Bert: Do for spatially arranged tables and list tables.  
+- Another issue: repeating table headers on subsequent pages might need some CSS formatting.  
+
+WF: Will take this as well.  
+
+JB: Should we add examples to ticket numbers?  
+
+WF: There’s a folder on GitHub. Go to "Best Practices Styling," then "CSS Best Practice Examples" folder. Make them Unicode BRF files.  
+- If can’t make Unicode BRF file, it can be converted.  
+- Can also email to her or attach to a ticket.  
+
+JB: Do we have examples of how tables should be rendered in all different formats?  
+
+WF: Have examples of some. Will generate different types of tables. Also, heading abbreviations and repeated table headings—this is easy with Braille Blaster.  
+
+JB: This is US-centric. UK has paragraph form tables.  
+
+CN: Have linear tables—similar but not the same.  
+
+WF: If you know something like a type of table for your region not represented, feel free to make an example. eBraille will make tables more valuable.  
+
+Bert: If unsure if something is represented, just send a BRF of the table layout.  
+
+CN: Are we trying to make tables more accessible in refreshable braille?  
+
+WF: Goal would be for user to have navigation and information about relationships in the table as if arranged spatially. This is the ultimate goal. Any size table could be rendered; the user would navigate horizontally and vertically. Will be more in users’ hands to decide how they want to read the table.  
+
+JB: Do we have a tag to instruct the reader for default table?  
+
+WF: Was in class names but very BANA-centered because knows those terms.  
+
+JB: Paragraph tables are a variant of linear. Can also have a 2-page spread.  
+
+WF: Has been thinking of dynamic braille of limitless pages. Teachers and readers will have to help shape thinking about braille pages.  
+
+## Implementation of Reading and Creating Files: How the Working Group Can Support:
+
+WF: What have people done already? What level of support are you seeing in your organization or organizations involved in? This will help when going to developers.  
+
+JB: Three things need to happen for this file type to thrive:  
+1. Hardware manufacturers need to support it.  
+2. Software programs like translation software need to support it.  
+3. Production houses need to produce it in the new type.  
+
+RNIB can’t produce anything until hardware and software are in place. Transcription team open to it but can’t.  
+
+WF: Fourth thing is users need to want this document type. People do seem excited. NFB is supporting; have talked about it publicly. To get 1 and 2, it’s helpful to have demand.  
+
+JD: Confirmed a lot of support from NFB and wants to do whatever is needed for support.  
+
+CE: Swiss Library for the Blind next year exploring the idea. Could have an additional format. Some form of eBraille would like to have example books waiting for creation of EPUBs with eBraille.  
+
+WF: Are examples coming?  
+
+JB: Was also wondering if samples are going to be available for demonstration.  
+
+WF: People should weigh in on the mailing list. This will help make sure this is supported by software and transcription programs. Have discussions on the mailing list.  
+
+## Timeline:
+
+WF: Matt Garrish made a rough example of an eBraille file using EPUB. Daisy had rights to it. Made it; just needs a bit of cleaning up. Need examples to align with best practices. Should use the same tagging and CSS. Right now it has print graphics. Some can be removed or replaced with alt text; some would be applicable as tactile graphics. Need a volunteer to be part of creating those tactiles. APH will help if can get other volunteers. All would just need to do a few.  
+
+MRH: Happy to volunteer.  
+
+WF: Will be in touch; help divvy them up.  
+
+WF: Will go through them. If it seems like too much, will ask on the mailing list. When finished, maybe should be PDF format. Now are JPG.  
+Most decorative; rest are maps—8 maps, some same maps focusing on different information.  
+At APH, making example of *Winnie the Pooh*. Does have map of Hundred Acre Wood. Easy book to transcribe, so giving experience without burden of lots of tactiles. CSS sheets holding back on getting these totally complete so tagging can align with CSS.  
+
+## Action Steps:
+
+- Close to finish line.  
+- Need tools to create eBraille files.  
+- Need tools to open eBraille files—these are in the works.  
+- Ensure feedback is obtained.  
+- Need a validator: Would feed it what you think is an eBraille file, and it will tell you what’s wrong. Thinks Daisy is doing that.  
+- Need exemplars: Will need people to help produce these. This will be easier when tools like BRF-to-eBRF converter are available. Want to make this tool available early next year so people can make them. Students will use on Monarchs, then can get feedback.  
+
+Exemplars are the biggest thing needed from people.  
+Reading software is in development; will get more as files are created and used.  
+
+Goal now should be to focus on 1.0. Have established scope; don’t want to expand it. Should get everything done, call it 1.0, then can talk about next steps.  
+Have not forgotten about features requested in the past.  
+
+JY: Will we have a document that says we’re thinking about things not implemented yet? So users will know and can wait until certain features are done before making in eBraille?  
+
+WF: Thinking maybe can use issues list in GitHub. Can clean this up so reflective of what’s still working on. Is a link to the issues list in the spec and best practices. Will mean users need to take the step of looking at that, but keeps document from being unwieldy.  
+
+JY: Maybe OK to use issue list.  
+
+Bert: Have future directions for issues list.  
+
+WF: One thing dangerous about features list—seems like a promise. Don’t want it to look like a future features list because it may not be feasible. Is a good place to strategize with future directions for overview.  
+
+JB: Do we have a list of books for exemplars? Like novel, math book, music book, etc.?  
+
+WF: Good question. List just started based on those suggestions.  
+
+JB: No major changes in music formatting. Would not be difficult.  
+
+WF: *Winnie the Pooh* would satisfy the novel requirement. Could link to different chapters.  
+
+RSJ: Could link to books in Project Gutenberg. Is Duxbury looking at producing eBRF with Duxbury software?  
+
+CN: Yes.  
+
+WF: Did get *Winnie the Pooh* from Project Gutenberg. Matt’s example is like a textbook. Don’t need to produce a whole textbook—could show multi-volume navigation. Hard to find something like a math book in public domain.  
+
+JB: Is *Everyday Calculus* on Project Gutenberg?  
+
+WF: Do need multivolume example. Can use something easy to show.  
+
+JB: Book in a different language?  
+
+WF: Will make issues for these and make a tag and attach it. Can track these. If folks think of other examples, can make those.  
+
+BANA example almost done; others can tackle regional examples.  
+
+Next meeting in January.
 
 # August 13, 2024
 
